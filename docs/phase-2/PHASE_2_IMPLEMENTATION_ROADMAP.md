@@ -14,10 +14,10 @@ Execute in 7 gated waves so every change is verifiable and reversible:
 - **Actions:** Verified zero imports/references and removed `src/components/home/*`; consolidated all 8 font families via `next/font/google` and removed `<head>` `<link>` tags + `maximumScale: 1` in `layout.tsx`; resolved all `105` ESLint warnings to `0` without suppressions.
 - **Gate:** `npx tsc --noEmit` (`0` errors), `npm run lint` (`0` errors, `0` warnings), `npm run build` (`26/26` routes) passed. See `docs/phase-2/WAVE_1_IMPLEMENTATION_REPORT.md` for full verification details.
 
-### Wave 2 — Design Tokens & `kokil.css` Refactoring
-- **Targets:** `src/app/globals.css`, `src/styles/kokil.css`, `src/app/page.tsx`.
-- **Actions:** Replace hardcoded `bg-[#090b0f] text-[#FDFDFD]` in `page.tsx`; systematically eliminate redundant `!important` light-mode overrides in `kokil.css` by binding rules to semantic tokens (`--bg-*`, `--text-*`, `--border-*`, `--hero-*`).
-- **Gate:** Visual parity check in both `dark` and `light` themes at `1440×900` and `390×844`.
+### Wave 2 — Design Tokens & `kokil.css` Refactoring *(Completed)*
+- **Targets:** `src/app/globals.css`, `src/styles/kokil.css`, `src/app/page.tsx`, `src/app/layout.tsx`, `src/components/ui/{GlowCard,MagneticButton,DirectionalTabs}.tsx`.
+- **Actions:** Replaced hardcoded `bg-[#090b0f] text-[#FDFDFD]` in `page.tsx`; upgraded dark `--text-muted` (`#565d6b` -> `#7b8391`) for WCAG AA contrast; consolidated `JetBrains Mono` -> `--font-geist-mono` (**D-15**); aligned shared UI primitives (`GlowCard`, `MagneticButton`, `DirectionalTabs`) with semantic tokens & `prefers-reduced-motion`; reduced `kokil.css` `!important` declarations from `211` to `155` while preserving hero/GSAP/Ask-Cold isolation rules.
+- **Gate:** `npx tsc --noEmit` (`0`), `npm run lint` (`0`), `npm run build` (`26/26`), and headless Microsoft Edge CDP QA (`1440px`, `430px`–`360px`, dark/light, `Cmd+K`, Ask Cold, reduced-motion, `0` console errors) all passed. See `docs/phase-2/WAVE_2_IMPLEMENTATION_REPORT.md`.
 
 ### Wave 3 — Homepage Core Polish (`HeroKokil`, `AboutKokil`, `WorkAccordion`)
 - **Targets:** `src/components/kokil/HeroKokil.tsx`, `AboutKokil.tsx`, `WorkAccordion.tsx`.

@@ -1,7 +1,19 @@
 "use client";
 
-import React, { useRef, useState, useEffect } from "react";
+import React, { useRef, useSyncExternalStore } from "react";
 import { motion, useMotionValue, useSpring } from "motion/react";
+
+function subscribePointerFine(callback: () => void) {
+  const mq = window.matchMedia("(pointer: fine)");
+  mq.addEventListener("change", callback);
+  return () => mq.removeEventListener("change", callback);
+}
+
+function subscribeReducedMotion(callback: () => void) {
+  const mq = window.matchMedia("(prefers-reduced-motion: reduce)");
+  mq.addEventListener("change", callback);
+  return () => mq.removeEventListener("change", callback);
+}
 
 interface MagneticButtonProps {
   children: React.ReactNode;
@@ -24,19 +36,17 @@ export default function MagneticButton({
   disabled = false,
 }: MagneticButtonProps) {
   const ref = useRef<HTMLDivElement>(null);
-  const [isPointerFine, setIsPointerFine] = useState(false);
-
-  useEffect(() => {
-    // Check if device uses fine pointer (mouse/trackpad), not touch
-    const checkPointer = () => {
-      const fine = window.matchMedia("(pointer: fine)").matches;
-      setIsPointerFine(fine);
-    };
-
-    checkPointer();
-    window.addEventListener("resize", checkPointer, { passive: true });
-    return () => window.removeEventListener("resize", checkPointer);
-  }, []);
+  const isPointerFine = useSyncExternalStore(
+    subscribePointerFine,
+    () => window.matchMedia("(pointer: fine)").matches,
+    () => false
+  );
+  const reducedMotion = useSyncExternalStore(
+    subscribeReducedMotion,
+    () => window.matchMedia("(prefers-reduced-motion: reduce)").matches,
+    () => false
+  );
+  const magneticActive = isPointerFine && !reducedMotion && !disabled;
 
   const x = useMotionValue(0);
   const y = useMotionValue(0);
@@ -46,7 +56,7 @@ export default function MagneticButton({
   const springY = useSpring(y, springConfig);
 
   const handlePointerMove = (e: React.PointerEvent<HTMLDivElement>) => {
-    if (!isPointerFine || disabled || !ref.current) return;
+    if (!magneticActive || !ref.current) return;
 
     const rect = ref.current.getBoundingClientRect();
     const centerX = rect.left + rect.width / 2;
@@ -67,7 +77,7 @@ export default function MagneticButton({
   };
 
   const handlePointerLeave = () => {
-    if (!isPointerFine || disabled) return;
+    if (!magneticActive) return;
     x.set(0);
     y.set(0);
   };
@@ -78,8 +88,8 @@ export default function MagneticButton({
       onPointerMove={handlePointerMove}
       onPointerLeave={handlePointerLeave}
       style={{
-        x: isPointerFine && !disabled ? springX : 0,
-        y: isPointerFine && !disabled ? springY : 0,
+        x: magneticActive ? springX : 0,
+        y: magneticActive ? springY : 0,
       }}
       className={`inline-block ${className}`}
     >

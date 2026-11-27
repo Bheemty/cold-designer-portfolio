@@ -24,6 +24,7 @@ Tracks architectural, creative, content, and governance decisions made in Stage 
 | **D-14** | **Retain `FooterKokil.tsx` / `Footer.tsx` & `ElasticMenu.tsx` in Wave 1** | Verified `Footer.tsx` wraps `FooterKokil.tsx` and is mounted in `layout.tsx` (actively used). `ElasticMenu.tsx` has no external imports/references, but is retained in Wave 1 per readiness-review discipline. | `src/components/layout/`, `src/components/kokil/FooterKokil.tsx` |
 | **D-15** | **Approve Gradual Wave 2 Typography Migration Strategy** | Geist (primary UI), Geist Mono (technical/metadata), Newsreader (editorial serif), Gochi Hand & Patrick Hand (retain for `NotebookKokil` handwritten identity); evaluate Poppins and Inter Tight individually with visual comparison before replacement. | `layout.tsx`, `globals.css`, `kokil.css`, `NotebookKokil.tsx` |
 | **D-16** | **Accept Wave 1 Technical Foundation** | Wave 1 accepted with 0 TS errors, 0 ESLint warnings/errors, 26/26 build routes, HTTP route checks passing, 3 React `useSyncExternalStore` integrity fixes verified, and browser QA limitation transparently documented. | Wave 1 (`feature/phase-2-hybrid-elevation`) |
+| **D-17** | **Wave 2 Token, Typography & Specificity Consolidation** | Dark `--text-muted` upgraded to `#7b8391` for WCAG AA contrast; `JetBrains Mono` consolidated to `--font-geist-mono` while preserving `Poppins`, `Inter Tight`, `Gochi Hand`, and `Patrick Hand` (**D-15**); `kokil.css` `!important` count reduced `211 -> 155`. | `globals.css`, `kokil.css`, `layout.tsx`, `page.tsx`, UI primitives |
 
 ---
 

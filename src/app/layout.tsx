@@ -4,7 +4,6 @@ import {
   Geist_Mono,
   Gochi_Hand,
   Inter_Tight,
-  JetBrains_Mono,
   Newsreader,
   Patrick_Hand,
   Poppins,
@@ -45,12 +44,6 @@ const interTight = Inter_Tight({
   variable: "--font-inter-tight",
   subsets: ["latin"],
   weight: ["700", "800"],
-});
-
-const jetbrainsMono = JetBrains_Mono({
-  variable: "--font-jetbrains-mono",
-  subsets: ["latin"],
-  weight: ["400", "500", "600"],
 });
 
 const gochiHand = Gochi_Hand({
@@ -119,7 +112,7 @@ export default function RootLayout({
       lang="en"
       data-theme="dark"
       suppressHydrationWarning
-      className={`${geistSans.variable} ${geistMono.variable} ${newsreader.variable} ${poppins.variable} ${interTight.variable} ${jetbrainsMono.variable} ${gochiHand.variable} ${patrickHand.variable} h-full antialiased dark`}
+      className={`${geistSans.variable} ${geistMono.variable} ${newsreader.variable} ${poppins.variable} ${interTight.variable} ${gochiHand.variable} ${patrickHand.variable} h-full antialiased dark`}
     >
       <head>
         {/* Anti-flash synchronous theme initialization */}

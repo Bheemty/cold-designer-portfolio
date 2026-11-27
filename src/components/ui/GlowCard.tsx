@@ -17,7 +17,7 @@ interface GlowCardProps extends React.HTMLAttributes<HTMLDivElement> {
 export default function GlowCard({
   children,
   className = "",
-  glowColor = "rgba(169, 221, 240, 0.14)",
+  glowColor = "rgba(var(--accent-rgb), 0.14)",
   glowRadius = 380,
   ...rest
 }: GlowCardProps) {
@@ -43,7 +43,7 @@ export default function GlowCard({
       ref={cardRef}
       onPointerMove={handlePointerMove}
       onPointerLeave={handlePointerLeave}
-      className={`relative overflow-hidden rounded-2xl border border-white/[0.08] bg-[#11141b] transition-all duration-300 ${className}`}
+      className={`relative overflow-hidden rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-surface)] transition-all duration-300 ${className}`}
       {...rest}
     >
       {/* Radial proximity illumination beam */}

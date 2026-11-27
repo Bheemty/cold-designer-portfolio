@@ -83,14 +83,14 @@ export default function DirectionalTabs({
               }
             }}
             onKeyDown={(e) => handleKeyDown(e, idx)}
-            className={`relative flex items-center gap-2 rounded-full px-4 py-2 transition-colors duration-200 whitespace-nowrap cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-[#a9ddf0] select-none ${
+            className={`relative flex items-center gap-2 rounded-full px-4 py-2 transition-colors duration-200 whitespace-nowrap cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-[var(--accent)] focus-visible:ring-offset-2 focus-visible:ring-offset-[var(--bg-primary)] select-none ${
               variant === "glass"
                 ? isSelected
-                  ? "text-[#090b0f] font-semibold"
-                  : "text-[#89919d] hover:text-[#f2f1ec]"
+                  ? "text-[var(--btn-primary-fg)] font-semibold"
+                  : "text-[var(--text-secondary)] hover:text-[var(--text-primary)]"
                 : isSelected
-                ? "text-[#a9ddf0] font-semibold"
-                : "text-[#89919d] hover:text-[#f2f1ec] border border-white/[0.09] bg-white/[0.03] shadow-[inset_0_1px_1px_0_rgba(255,255,255,0.06)]"
+                ? "text-[var(--accent-text)] font-semibold"
+                : "text-[var(--text-secondary)] hover:text-[var(--text-primary)] border border-[var(--border-subtle)] bg-[var(--btn-secondary-bg)] shadow-[inset_0_1px_1px_0_rgba(255,255,255,0.06)]"
             }`}
           >
             {/* 1. Active Selection Sliding Indicator */}
