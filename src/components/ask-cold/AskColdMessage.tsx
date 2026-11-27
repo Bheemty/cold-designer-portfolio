@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useState } from "react";
+import React from "react";
 import Link from "next/link";
 import { Volume2, VolumeX, Sparkles, ExternalLink, ArrowRight, FileText, Send } from "lucide-react";
 import { speakAssistantResponse, stopSpeakingAssistant } from "@/lib/askColdSpeech";

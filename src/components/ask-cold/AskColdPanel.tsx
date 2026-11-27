@@ -9,13 +9,8 @@ import {
   Sparkles,
   Send,
   Mic,
-  MicOff,
   ShieldCheck,
-  RotateCcw,
-  Volume2,
-  VolumeX,
   Compass,
-  ArrowUpRight,
   AlertCircle,
   Square,
 } from "lucide-react";
@@ -226,7 +221,6 @@ export default function AskColdPanel({
       setTimeout(() => inputRef.current?.focus(), 150);
     } else {
       stopSpeakingAssistant();
-      setSpeakingMessageId(null);
       if (recognizerRef.current?.active()) {
         recognizerRef.current.abort();
         setIsListening(false);
@@ -327,7 +321,7 @@ export default function AskColdPanel({
           onSendMessage(final.trim());
         }
       },
-      onError: (err) => {
+      onError: () => {
         setIsListening(false);
         setInterimTranscript("");
       },
@@ -664,7 +658,7 @@ export default function AskColdPanel({
             message={m}
             onActionClick={handleActionClick}
             onInternalNavigate={handleInternalNavigate}
-            speakingMessageId={speakingMessageId}
+            speakingMessageId={isOpen ? speakingMessageId : null}
             setSpeakingMessageId={setSpeakingMessageId}
           />
         ))}

@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useState, useEffect, useCallback, useRef } from "react";
+import React, { useState, useEffect, useCallback, useSyncExternalStore } from "react";
 import { usePathname } from "next/navigation";
 import AskColdLauncher from "./AskColdLauncher";
 import AskColdPanel from "./AskColdPanel";
@@ -13,13 +13,63 @@ import { sound } from "@/lib/sounds";
 const STORAGE_PERSISTENCE_KEY = "cold_ask_cold_persistence";
 const STORAGE_MESSAGES_KEY = "cold_ask_cold_messages";
 const SESSION_MESSAGES_KEY = "cold_ask_cold_session_messages";
+const EMPTY_MESSAGES: ChatMessage[] = [];
+
+function subscribeStorage(callback: () => void) {
+  window.addEventListener("storage", callback);
+  return () => window.removeEventListener("storage", callback);
+}
+
+let cachedMsgRaw: string | null = null;
+let cachedMsgParsed: ChatMessage[] = EMPTY_MESSAGES;
+
+function readStoredMessages(): ChatMessage[] {
+  try {
+    const persistedChoice = localStorage.getItem(STORAGE_PERSISTENCE_KEY) === "true";
+    const raw = persistedChoice
+      ? localStorage.getItem(STORAGE_MESSAGES_KEY)
+      : sessionStorage.getItem(SESSION_MESSAGES_KEY);
+    if (!raw) return EMPTY_MESSAGES;
+    if (raw === cachedMsgRaw) return cachedMsgParsed;
+    const parsed = JSON.parse(raw);
+    cachedMsgRaw = raw;
+    cachedMsgParsed = Array.isArray(parsed) ? parsed : EMPTY_MESSAGES;
+    return cachedMsgParsed;
+  } catch {
+    return EMPTY_MESSAGES;
+  }
+}
 
 export default function AskCold() {
   const pathname = usePathname();
   const [isOpen, setIsOpen] = useState(false);
-  const [messages, setMessages] = useState<ChatMessage[]>([]);
+  const storedMessages = useSyncExternalStore(
+    subscribeStorage,
+    readStoredMessages,
+    () => EMPTY_MESSAGES
+  );
+  const [messagesOverride, setMessagesOverride] = useState<ChatMessage[] | null>(null);
+  const messages = messagesOverride ?? storedMessages;
+  const setMessages = useCallback((updater: ChatMessage[] | ((prev: ChatMessage[]) => ChatMessage[])) => {
+    setMessagesOverride((prev) => {
+      const base = prev ?? readStoredMessages();
+      return typeof updater === "function" ? updater(base) : updater;
+    });
+  }, []);
   const [isLoading, setIsLoading] = useState(false);
-  const [persistenceEnabled, setPersistenceEnabled] = useState(false);
+  const [persistenceOverride, setPersistenceOverride] = useState<boolean | null>(null);
+  const storedPersistence = useSyncExternalStore(
+    subscribeStorage,
+    () => {
+      try {
+        return localStorage.getItem(STORAGE_PERSISTENCE_KEY) === "true";
+      } catch {
+        return false;
+      }
+    },
+    () => false
+  );
+  const persistenceEnabled = persistenceOverride ?? storedPersistence;
   const [isPreferencesOpen, setIsPreferencesOpen] = useState(false);
   const [isEnquiryOpen, setIsEnquiryOpen] = useState(false);
   const [quotaExhausted, setQuotaExhausted] = useState(false);
@@ -37,16 +87,13 @@ export default function AskCold() {
     };
   }, [isOpen]);
 
-  // Auto-close Ask Cold on route changes so destination page is immediately visible
-  const prevPathnameRef = useRef(pathname);
-  useEffect(() => {
-    if (prevPathnameRef.current !== pathname) {
-      prevPathnameRef.current = pathname;
-      if (isOpen) {
-        setIsOpen(false);
-      }
+  const [trackedPathname, setTrackedPathname] = useState(pathname);
+  if (trackedPathname !== pathname) {
+    setTrackedPathname(pathname);
+    if (isOpen) {
+      setIsOpen(false);
     }
-  }, [pathname, isOpen]);
+  }
 
   // Position coordinator: dynamically lift launcher & panel above "Back to Top" whenever it is visible in the viewport
   useEffect(() => {
@@ -124,30 +171,6 @@ export default function AskCold() {
     };
   }, [pathname]);
 
-  // Initialize persistence preference and restore messages
-  useEffect(() => {
-    try {
-      const persistedChoice = localStorage.getItem(STORAGE_PERSISTENCE_KEY) === "true";
-      setPersistenceEnabled(persistedChoice);
-
-      if (persistedChoice) {
-        const saved = localStorage.getItem(STORAGE_MESSAGES_KEY);
-        if (saved) {
-          const parsed = JSON.parse(saved);
-          if (Array.isArray(parsed)) setMessages(parsed);
-        }
-      } else {
-        const sessionSaved = sessionStorage.getItem(SESSION_MESSAGES_KEY);
-        if (sessionSaved) {
-          const parsed = JSON.parse(sessionSaved);
-          if (Array.isArray(parsed)) setMessages(parsed);
-        }
-      }
-    } catch {
-      // Ignore storage errors
-    }
-  }, []);
-
   // Save messages whenever updated
   useEffect(() => {
     if (messages.length === 0) return;
@@ -161,7 +184,7 @@ export default function AskCold() {
   }, [messages, persistenceEnabled]);
 
   const handleTogglePersistence = (enabled: boolean) => {
-    setPersistenceEnabled(enabled);
+    setPersistenceOverride(enabled);
     try {
       localStorage.setItem(STORAGE_PERSISTENCE_KEY, enabled ? "true" : "false");
       if (!enabled) {
@@ -228,13 +251,13 @@ export default function AskCold() {
         if (res.status === 429) {
           setQuotaExhausted(true);
         }
-      } catch (err) {
+      } catch {
         // Fallback to local response
       }
 
       // Local Grounded Mock Response Fallback
       setTimeout(() => {
-        const local = generateLocalMockResponse(text, pathname || "/", historyForApi);
+        const local = generateLocalMockResponse(text, historyForApi);
         const assistantMsg: ChatMessage = {
           id: `assistant-${Date.now()}`,
           sender: "assistant",
@@ -247,7 +270,7 @@ export default function AskCold() {
         setIsLoading(false);
       }, 500);
     },
-    [messages, pathname]
+    [messages, pathname, setMessages]
   );
 
   return (

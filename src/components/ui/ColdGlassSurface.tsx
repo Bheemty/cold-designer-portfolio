@@ -141,6 +141,7 @@ export const ColdGlassSurface = React.forwardRef<HTMLElement, ColdGlassSurfacePr
 
     const baseBackdrop = `blur(${blur}px) saturate(190%) contrast(106%)`;
     const backdropFilter = `${filterUrl} ${baseBackdrop}`;
+    const strengthValue = String(strength);
 
     return (
       <Component
@@ -156,8 +157,9 @@ export const ColdGlassSurface = React.forwardRef<HTMLElement, ColdGlassSurfacePr
           borderRadius,
           backdropFilter,
           WebkitBackdropFilter: backdropFilter,
+          "--cold-glass-strength": strengthValue,
           ...style,
-        }}
+        } as React.CSSProperties}
         onMouseMove={handleMouseMove}
         onMouseLeave={handleMouseLeave}
         {...props}

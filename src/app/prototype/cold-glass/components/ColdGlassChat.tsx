@@ -7,13 +7,6 @@ import {
   Sparkles,
   X,
   Send,
-  Mic,
-  Square,
-  Bot,
-  User,
-  ShieldCheck,
-  ChevronDown,
-  ArrowUpRight,
   RefreshCw,
 } from "lucide-react";
 

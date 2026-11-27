@@ -1,11 +1,15 @@
 "use client";
 
-import { useEffect, useRef } from "react";
+import { useEffect, useRef, useState, useSyncExternalStore } from "react";
 import Link from "next/link";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
-import { useState, useEffect as useReactEffect } from "react";
 import { Volume2, VolumeX } from "lucide-react";
+
+function subscribeSfxToggle(callback: () => void) {
+  window.addEventListener("cold:sfx_toggle", callback);
+  return () => window.removeEventListener("cold:sfx_toggle", callback);
+}
 import { useTheme } from "@/context/ThemeContext";
 import { sound } from "@/lib/sounds";
 
@@ -79,18 +83,12 @@ export default function FooterKokil() {
   const { theme, toggleTheme, mounted } = useTheme();
   const [copied, setCopied] = useState(false);
   const [watTime, setWatTime] = useState("");
-  const [sfxEnabled, setSfxEnabled] = useState(false);
+  const sfxEnabled = useSyncExternalStore(
+    subscribeSfxToggle,
+    () => sound.isEnabled(),
+    () => false
+  );
   const footerRef = useRef<HTMLElement>(null);
-
-  useEffect(() => {
-    setSfxEnabled(sound.isEnabled());
-    const onToggle = (e: Event) => {
-      const customEvent = e as CustomEvent<{ enabled: boolean }>;
-      setSfxEnabled(customEvent.detail.enabled);
-    };
-    window.addEventListener("cold:sfx_toggle", onToggle);
-    return () => window.removeEventListener("cold:sfx_toggle", onToggle);
-  }, []);
 
   useEffect(() => {
     const formatWat = () => {
@@ -436,8 +434,7 @@ export default function FooterKokil() {
           <button
             type="button"
             onClick={() => {
-              const next = sound.toggle();
-              setSfxEnabled(next);
+              sound.toggle();
             }}
             className="footer-theme-toggle inline-flex items-center gap-1.5"
             aria-label={sfxEnabled ? "Micro-SFX is ON. Click to mute" : "Micro-SFX is OFF. Click to enable"}

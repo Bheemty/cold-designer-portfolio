@@ -1,13 +1,18 @@
 "use client";
 
-import { useState, useEffect } from "react";
+import { useState, useEffect, useSyncExternalStore } from "react";
 import Link from "next/link";
 import Image from "next/image";
 import { usePathname } from "next/navigation";
 import { motion, AnimatePresence } from "motion/react";
-import { Sun, Moon, Command, Volume2, VolumeX, Check, Copy } from "lucide-react";
+import { Sun, Moon, Command } from "lucide-react";
 import { sound } from "@/lib/sounds";
 import { useTheme } from "@/context/ThemeContext";
+
+function subscribeSfxToggle(callback: () => void) {
+  window.addEventListener("cold:sfx_toggle", callback);
+  return () => window.removeEventListener("cold:sfx_toggle", callback);
+}
 
 interface NavItem {
   href: string;
@@ -27,20 +32,18 @@ export default function Navbar() {
   const pathname = usePathname();
   const { theme, toggleTheme, mounted } = useTheme();
   const [isOpen, setIsOpen] = useState(false);
+  const [trackedPathname, setTrackedPathname] = useState(pathname);
+  if (trackedPathname !== pathname) {
+    setTrackedPathname(pathname);
+    if (isOpen) setIsOpen(false);
+  }
   const [isScrolled, setIsScrolled] = useState(false);
-  const [sfxEnabled, setSfxEnabled] = useState(false);
+  const sfxEnabled = useSyncExternalStore(
+    subscribeSfxToggle,
+    () => sound.isEnabled(),
+    () => false
+  );
   const [copiedEmail, setCopiedEmail] = useState(false);
-
-  // Sync SFX state
-  useEffect(() => {
-    setSfxEnabled(sound.isEnabled());
-    const onToggle = (e: Event) => {
-      const customEvent = e as CustomEvent<{ enabled: boolean }>;
-      setSfxEnabled(customEvent.detail.enabled);
-    };
-    window.addEventListener("cold:sfx_toggle", onToggle);
-    return () => window.removeEventListener("cold:sfx_toggle", onToggle);
-  }, []);
 
   const handleCopyEmail = async (e?: React.MouseEvent) => {
     if (e) e.preventDefault();
@@ -55,8 +58,7 @@ export default function Navbar() {
   };
 
   const toggleSfx = () => {
-    const next = sound.toggle();
-    setSfxEnabled(next);
+    sound.toggle();
   };
 
   const openCommandPalette = () => {
@@ -90,11 +92,6 @@ export default function Navbar() {
     window.addEventListener("scroll", handleScroll, { passive: true });
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
-
-  // Close menu automatically whenever route changes (covers forward/back browser navigation)
-  useEffect(() => {
-    setIsOpen(false);
-  }, [pathname]);
 
   // Handle Escape key to close menu
   useEffect(() => {

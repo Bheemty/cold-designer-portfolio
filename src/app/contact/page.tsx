@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { Mail, Check, Copy, ArrowUpRight, Sparkles, Send } from "lucide-react";
+import { Check, Copy, ArrowUpRight, Send } from "lucide-react";
 import confetti from "canvas-confetti";
 import { sound } from "@/lib/sounds";
 import ScrollReveal from "@/components/motion/ScrollReveal";

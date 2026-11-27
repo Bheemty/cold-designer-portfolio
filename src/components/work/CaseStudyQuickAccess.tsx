@@ -193,7 +193,7 @@ export default function CaseStudyQuickAccess({
             </div>
 
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5 pt-1">
-              {sections.map((sec, idx) => (
+              {sections.map((sec) => (
                 <button
                   key={sec.id}
                   type="button"

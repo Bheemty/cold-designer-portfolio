@@ -1,5 +1,14 @@
 import type { Metadata, Viewport } from "next";
-import { Geist, Geist_Mono, Newsreader } from "next/font/google";
+import {
+  Geist,
+  Geist_Mono,
+  Gochi_Hand,
+  Inter_Tight,
+  JetBrains_Mono,
+  Newsreader,
+  Patrick_Hand,
+  Poppins,
+} from "next/font/google";
 import "./globals.css";
 import SmoothScroll from "@/components/layout/SmoothScroll";
 import CustomCursor from "@/components/layout/CustomCursor";
@@ -26,10 +35,39 @@ const newsreader = Newsreader({
   style: ["normal", "italic"],
 });
 
+const poppins = Poppins({
+  variable: "--font-poppins",
+  subsets: ["latin"],
+  weight: ["400", "500", "600", "700", "800"],
+});
+
+const interTight = Inter_Tight({
+  variable: "--font-inter-tight",
+  subsets: ["latin"],
+  weight: ["700", "800"],
+});
+
+const jetbrainsMono = JetBrains_Mono({
+  variable: "--font-jetbrains-mono",
+  subsets: ["latin"],
+  weight: ["400", "500", "600"],
+});
+
+const gochiHand = Gochi_Hand({
+  variable: "--font-gochi-hand",
+  subsets: ["latin"],
+  weight: "400",
+});
+
+const patrickHand = Patrick_Hand({
+  variable: "--font-patrick-hand",
+  subsets: ["latin"],
+  weight: "400",
+});
+
 export const viewport: Viewport = {
   width: "device-width",
   initialScale: 1,
-  maximumScale: 1,
   viewportFit: "cover",
   interactiveWidget: "resizes-content",
 };
@@ -81,15 +119,9 @@ export default function RootLayout({
       lang="en"
       data-theme="dark"
       suppressHydrationWarning
-      className={`${geistSans.variable} ${geistMono.variable} ${newsreader.variable} h-full antialiased dark`}
+      className={`${geistSans.variable} ${geistMono.variable} ${newsreader.variable} ${poppins.variable} ${interTight.variable} ${jetbrainsMono.variable} ${gochiHand.variable} ${patrickHand.variable} h-full antialiased dark`}
     >
       <head>
-        <link rel="preconnect" href="https://fonts.googleapis.com" />
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
-        <link
-          href="https://fonts.googleapis.com/css2?family=Gochi+Hand&family=Inter+Tight:wght@700;800&family=JetBrains+Mono:wght@400;500;600&family=Patrick+Hand&family=Poppins:wght@400;500;600;700;800&display=swap"
-          rel="stylesheet"
-        />
         {/* Anti-flash synchronous theme initialization */}
         <script
           dangerouslySetInnerHTML={{

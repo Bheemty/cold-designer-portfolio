@@ -1,6 +1,8 @@
 "use client";
 
-import React, { createContext, useContext, useState, useEffect, useRef } from "react";
+import React, { createContext, useContext, useState, useRef, useMemo, useSyncExternalStore } from "react";
+
+const emptySubscribe = () => () => {};
 
 // ── COLD GLASS CONTEXT & THEME DEFINITIONS ──
 export type GlassTheme = "dark" | "light";
@@ -143,28 +145,26 @@ export function ColdGlassProvider({ children }: { children: React.ReactNode }) {
   const [rimWidth, setRimWidth] = useState(22);
   const [specularStrength, setSpecularStrength] = useState(0.85);
   const [refractionMode, setRefractionMode] = useState<"optical" | "caustic" | "legacy">("optical");
-  const [pillMapUri, setPillMapUri] = useState("");
-  const [cardMapUri, setCardMapUri] = useState("");
-  const [isFilterSupported, setIsFilterSupported] = useState(true);
+  const isClient = useSyncExternalStore(emptySubscribe, () => true, () => false);
+
+  const isFilterSupported = useMemo(() => {
+    if (!isClient) return true;
+    return /Chrome/.test(navigator.userAgent) && /Google Inc/.test(navigator.vendor);
+  }, [isClient]);
+
+  const pillMapUri = useMemo(
+    () => (isClient ? createSdfNormalMap(256, 64, 32, rimWidth) : ""),
+    [isClient, rimWidth]
+  );
+
+  const cardMapUri = useMemo(
+    () => (isClient ? createSdfNormalMap(256, 256, 28, rimWidth) : ""),
+    [isClient, rimWidth]
+  );
 
   const toggleTheme = () => {
     setTheme((prev) => (prev === "dark" ? "light" : "dark"));
   };
-
-  useEffect(() => {
-    // Check if backdrop-filter with url() is supported
-    if (typeof window !== "undefined") {
-      const isChromium =
-        /Chrome/.test(navigator.userAgent) && /Google Inc/.test(navigator.vendor);
-      setIsFilterSupported(isChromium);
-
-      // Generate SDF normal maps for Pill and Card geometries
-      const pill = createSdfNormalMap(256, 64, 32, rimWidth);
-      const card = createSdfNormalMap(256, 256, 28, rimWidth);
-      setPillMapUri(pill);
-      setCardMapUri(card);
-    }
-  }, [rimWidth]);
 
   return (
     <ColdGlassContext.Provider

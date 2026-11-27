@@ -1,8 +1,24 @@
 "use client";
 
-import React, { useEffect, useRef, useState } from "react";
+import React, { useEffect, useRef, useState, useSyncExternalStore } from "react";
 import createGlobe from "cobe";
 import { useTheme } from "@/context/ThemeContext";
+
+const emptySubscribe = () => () => {};
+let cachedWebGlSupport: boolean | null = null;
+
+function checkWebGlSupport(): boolean {
+  if (cachedWebGlSupport !== null) return cachedWebGlSupport;
+  try {
+    const testCanvas = document.createElement("canvas");
+    cachedWebGlSupport = Boolean(
+      testCanvas.getContext("webgl") || testCanvas.getContext("experimental-webgl")
+    );
+  } catch {
+    cachedWebGlSupport = false;
+  }
+  return cachedWebGlSupport;
+}
 
 interface CobeGlobeProps {
   className?: string;
@@ -19,27 +35,16 @@ export default function CobeGlobe({ className = "" }: CobeGlobeProps) {
   const containerRef = useRef<HTMLDivElement>(null);
   const pointerInteracting = useRef<number | null>(null);
   const pointerInteractionMovement = useRef(0);
-  const [webGlSupported, setWebGlSupported] = useState(true);
-  const [isLoaded, setIsLoaded] = useState(false);
+  const hasWebGl = useSyncExternalStore(emptySubscribe, checkWebGlSupport, () => true);
+  const [initFailed, setInitFailed] = useState(false);
+  const webGlSupported = hasWebGl && !initFailed;
   const { theme } = useTheme();
   const isLight = theme === "light";
 
   useEffect(() => {
     const canvas = canvasRef.current;
     const container = containerRef.current;
-    if (!canvas || !container) return;
-
-    // Check WebGL availability before mounting createGlobe
-    try {
-      const gl = canvas.getContext("webgl") || canvas.getContext("experimental-webgl");
-      if (!gl) {
-        setWebGlSupported(false);
-        return;
-      }
-    } catch {
-      setWebGlSupported(false);
-      return;
-    }
+    if (!canvas || !container || !webGlSupported) return;
 
     const dpr = Math.min(typeof window !== "undefined" ? window.devicePixelRatio || 1 : 1, 1.5);
     let currentWidth = container.offsetWidth || 320;
@@ -124,7 +129,6 @@ export default function CobeGlobe({ className = "" }: CobeGlobeProps) {
 
         if (!hasRenderedFirstFrame) {
           hasRenderedFirstFrame = true;
-          setIsLoaded(true);
         }
 
         rafId = requestAnimationFrame(render);
@@ -183,9 +187,9 @@ export default function CobeGlobe({ className = "" }: CobeGlobeProps) {
       };
     } catch (err) {
       console.warn("Cobe Globe WebGL initialization fallback:", err);
-      setWebGlSupported(false);
+      queueMicrotask(() => setInitFailed(true));
     }
-  }, [isLight]);
+  }, [isLight, webGlSupported]);
 
   return (
     <div

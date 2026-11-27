@@ -66,7 +66,7 @@ export async function POST(req: NextRequest) {
 
     // If API key is not configured, gracefully use our local grounded knowledge retrieval
     if (!apiKey) {
-      const local = generateLocalMockResponse(userMessage, currentPath, history);
+      const local = generateLocalMockResponse(userMessage, history);
       return NextResponse.json({
         reply: local.text,
         actionChips: local.actionChips || [],
@@ -163,7 +163,7 @@ ${retrieved.groundedSummary}
 
     if (!geminiRes.ok) {
       // If quota exhausted (429) or error, fall back gracefully to local grounded response
-      const local = generateLocalMockResponse(userMessage, currentPath, history);
+      const local = generateLocalMockResponse(userMessage, history);
       return NextResponse.json({
         reply: local.text,
         actionChips: local.actionChips || [],
@@ -177,7 +177,7 @@ ${retrieved.groundedSummary}
       geminiData.candidates?.[0]?.content?.parts?.[0]?.text || "";
 
     if (!candidateText.trim()) {
-      const local = generateLocalMockResponse(userMessage, currentPath, history);
+      const local = generateLocalMockResponse(userMessage, history);
       return NextResponse.json({
         reply: local.text,
         actionChips: local.actionChips || [],
@@ -236,7 +236,7 @@ ${retrieved.groundedSummary}
   } catch (error: unknown) {
     const errorMsg = error instanceof Error ? error.message : String(error);
     console.error("Ask Cold API error:", errorMsg);
-    const local = generateLocalMockResponse("general", "/");
+    const local = generateLocalMockResponse("general");
     return NextResponse.json({
       reply: local.text,
       actionChips: local.actionChips || [],

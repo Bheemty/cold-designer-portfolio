@@ -1,7 +1,9 @@
 "use client";
 
-import { useEffect, useRef, useState, useCallback } from "react";
+import { useEffect, useRef, useState, useCallback, useSyncExternalStore } from "react";
 import { sound } from "@/lib/sounds";
+
+const emptySubscribe = () => () => {};
 
 const HERO_REVEALED_KEY = "cold_designer_hero_revealed";
 
@@ -50,9 +52,12 @@ export default function HeroKokil() {
   const heroRef = useRef<HTMLElement>(null);
   const dotsGroupRef = useRef<SVGGElement>(null);
 
-  // Initialize revealed state as false for SSR consistency; restored on client mount in useEffect
-  const [isRevealed, setIsRevealed] = useState(false);
-  const [hintHidden, setHintHidden] = useState(false);
+  // Initialize revealed state as false on SSR; read persisted session state via useSyncExternalStore on client
+  const savedRevealed = useSyncExternalStore(emptySubscribe, getHeroRevealedState, () => false);
+  const [revealOverride, setRevealOverride] = useState<boolean | null>(null);
+  const [hintOverride, setHintOverride] = useState<boolean | null>(null);
+  const isRevealed = revealOverride ?? savedRevealed;
+  const hintHidden = hintOverride ?? savedRevealed;
   const hasCompletedRef = useRef(false);
   const [watTime, setWatTime] = useState("");
 
@@ -97,8 +102,8 @@ export default function HeroKokil() {
     hasCompletedRef.current = false;
     erasedCellsRef.current.clear();
     setHeroRevealedState(false);
-    setIsRevealed(false);
-    setHintHidden(false);
+    setRevealOverride(false);
+    setHintOverride(false);
 
     const heroEl = heroRef.current;
     if (heroEl) {
@@ -154,11 +159,8 @@ export default function HeroKokil() {
     const isDesktop = window.matchMedia("(hover: hover) and (pointer: fine)").matches;
 
     // Check saved session state on mount: if visitor completed reveal on a prior visit in this session, show revealed
-    const savedRevealed = getHeroRevealedState();
-    if (savedRevealed) {
+    if (getHeroRevealedState()) {
       hasCompletedRef.current = true;
-      setIsRevealed(true);
-      setHintHidden(true);
       document.documentElement.setAttribute("data-hero-revealed", "true");
       heroEl.classList.add("is-revealed");
     }
@@ -211,18 +213,6 @@ export default function HeroKokil() {
           cy: rect.top + rect.height / 2,
         };
       });
-    }
-
-    function getEyeMidpoint() {
-      if (eyeCenters.length === 0) {
-        return { mx: window.innerWidth / 2, my: window.innerHeight / 2 };
-      }
-      const sumX = eyeCenters.reduce((acc, c) => acc + c.cx, 0);
-      const sumY = eyeCenters.reduce((acc, c) => acc + c.cy, 0);
-      return {
-        mx: sumX / eyeCenters.length,
-        my: sumY / eyeCenters.length,
-      };
     }
 
     updateEyeCenters();
@@ -335,7 +325,7 @@ export default function HeroKokil() {
       lastX = x;
       lastY = y;
 
-      setHintHidden(true);
+      setHintOverride(true);
 
       const circle = document.createElementNS("http://www.w3.org/2000/svg", "circle");
       circle.setAttribute("cx", String(x));
@@ -424,7 +414,7 @@ export default function HeroKokil() {
         pts.forEach((pt) => addLocalDot(pt.x, pt.y, rect.width, rect.height));
         hasCompletedRef.current = true;
         setHeroRevealedState(true);
-        setIsRevealed(true);
+        setRevealOverride(true);
         heroEl.classList.add("is-revealed");
         isAutoSweeping = false;
         return;
@@ -469,7 +459,7 @@ export default function HeroKokil() {
           // Sweep complete: Hero is fully revealed
           hasCompletedRef.current = true;
           setHeroRevealedState(true);
-          setIsRevealed(true);
+          setRevealOverride(true);
           if (heroEl) {
             heroEl.classList.add("is-revealed");
           }
@@ -543,7 +533,7 @@ export default function HeroKokil() {
       window.addEventListener("mousemove", handleMouseMove, { passive: true });
     } else {
       // Mobile and tablet: Progressive unveiling runs automatically after brief discovery window
-      if (!savedRevealed) {
+      if (!getHeroRevealedState()) {
         scheduleAutoScratch();
       }
     }
@@ -579,7 +569,6 @@ export default function HeroKokil() {
 
     let touchStartX = 0;
     let touchStartY = 0;
-    let touchStartTime = 0;
     let isTouchScroll = false;
 
     const onHeroTouchStart = (e: TouchEvent) => {
@@ -587,7 +576,6 @@ export default function HeroKokil() {
       const t = e.touches[0];
       touchStartX = t.clientX;
       touchStartY = t.clientY;
-      touchStartTime = performance.now();
       isTouchScroll = false;
       // Immediately orient eyes toward the contact point
       directEyesTowards(t.clientX, t.clientY);
@@ -637,7 +625,7 @@ export default function HeroKokil() {
       }
       erasedCellsRef.current.clear();
       hasCompletedRef.current = false;
-      setHintHidden(false);
+      setHintOverride(false);
       lastX = null;
       lastY = null;
 

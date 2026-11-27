@@ -1,13 +1,8 @@
-import { ASK_COLD_KNOWLEDGE, KnowledgeProject } from "@/data/askColdKnowledge";
 import {
-  TAYE_PERSONA,
   TAYE_IDENTITY,
   TAYE_PERSONALITY,
   TAYE_PHILOSOPHY,
-  TAYE_SKILLS,
-  TAYE_EXPERIENCE,
   TAYE_PROJECTS,
-  TAYE_WORKING_STYLE,
   TAYE_AMBITIONS,
   TAYE_CHALLENGING_INQUIRIES,
   DetailedProjectKnowledge,
@@ -488,14 +483,12 @@ When unknown: Respond naturally without robotic error phrases, offering email co
  */
 export function generateLocalMockResponse(
   query: string,
-  currentPath: string = "/",
   history: ChatHistoryItem[] = []
 ): {
   text: string;
   actionChips?: { label: string; href?: string; action?: "enquiry" | "resume" | "link" }[];
 } {
   const norm = normalize(query).trim();
-  const rawTrimmed = query.trim();
   const intent = detectConversationalIntent(query, history);
 
   // 1. PRIVACY & CONFIDENTIALITY BOUNDARIES (Always run first!)

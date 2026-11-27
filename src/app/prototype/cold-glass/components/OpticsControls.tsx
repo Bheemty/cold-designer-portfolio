@@ -2,7 +2,7 @@
 
 import React from "react";
 import { useColdGlass } from "./ColdGlassEngine";
-import { Sliders, Sun, Moon, Info, Zap, Shield, Sparkles } from "lucide-react";
+import { Sliders, Sun, Moon } from "lucide-react";
 
 export function OpticsControls() {
   const {

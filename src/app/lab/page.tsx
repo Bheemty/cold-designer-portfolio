@@ -3,7 +3,7 @@
 import { useState, useRef, useEffect, useId } from "react";
 import Link from "next/link";
 import Image from "next/image";
-import { ArrowLeft, Volume2, VolumeX, Sparkles, Check, AlertCircle, RefreshCw } from "lucide-react";
+import { ArrowLeft, Volume2, VolumeX, Check, RefreshCw } from "lucide-react";
 import { sound } from "@/lib/sounds";
 import { useTheme } from "@/context/ThemeContext";
 import ScrollReveal from "@/components/motion/ScrollReveal";
@@ -109,20 +109,9 @@ export default function LabPage() {
   // EXPERIMENT 2: THE INTERFACE SWITCHER STATE
   // ─────────────────────────────────────────────────────────────
   const { theme: globalTheme, setTheme: setGlobalTheme } = useTheme();
-  const [activeTheme, setActiveTheme] = useState<"obsidian" | "paper" | "midnight">(
-    globalTheme === "light" ? "paper" : "obsidian"
-  );
+  const activeTheme: "obsidian" | "paper" = globalTheme === "light" ? "paper" : "obsidian";
   const [densityMode, setDensityMode] = useState<"spacious" | "compact">("spacious");
   const [highlightAction, setHighlightAction] = useState(false);
-
-  // Synchronize local preview theme with the active global theme
-  useEffect(() => {
-    if (globalTheme === "light" && activeTheme !== "paper") {
-      setActiveTheme("paper");
-    } else if (globalTheme === "dark" && activeTheme === "paper") {
-      setActiveTheme("obsidian");
-    }
-  }, [globalTheme, activeTheme]);
 
   // ─────────────────────────────────────────────────────────────
   // EXPERIMENT 3: TYPE & VISUAL HIERARCHY STATE
@@ -619,7 +608,6 @@ export default function LabPage() {
                   <button
                     type="button"
                     onClick={() => {
-                      setActiveTheme("obsidian");
                       setGlobalTheme("dark");
                       if (soundEnabled) sound.playClick();
                     }}
@@ -641,7 +629,6 @@ export default function LabPage() {
                   <button
                     type="button"
                     onClick={() => {
-                      setActiveTheme("paper");
                       setGlobalTheme("light");
                       if (soundEnabled) sound.playClick();
                     }}

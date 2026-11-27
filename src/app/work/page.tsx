@@ -3,8 +3,7 @@
 import { useState, useMemo, useEffect } from "react";
 import Link from "next/link";
 import Image from "next/image";
-import { Search, Grid, List, Filter, Eye, ArrowUpRight, Sparkles } from "lucide-react";
-import { motion } from "motion/react";
+import { Search, Grid, List, Filter, Eye, ArrowUpRight } from "lucide-react";
 import { sound } from "@/lib/sounds";
 import { PROJECTS, Project } from "@/data/projects";
 import ScrollReveal from "@/components/motion/ScrollReveal";

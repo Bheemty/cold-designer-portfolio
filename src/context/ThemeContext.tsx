@@ -1,7 +1,23 @@
 "use client";
 
-import React, { createContext, useContext, useEffect, useState, useCallback } from "react";
+import React, { createContext, useContext, useEffect, useState, useCallback, useSyncExternalStore } from "react";
 import { sound } from "@/lib/sounds";
+
+const emptySubscribe = () => () => {};
+
+function subscribeThemeStorage(callback: () => void) {
+  window.addEventListener("storage", callback);
+  return () => window.removeEventListener("storage", callback);
+}
+
+function readStoredTheme(): Theme {
+  try {
+    const saved = localStorage.getItem(STORAGE_KEY) as Theme | null;
+    return saved === "light" || saved === "dark" ? saved : "dark";
+  } catch {
+    return "dark";
+  }
+}
 
 export type Theme = "dark" | "light";
 
@@ -22,8 +38,14 @@ const ThemeContext = createContext<ThemeContextType>({
 const STORAGE_KEY = "cold-designer-theme";
 
 export function ThemeProvider({ children }: { children: React.ReactNode }) {
-  const [theme, setThemeState] = useState<Theme>("dark");
-  const [mounted, setMounted] = useState<boolean>(false);
+  const storedTheme = useSyncExternalStore(
+    subscribeThemeStorage,
+    readStoredTheme,
+    () => "dark" as Theme
+  );
+  const [themeOverride, setThemeOverride] = useState<Theme | null>(null);
+  const theme = themeOverride ?? storedTheme;
+  const mounted = useSyncExternalStore(emptySubscribe, () => true, () => false);
 
   const applyTheme = useCallback((t: Theme, animate = false) => {
     const root = document.documentElement;
@@ -54,26 +76,12 @@ export function ThemeProvider({ children }: { children: React.ReactNode }) {
   }, []);
 
   useEffect(() => {
-    setMounted(true);
-    try {
-      const saved = localStorage.getItem(STORAGE_KEY) as Theme | null;
-      if (saved === "light" || saved === "dark") {
-        setThemeState(saved);
-        applyTheme(saved, false);
-      } else {
-        // Requirement: Dark mode must be the default for every first-time visitor.
-        // Do not automatically follow the operating system's light-mode preference.
-        setThemeState("dark");
-        applyTheme("dark", false);
-      }
-    } catch {
-      applyTheme("dark", false);
-    }
-  }, [applyTheme]);
+    applyTheme(theme, false);
+  }, [theme, applyTheme]);
 
   const setTheme = useCallback(
     (newTheme: Theme) => {
-      setThemeState(newTheme);
+      setThemeOverride(newTheme);
       applyTheme(newTheme, true);
       try {
         localStorage.setItem(STORAGE_KEY, newTheme);

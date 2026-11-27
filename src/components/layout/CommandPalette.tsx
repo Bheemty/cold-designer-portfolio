@@ -1,9 +1,14 @@
 "use client";
 
-import { useState, useEffect, useRef, useMemo, useCallback } from "react";
+import { useState, useEffect, useRef, useMemo, useCallback, useSyncExternalStore } from "react";
 import { useRouter } from "next/navigation";
-import { Search, ArrowRight, CornerDownLeft, Volume2, VolumeX, Copy, Check, FileDown, ExternalLink } from "lucide-react";
+import { Search, CornerDownLeft } from "lucide-react";
 import { sound } from "@/lib/sounds";
+
+function subscribeSfxToggle(callback: () => void) {
+  window.addEventListener("cold:sfx_toggle", callback);
+  return () => window.removeEventListener("cold:sfx_toggle", callback);
+}
 
 interface CommandItem {
   id: string;
@@ -20,22 +25,15 @@ export default function CommandPalette() {
   const [isOpen, setIsOpen] = useState(false);
   const [query, setQuery] = useState("");
   const [selectedIndex, setSelectedIndex] = useState(0);
-  const [sfxEnabled, setSfxEnabled] = useState(false);
+  const sfxEnabled = useSyncExternalStore(
+    subscribeSfxToggle,
+    () => sound.isEnabled(),
+    () => false
+  );
   const [copied, setCopied] = useState(false);
 
   const inputRef = useRef<HTMLInputElement>(null);
   const listRef = useRef<HTMLDivElement>(null);
-
-  // Sync SFX state
-  useEffect(() => {
-    setSfxEnabled(sound.isEnabled());
-    const onToggle = (e: Event) => {
-      const customEvent = e as CustomEvent<{ enabled: boolean }>;
-      setSfxEnabled(customEvent.detail.enabled);
-    };
-    window.addEventListener("cold:sfx_toggle", onToggle);
-    return () => window.removeEventListener("cold:sfx_toggle", onToggle);
-  }, []);
 
   const openPalette = useCallback(() => {
     sound.playTick();
@@ -106,8 +104,7 @@ export default function CommandPalette() {
   }, []);
 
   const toggleSfx = useCallback(() => {
-    const next = sound.toggle();
-    setSfxEnabled(next);
+    sound.toggle();
   }, []);
 
   // Registry of commands
@@ -307,11 +304,6 @@ export default function CommandPalette() {
     );
   }, [commands, query]);
 
-  // Keep selected index bounded
-  useEffect(() => {
-    setSelectedIndex(0);
-  }, [query]);
-
   // Handle keyboard list navigation
   const handleKeyDown = (e: React.KeyboardEvent) => {
     if (e.key === "ArrowDown") {
@@ -361,7 +353,10 @@ export default function CommandPalette() {
             ref={inputRef}
             type="text"
             value={query}
-            onChange={(e) => setQuery(e.target.value)}
+            onChange={(e) => {
+              setQuery(e.target.value);
+              setSelectedIndex(0);
+            }}
             placeholder="Type a command, case study, or quick action..."
             className="w-full bg-transparent font-sans text-sm text-[#f2f1ec] placeholder-[#89919d]/60 focus:outline-none"
           />

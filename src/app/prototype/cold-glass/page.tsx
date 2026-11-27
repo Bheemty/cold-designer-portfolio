@@ -1,7 +1,7 @@
 "use client";
 
 import React from "react";
-import { ColdGlassProvider, ColdGlassSurface, useColdGlass } from "./components/ColdGlassEngine";
+import { ColdGlassProvider, useColdGlass } from "./components/ColdGlassEngine";
 import { ColdGlassNavbar } from "./components/ColdGlassNavbar";
 import { ColdGlassChat } from "./components/ColdGlassChat";
 import { MaterialComparison } from "./components/MaterialComparison";
@@ -9,15 +9,9 @@ import { OpticsControls } from "./components/OpticsControls";
 import {
   Sparkles,
   ShieldCheck,
-  Cpu,
   Layers,
   CheckCircle2,
-  AlertCircle,
-  Eye,
-  Sliders,
   ArrowRight,
-  Code2,
-  FileText,
 } from "lucide-react";
 
 function PrototypeInnerContent() {

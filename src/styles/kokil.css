@@ -103,7 +103,7 @@ html[data-theme="light"],
 .kokil-nav-links a {
   text-decoration: none;
   color: rgba(255, 255, 255, 0.75);
-  font-family: 'Poppins', sans-serif;
+  font-family: var(--font-poppins), sans-serif;
   font-size: 14px;
   font-weight: 500;
   padding: 8px 16px;
@@ -125,7 +125,7 @@ html[data-theme="light"],
   gap: 6px;
   text-decoration: none;
   color: #090b0f;
-  font-family: 'Poppins', sans-serif;
+  font-family: var(--font-poppins), sans-serif;
   font-size: 13px;
   font-weight: 600;
   padding: 8px 16px;
@@ -152,7 +152,7 @@ html[data-theme="light"],
   flex-shrink: 0;
   text-decoration: none;
   color: #FDFDFD;
-  font-family: 'Poppins', sans-serif;
+  font-family: var(--font-poppins), sans-serif;
   font-size: 13px;
   font-weight: 500;
   padding: 8px 18px;
@@ -431,7 +431,7 @@ html[data-theme="light"] .footer-theme-toggle:hover {
   display: flex;
   align-items: center;
   gap: 8px;
-  font-family: 'JetBrains Mono', ui-monospace, monospace;
+  font-family: var(--font-jetbrains-mono), ui-monospace, monospace;
   font-size: 11px;
   letter-spacing: 0.12em;
   text-transform: uppercase;
@@ -492,7 +492,7 @@ html[data-theme="light"] .footer-theme-toggle:hover {
 }
 
 .mobile-nav-item-index {
-  font-family: 'JetBrains Mono', ui-monospace, monospace;
+  font-family: var(--font-jetbrains-mono), ui-monospace, monospace;
   font-size: 12px;
   color: #89919d;
   margin-right: 14px;
@@ -502,7 +502,7 @@ html[data-theme="light"] .footer-theme-toggle:hover {
 }
 
 .mobile-nav-item-label {
-  font-family: 'Poppins', sans-serif;
+  font-family: var(--font-poppins), sans-serif;
   font-size: 24px;
   font-weight: 600;
   color: #FDFDFD;
@@ -540,7 +540,7 @@ html[data-theme="light"] .footer-theme-toggle:hover {
   background: #FDFDFD;
   color: #090b0f;
   text-decoration: none;
-  font-family: 'Poppins', sans-serif;
+  font-family: var(--font-poppins), sans-serif;
   font-weight: 600;
   font-size: 14px;
   box-shadow: 0 4px 14px rgba(0, 0, 0, 0.15);
@@ -556,7 +556,7 @@ html[data-theme="light"] .footer-theme-toggle:hover {
 }
 
 .mobile-nav-email-link {
-  font-family: 'JetBrains Mono', ui-monospace, monospace;
+  font-family: var(--font-jetbrains-mono), ui-monospace, monospace;
   font-size: 12px;
   color: #89919d;
   text-decoration: none;
@@ -745,7 +745,7 @@ html[data-hero-revealed="true"] #hero .cursor-hint {
   justify-content: center;
 }
 .hero-hello {
-  font-family: 'Poppins', sans-serif;
+  font-family: var(--font-poppins), sans-serif;
   font-weight: 500;
   font-size: clamp(18px, 2.2vw, 28px);
   color: var(--ink-dim);
@@ -753,7 +753,7 @@ html[data-hero-revealed="true"] #hero .cursor-hint {
   cursor: default;
 }
 .hero-title {
-  font-family: 'Inter Tight', 'Helvetica Neue', Arial, sans-serif;
+  font-family: var(--font-inter-tight), 'Helvetica Neue', Arial, sans-serif;
   font-weight: 800;
   font-size: clamp(48px, 11.5vw, 195px);
   line-height: 0.92;
@@ -838,7 +838,7 @@ html[data-hero-revealed="true"] #hero .cursor-hint {
   color: var(--hero-label-fg, #090b0f);
   border: 1px solid var(--hero-label-border, rgba(0, 0, 0, 0.14));
   box-shadow: var(--hero-label-shadow, 0 4px 14px rgba(0, 0, 0, 0.08));
-  font-family: 'Poppins', sans-serif;
+  font-family: var(--font-poppins), sans-serif;
   font-size: 13px;
   font-weight: 700;
   letter-spacing: 0.08em;
@@ -867,7 +867,7 @@ html[data-hero-revealed="true"] #hero .cursor-hint {
   color: var(--hero-label-fg, #090b0f);
   border: 1px solid var(--hero-label-border, rgba(0, 0, 0, 0.14));
   box-shadow: var(--hero-label-shadow, 0 4px 14px rgba(0, 0, 0, 0.08));
-  font-family: 'Poppins', sans-serif;
+  font-family: var(--font-poppins), sans-serif;
   font-size: 13px;
   font-weight: 700;
   letter-spacing: 0.08em;
@@ -891,7 +891,7 @@ html[data-hero-revealed="true"] #hero .cursor-hint {
 }
 .hero-desc {
   max-width: 440px;
-  font-family: 'Poppins', sans-serif;
+  font-family: var(--font-poppins), sans-serif;
   font-size: 17px;
   line-height: 1.55;
   color: var(--ink-dim);
@@ -907,7 +907,7 @@ html[data-hero-revealed="true"] #hero .cursor-hint {
   gap: 10px;
   padding: 15px 26px;
   border-radius: 999px;
-  font-family: 'Poppins', sans-serif;
+  font-family: var(--font-poppins), sans-serif;
   font-size: 14px;
   font-weight: 600;
   text-decoration: none;
@@ -934,7 +934,7 @@ html[data-hero-revealed="true"] #hero .cursor-hint {
   padding-top: 20px;
   padding-right: clamp(140px, 16vw, 210px);
   border-top: 1px solid var(--ink-line);
-  font-family: 'JetBrains Mono', ui-monospace, monospace;
+  font-family: var(--font-jetbrains-mono), ui-monospace, monospace;
   font-size: 11px;
   letter-spacing: 0.14em;
   text-transform: uppercase;
@@ -973,7 +973,7 @@ html[data-hero-revealed="true"] #hero .cursor-hint {
   z-index: 10;
 }
 .intro-label {
-  font-family: 'JetBrains Mono', ui-monospace, monospace;
+  font-family: var(--font-jetbrains-mono), ui-monospace, monospace;
   font-size: 13px;
   letter-spacing: 0.12em;
   text-transform: uppercase;
@@ -982,7 +982,7 @@ html[data-hero-revealed="true"] #hero .cursor-hint {
 }
 .intro-text {
   max-width: 1320px;
-  font-family: 'Poppins', sans-serif;
+  font-family: var(--font-poppins), sans-serif;
   font-size: clamp(28px, 3.8vw, 62px);
   font-weight: 500;
   line-height: 1.28;
@@ -1032,7 +1032,7 @@ html[data-hero-revealed="true"] #hero .cursor-hint {
   border: 1px solid rgba(255, 255, 255, 0.16);
   background: rgba(255, 255, 255, 0.03);
   color: rgba(255, 255, 255, 0.85);
-  font-family: 'Poppins', sans-serif;
+  font-family: var(--font-poppins), sans-serif;
   font-size: 15px;
   font-weight: 500;
   transition: border-color 0.2s, background 0.2s;
@@ -1046,7 +1046,7 @@ html[data-hero-revealed="true"] #hero .cursor-hint {
   align-items: center;
   gap: 12px;
   color: #FDFDFD;
-  font-family: 'Poppins', sans-serif;
+  font-family: var(--font-poppins), sans-serif;
   font-size: 17px;
   font-weight: 500;
   text-decoration: none;
@@ -1165,7 +1165,7 @@ html[data-hero-revealed="true"] #hero .cursor-hint {
   bottom: 28px;
   transform: translateX(-50%) rotate(180deg);
   writing-mode: vertical-rl;
-  font-family: 'JetBrains Mono', ui-monospace, monospace;
+  font-family: var(--font-jetbrains-mono), ui-monospace, monospace;
   font-size: 12px;
   letter-spacing: 0.12em;
   text-transform: uppercase;
@@ -1254,7 +1254,7 @@ html[data-hero-revealed="true"] #hero .cursor-hint {
 }
 .work-eyebrow {
   display: block;
-  font-family: 'JetBrains Mono', ui-monospace, monospace;
+  font-family: var(--font-jetbrains-mono), ui-monospace, monospace;
   font-size: 11px;
   letter-spacing: 0.14em;
   text-transform: uppercase;
@@ -1275,7 +1275,7 @@ html[data-theme="light"] .work-title-link:hover .work-title {
   color: #027a9e;
 }
 .work-title {
-  font-family: 'Poppins', sans-serif;
+  font-family: var(--font-poppins), sans-serif;
   font-size: clamp(20px, 1.7vw, 28px);
   font-weight: 600;
   line-height: 1.25;
@@ -1286,7 +1286,7 @@ html[data-theme="light"] .work-title-link:hover .work-title {
 .work-desc {
   margin: 0;
   max-width: 680px;
-  font-family: 'Poppins', sans-serif;
+  font-family: var(--font-poppins), sans-serif;
   font-size: clamp(13px, 1vw, 15px);
   line-height: 1.55;
   color: rgba(255, 255, 255, 0.7);
@@ -1321,7 +1321,7 @@ html[data-theme="light"] .work-title-link:hover .work-title {
   border-radius: 999px;
   background: rgba(255, 255, 255, 0.08);
   border: 1px solid rgba(255, 255, 255, 0.06);
-  font-family: 'JetBrains Mono', ui-monospace, monospace;
+  font-family: var(--font-jetbrains-mono), ui-monospace, monospace;
   font-size: 11px;
   letter-spacing: 0.04em;
   color: rgba(255, 255, 255, 0.8);
@@ -1341,7 +1341,7 @@ html[data-theme="light"] .work-title-link:hover .work-title {
   background: #FDFDFD;
   color: #090b0f;
   text-decoration: none;
-  font-family: 'Poppins', sans-serif;
+  font-family: var(--font-poppins), sans-serif;
   font-size: 12px;
   font-weight: 600;
   border-radius: 999px;
@@ -1449,7 +1449,7 @@ html[data-theme="light"] .work-title-link:hover .work-title {
   background: rgba(255, 255, 255, 0.05);
   border: 1px solid rgba(255, 255, 255, 0.12);
   color: rgba(255, 255, 255, 0.85);
-  font-family: 'JetBrains Mono', ui-monospace, monospace;
+  font-family: var(--font-jetbrains-mono), ui-monospace, monospace;
   font-size: 12px;
   letter-spacing: 0.06em;
   text-decoration: none;
@@ -1485,7 +1485,7 @@ html[data-theme="light"] .work-title-link:hover .work-title {
 }
 .work-conclusion-badge {
   display: inline-block;
-  font-family: 'JetBrains Mono', ui-monospace, monospace;
+  font-family: var(--font-jetbrains-mono), ui-monospace, monospace;
   font-size: 11px;
   letter-spacing: 0.12em;
   text-transform: uppercase;
@@ -1493,7 +1493,7 @@ html[data-theme="light"] .work-title-link:hover .work-title {
   margin-bottom: 10px;
 }
 .work-conclusion-heading {
-  font-family: 'Poppins', sans-serif;
+  font-family: var(--font-poppins), sans-serif;
   font-size: clamp(20px, 2.2vw, 28px);
   font-weight: 600;
   line-height: 1.25;
@@ -1501,7 +1501,7 @@ html[data-theme="light"] .work-title-link:hover .work-title {
   margin: 0 0 10px 0;
 }
 .work-conclusion-sub {
-  font-family: 'Poppins', sans-serif;
+  font-family: var(--font-poppins), sans-serif;
   font-size: 14px;
   line-height: 1.6;
   color: rgba(255, 255, 255, 0.65);
@@ -1515,7 +1515,7 @@ html[data-theme="light"] .work-title-link:hover .work-title {
   border-radius: 999px;
   background: #FDFDFD;
   color: #090b0f;
-  font-family: 'Poppins', sans-serif;
+  font-family: var(--font-poppins), sans-serif;
   font-size: 14px;
   font-weight: 600;
   text-decoration: none;
@@ -1573,7 +1573,7 @@ html[data-theme="light"] .work-title-link:hover .work-title {
   border-radius: 9999px;
   background: #FDFDFD;
   color: #090b0f;
-  font-family: 'Poppins', sans-serif;
+  font-family: var(--font-poppins), sans-serif;
   font-size: 15px;
   font-weight: 600;
   letter-spacing: -0.01em;
@@ -1623,7 +1623,7 @@ html[data-theme="light"] .work-title-link:hover .work-title {
   flex: none;
   writing-mode: vertical-rl;
   transform: rotate(180deg);
-  font-family: 'Poppins', sans-serif;
+  font-family: var(--font-poppins), sans-serif;
   font-size: clamp(40px, 4vw, 62px);
   font-weight: 700;
   letter-spacing: -0.02em;
@@ -1642,7 +1642,7 @@ html[data-theme="light"] .work-title-link:hover .work-title {
   width: min(100%, 1080px);
   aspect-ratio: 1000 / 545;
   container-type: inline-size;
-  font-family: 'Patrick Hand', 'Poppins', cursive;
+  font-family: var(--font-patrick-hand), var(--font-poppins), cursive;
   color: #1a1a1a;
 }
 .nb-cover {
@@ -1693,7 +1693,7 @@ html[data-theme="light"] .work-title-link:hover .work-title {
 }
 .nb-note--back::before { display: none; }
 .nb-note h3 {
-  font-family: 'Poppins', sans-serif;
+  font-family: var(--font-poppins), sans-serif;
   font-size: 1.6cqw;
   font-weight: 700;
   letter-spacing: 0.04em;
@@ -1837,7 +1837,7 @@ html[data-theme="light"] .work-title-link:hover .work-title {
   gap: 1cqw;
 }
 .nb-ghost {
-  font-family: 'Gochi Hand', 'Patrick Hand', cursive;
+  font-family: var(--font-gochi-hand), var(--font-patrick-hand), cursive;
   font-size: 3.6cqw;
   color: #bdbdbb;
 }
@@ -1856,7 +1856,7 @@ html[data-theme="light"] .work-title-link:hover .work-title {
   background: rgba(0, 0, 0, 0.06);
 }
 .nb-h {
-  font-family: 'Gochi Hand', 'Patrick Hand', cursive;
+  font-family: var(--font-gochi-hand), var(--font-patrick-hand), cursive;
   font-size: 3.6cqw;
   line-height: var(--lh);
   height: var(--lh);
@@ -1965,7 +1965,7 @@ html[data-theme="light"] .work-title-link:hover .work-title {
   border-radius: 99px;
   background: #1a1a1a;
   color: #FDFDFD;
-  font-family: 'Poppins', sans-serif;
+  font-family: var(--font-poppins), sans-serif;
   font-size: 1.45cqw;
   font-weight: 500;
   text-decoration: none;
@@ -2001,7 +2001,7 @@ html[data-theme="light"] .work-title-link:hover .work-title {
   border-radius: 99px;
   background: #FDFDFD;
   color: #1a1a1a;
-  font-family: 'Poppins', sans-serif;
+  font-family: var(--font-poppins), sans-serif;
   font-size: 1.15cqw;
   font-weight: 600;
   box-shadow: 0 0.3cqw 0.8cqw rgba(0, 0, 0, 0.25);
@@ -2049,7 +2049,7 @@ html[data-theme="light"] .work-title-link:hover .work-title {
   gap: 0.6cqw;
 }
 .nb-soon-title {
-  font-family: 'Gochi Hand', 'Patrick Hand', cursive;
+  font-family: var(--font-gochi-hand), var(--font-patrick-hand), cursive;
   font-size: 6cqw;
   line-height: 1;
   transform: rotate(-3deg);
@@ -2082,7 +2082,7 @@ html[data-theme="light"] .work-title-link:hover .work-title {
   border-radius: 0 1cqw 1cqw 0;
   background: var(--tab);
   color: #1a1a1a;
-  font-family: 'Patrick Hand', cursive;
+  font-family: var(--font-patrick-hand), cursive;
   font-size: 1.55cqw;
   writing-mode: vertical-rl;
   padding: 0 0 0 0.4cqw;
@@ -2236,7 +2236,7 @@ html[data-theme="light"] .work-title-link:hover .work-title {
   width: 100%;
 }
 .endorsement-quote {
-  font-family: 'Poppins', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-family: var(--font-poppins), -apple-system, BlinkMacSystemFont, sans-serif;
   font-size: clamp(22px, 3.2vw, 44px);
   font-weight: 500;
   line-height: 1.35;
@@ -2266,7 +2266,7 @@ html[data-theme="light"] .work-title-link:hover .work-title {
   gap: 4px;
 }
 .endorsement-author-name {
-  font-family: 'Inter Tight', 'Poppins', sans-serif;
+  font-family: var(--font-inter-tight), var(--font-poppins), sans-serif;
   font-size: clamp(18px, 1.8vw, 24px);
   font-weight: 700;
   color: #FDFDFD;
@@ -2274,7 +2274,7 @@ html[data-theme="light"] .work-title-link:hover .work-title {
   margin: 0;
 }
 .endorsement-author-role {
-  font-family: 'JetBrains Mono', ui-monospace, monospace;
+  font-family: var(--font-jetbrains-mono), ui-monospace, monospace;
   font-size: 13px;
   color: #89919d;
   letter-spacing: 0.02em;
@@ -2288,7 +2288,7 @@ html[data-theme="light"] .work-title-link:hover .work-title {
   border: 1px solid rgba(255, 255, 255, 0.12);
   background: rgba(255, 255, 255, 0.03);
   padding: 8px 16px;
-  font-family: 'JetBrains Mono', ui-monospace, monospace;
+  font-family: var(--font-jetbrains-mono), ui-monospace, monospace;
   font-size: 12px;
   color: #a9ddf0;
 }
@@ -2319,7 +2319,7 @@ html[data-theme="light"] .work-title-link:hover .work-title {
   align-items: start;
 }
 .contact-title {
-  font-family: 'Inter Tight', 'Helvetica Neue', Arial, sans-serif;
+  font-family: var(--font-inter-tight), 'Helvetica Neue', Arial, sans-serif;
   font-weight: 800;
   font-size: clamp(40px, 4.8vw, 92px);
   line-height: 0.98;
@@ -2338,7 +2338,7 @@ html[data-theme="light"] .work-title-link:hover .work-title {
   margin-top: clamp(36px, 4vw, 56px);
 }
 .contact-email {
-  font-family: 'Poppins', sans-serif;
+  font-family: var(--font-poppins), sans-serif;
   font-size: clamp(20px, 2.3vw, 34px);
   font-weight: 500;
   color: #FDFDFD;
@@ -2421,14 +2421,14 @@ html[data-theme="light"] .work-title-link:hover .work-title {
 }
 .contact-name {
   display: block;
-  font-family: 'Poppins', sans-serif;
+  font-family: var(--font-poppins), sans-serif;
   font-size: 18px;
   font-weight: 500;
 }
 .contact-desc {
   display: block;
   margin-top: 2px;
-  font-family: 'Poppins', sans-serif;
+  font-family: var(--font-poppins), sans-serif;
   font-size: 14px;
   color: rgba(255, 255, 255, 0.5);
 }
@@ -2452,7 +2452,7 @@ html[data-theme="light"] .work-title-link:hover .work-title {
   margin-top: clamp(80px, 9vw, 130px);
   padding-top: 28px;
   border-top: 1px solid rgba(255, 255, 255, 0.1);
-  font-family: 'Poppins', sans-serif;
+  font-family: var(--font-poppins), sans-serif;
   font-size: 14px;
   color: rgba(255, 255, 255, 0.45);
 }
@@ -2545,7 +2545,7 @@ html[data-theme="light"] .work-title-link:hover .work-title {
   background: #1a1a1a;
   color: #FDFDFD;
   border: 0;
-  font-family: 'Poppins', sans-serif;
+  font-family: var(--font-poppins), sans-serif;
   font-size: 1.45cqw;
   font-weight: 600;
   cursor: pointer;
@@ -2557,7 +2557,7 @@ html[data-theme="light"] .work-title-link:hover .work-title {
   box-shadow: 0 0 0 #000;
 }
 .nb-lab-counter {
-  font-family: 'Patrick Hand', cursive;
+  font-family: var(--font-patrick-hand), cursive;
   font-size: 2.1cqw;
   color: #1a1a1a;
 }
@@ -2566,7 +2566,7 @@ html[data-theme="light"] .work-title-link:hover .work-title {
   padding: 0.6cqw 1.4cqw;
   border-radius: 99px;
   border: 0;
-  font-family: 'Poppins', sans-serif;
+  font-family: var(--font-poppins), sans-serif;
   font-size: 1.2cqw;
   font-weight: 600;
   cursor: pointer;
@@ -2597,7 +2597,7 @@ html[data-theme="light"] .work-title-link:hover .work-title {
   border: 0.16cqw solid #1a1a1a;
   background: transparent;
   color: #1a1a1a;
-  font-family: 'Poppins', sans-serif;
+  font-family: var(--font-poppins), sans-serif;
   font-size: 1.35cqw;
   font-weight: 500;
   cursor: pointer;
@@ -2613,7 +2613,7 @@ html[data-theme="light"] .work-title-link:hover .work-title {
   border-radius: 99px;
   background: #f0f0ee;
   border: 0.16cqw solid #bdbdbb;
-  font-family: 'Patrick Hand', cursive;
+  font-family: var(--font-patrick-hand), cursive;
   font-size: 1.8cqw;
   color: #4a4a4a;
   cursor: pointer;
@@ -2665,7 +2665,7 @@ html[data-theme="light"] .work-title-link:hover .work-title {
   min-width: 0;
 }
 .contact-direct-label {
-  font-family: 'JetBrains Mono', ui-monospace, monospace;
+  font-family: var(--font-jetbrains-mono), ui-monospace, monospace;
   font-size: 11px;
   letter-spacing: 0.12em;
   text-transform: uppercase;
@@ -2674,7 +2674,7 @@ html[data-theme="light"] .work-title-link:hover .work-title {
   margin-bottom: 2px;
 }
 .contact-direct-address {
-  font-family: 'Poppins', sans-serif;
+  font-family: var(--font-poppins), sans-serif;
   font-size: clamp(16px, 1.8vw, 22px);
   font-weight: 600;
   color: #090b0f;
@@ -2709,7 +2709,7 @@ html[data-theme="light"] .work-title-link:hover .work-title {
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  font-family: 'JetBrains Mono', ui-monospace, monospace;
+  font-family: var(--font-jetbrains-mono), ui-monospace, monospace;
   font-size: 12px;
   letter-spacing: 0.06em;
   color: rgba(255, 255, 255, 0.7);

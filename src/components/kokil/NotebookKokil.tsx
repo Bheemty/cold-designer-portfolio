@@ -82,7 +82,7 @@ export default function NotebookKokil() {
   // Interactive sheet 4 state (Design Playground preview)
   const [previewState, setPreviewState] = useState<"idle" | "loading" | "success">("idle");
   const [previewDensity, setPreviewDensity] = useState<"spacious" | "compact">("spacious");
-  const [labSoundOn, setLabSoundOn] = useState<boolean>(true);
+  const labSoundOn = true;
 
   function handleTestState() {
     if (previewState !== "idle") return;
@@ -145,8 +145,9 @@ export default function NotebookKokil() {
   }, []);
 
   useEffect(() => {
+    const timers = timersRef.current;
     return () => {
-      timersRef.current.forEach((t) => clearTimeout(t));
+      timers.forEach((t) => clearTimeout(t));
     };
   }, []);
 
@@ -549,7 +550,7 @@ export default function NotebookKokil() {
                   {/* Row 1: Button Feedback Lifecycle */}
                   <div className="nb-lab-row">
                     <div style={{ display: "flex", flexDirection: "column", gap: "0.2cqw" }}>
-                      <span style={{ fontSize: "1.2cqw", fontFamily: "'Poppins', sans-serif", fontWeight: 600, color: "#1a1a1a" }}>
+                      <span style={{ fontSize: "1.2cqw", fontFamily: "var(--font-poppins), sans-serif", fontWeight: 600, color: "#1a1a1a" }}>
                         Button State Lifecycle
                       </span>
                       <span style={{ fontSize: "1cqw", color: "#666" }}>
@@ -571,7 +572,7 @@ export default function NotebookKokil() {
                   {/* Row 2: Ergonomic Density Switcher */}
                   <div className="nb-lab-row">
                     <div style={{ display: "flex", flexDirection: "column", gap: "0.2cqw" }}>
-                      <span style={{ fontSize: "1.2cqw", fontFamily: "'Poppins', sans-serif", fontWeight: 600, color: "#1a1a1a" }}>
+                      <span style={{ fontSize: "1.2cqw", fontFamily: "var(--font-poppins), sans-serif", fontWeight: 600, color: "#1a1a1a" }}>
                         Ergonomic Density
                       </span>
                       <span style={{ fontSize: "1cqw", color: "#666" }}>

@@ -5,16 +5,12 @@ import { ColdGlassSurface, useColdGlass } from "./ColdGlassEngine";
 import {
   Layers,
   Sparkles,
-  Eye,
-  Sliders,
   CheckCircle2,
   AlertTriangle,
-  Flame,
-  Maximize2,
 } from "lucide-react";
 
 export function MaterialComparison() {
-  const { theme, refractionMode, setRefractionMode, refractionScale, setRefractionScale } =
+  const { theme, refractionMode, setRefractionMode, refractionScale } =
     useColdGlass();
   const [selectedBackground, setSelectedBackground] = useState<number>(0);
   const isDark = theme === "dark";

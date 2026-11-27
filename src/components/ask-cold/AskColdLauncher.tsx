@@ -1,7 +1,7 @@
 "use client";
 
 import React from "react";
-import { Sparkles, MessageSquare, X } from "lucide-react";
+import { Sparkles, X } from "lucide-react";
 import { sound } from "@/lib/sounds";
 import MagneticButton from "@/components/ui/MagneticButton";
 

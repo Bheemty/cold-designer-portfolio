@@ -1,7 +1,7 @@
 "use client";
 
 import React from "react";
-import { X, ShieldCheck, Trash2, Check, RefreshCw } from "lucide-react";
+import { X, ShieldCheck, Trash2, Check } from "lucide-react";
 import { sound } from "@/lib/sounds";
 
 interface AskColdPreferencesProps {
