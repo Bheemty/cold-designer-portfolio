@@ -424,14 +424,13 @@ ${TAYE_PHILOSOPHY.principles.map((p) => `- ${p.title}: ${p.statement} — ${p.el
 Influences: Tadao Ando (concrete geometry & quiet structural honesty), Dieter Rams (reductionism, 'less but better'), Josef Müller-Brockmann (Swiss grid & typography discipline).
 
 SKILLS & TECHNICAL CAPABILITIES (Category D):
-Established Core: Figma (auto-layout 5.0, variables, tokens), Conversational UX (WhatsApp triage), Design Systems, Enterprise SaaS dashboards, Mobile ergonomics (iOS/Android).
-Developing Technical: Next.js App Router, React 19, TypeScript, Tailwind CSS, React Native (Expo SDK 57), GSAP, Web Audio API.
-Primary Tools: Figma, Figjam, Adobe Photoshop, Canva, Grain, Teams, Slack, VS Code.
+Established Core: Figma (auto-layout, variables, design systems), Adobe Photoshop, Canva, Conversational UX (WhatsApp triage), Web & Mobile Product Design (~2 years self-taught practice).
+Exploratory Direction: Design Engineering and AI-Assisted Creative Development—Taye directs AI tools with product thinking, UX/visual direction, and design decisions, reviews the generated output in browser, and requests refinements rather than claiming independent frontend coding mastery.
 
 PROFESSIONAL EXPERIENCE (Category E):
-- Medesy Technologies (2024–Present, Employment): Product Designer. WhatsApp-first healthcare triage gateway and web service portal.
-- Greall Technologies (2023–2024, Employment): Product Designer. Corporate brand identity evolution and fintech web architecture overhaul.
-- Cold Designer Studio (2023–Present, Studio Practice): Lead Product Designer & Design Technologist. Leading Spot, PROfile, QuickEats, Raven Bank sprint, 9jaTrip.
+- Medesy Technologies (Current Employment): Product Designer. User-facing WhatsApp healthcare triage gateway and web service entry point (NDA compliant).
+- Greall (Previous Company Work): Product Designer. Public website rebrand (greall.com) and visual product presentation (NDA compliant).
+- Cold Designer Studio (Ongoing Practice): Product Designer. Client & freelance work including 9jaTrip (live transit) and PAAI (client product personally designed, still in development), plus personal UI/UX case studies and AI-assisted prototypes (BuyBuddy, Stillwater Hall, Somewhere Hotel).
 
 WORKING STYLE & FEEDBACK (Category G):
 Collaboration approach: Open, iterative collaboration in wireframes before high-fidelity visual polish. No 'big reveals'.
@@ -440,7 +439,7 @@ Communication: Dedicated weekly syncs, async Slack/Teams updates, Loom walkthrou
 Deadlines: Estimates based on deliverable depth; proactive communication if scope expands.
 
 INTERESTS & AMBITIONS (Category H):
-Currently Learning: Advanced shaders & performant WebGL interactions, React Native Reanimated 3, and AI agentic UX architectures.
+Currently Learning: Design Engineering principles, AI-assisted creative prototyping workflows, and conversational/agentic AI UX.
 Long-Term Vision: ${TAYE_AMBITIONS.longTermDirection.vision}
 Outside Design: ${TAYE_AMBITIONS.interestsOutsideDesign.map((i) => `${i.interest}: ${i.description}`).join("; ")}
 
@@ -667,7 +666,7 @@ export function generateLocalMockResponse(
 
     if (/design system|token/i.test(norm)) {
       return {
-        text: `A **Design System** is a unified single source of truth connecting reusable design components in Figma with production code in Next.js or React. By structuring visual variables into semantic design tokens (like \`color-bg-primary\` or \`space-4\`), designers and developers share an exact vocabulary, ensuring zero layout shift and rapid feature development.`,
+        text: `A **Design System** acts as a shared source of truth connecting reusable components and variables in Figma with clean implementation specs. By naming colors and spacing clearly across light and dark modes, designers and engineering teams ship consistently without guesswork.`,
         actionChips: [
           { label: "Visit The Lab", href: "/lab" },
           { label: "Inspect Spot Case Study", href: "/work/spot" },
@@ -825,7 +824,7 @@ export function generateLocalMockResponse(
     };
   }
 
-  if (/more (of a|interested in)? ?(designer or developer|design or development|code or design)/i.test(norm)) {
+  if (/frontend developer|design engineer|more (of a|interested in)? ?(designer or developer|design or development|code or design)/i.test(norm)) {
     const item = TAYE_CHALLENGING_INQUIRIES[7];
     return {
       text: item.recommendedResponse,
@@ -860,7 +859,7 @@ export function generateLocalMockResponse(
   // 18. AMBITIONS & CURRENT LEARNING
   if (/currently learning|what are you learning|learning right now|future direction|ambitions|career aspirations/i.test(norm)) {
     return {
-      text: `Right now, I'm actively deepening my skills in three key areas:\n\n1. **Advanced Shaders & WebGL Interaction**: Mastering performant canvas shaders and spatial web surfaces that elevate interfaces without draining device battery.\n2. **React Native Mobile Architecture**: Building deeper fluency in Expo SDK, Reanimated 3, and private on-device SQLite databases (as in my [Nova Wellness](/lab) concept).\n3. **AI Agentic UX**: Exploring how intelligent representations and autonomous agents should communicate naturally without falling into the uncanny valley.\n\nLong-term, my vision is to grow Cold Designer into an internationally renowned independent studio known for ruthless clarity and atmospheric craft.`,
+      text: `Right now, I'm focused on growing at the edge between Product Design and interactive execution:\n\n1. **Design Engineering Exploration**: Understanding how motion pacing, responsive layout physics, and UI component states behave in real browsers.\n2. **AI-Assisted Creative Development**: Refining how I direct AI tools with strong UX and visual standards, evaluate interactive builds critically, and iterate quickly.\n3. **Conversational & AI Product UX**: Designing transparent confirmation gates (like my client work on PAAI) so AI products feel empowering rather than unpredictable.\n\nLong-term, my vision is to grow Cold Designer into an independent design practice recognized for ruthless clarity and atmospheric craft.`,
       actionChips: [
         { label: "Explore The Lab", href: "/lab" },
         { label: "Read Full Bio", href: "/about" },
@@ -871,7 +870,7 @@ export function generateLocalMockResponse(
   // 19. IDENTITY & EDUCATION (Strictly when asked about who Taye is, journey, study)
   if (/where did you study|study design|vephla|education|how did you get into design|journey into design|why did you become a/i.test(norm)) {
     return {
-      text: `My journey into product design started with an obsession for how software works beneath the surface. I was fascinated by the contrast between tools that feel effortless and software that leaves people exhausted.\n\nI sharpened my craft through intensive design study at **Vephla University (VephlaUni Africa)**, paired with continuous self-directed learning in interaction design, typography systems, and frontend engineering. Vephla recognized my transition as one of their featured tech alumni success stories when I broke into the industry. Since then, I've designed for Greall Technologies, architected WhatsApp healthcare triage at Medesy Technologies, and established Cold Designer Studio.`,
+      text: `My journey into product design comes from around two years of focused, self-taught craft combined with real-world product work.\n\nStarting in **Figma, Photoshop, and Canva**, I trained my eye by breaking down why everyday products either calm users or overwhelm them. Since then, I've designed website and product work at Greall and Medesy Technologies, shipped freelance transit UX on 9jaTrip, and started directing AI tools to bring interactive prototypes to life.`,
       actionChips: [
         { label: "Read Full Bio", href: "/about" },
         { label: "Download Resume", href: "/Taye%20Abolarin-Product%20Designer-Resume.pdf", action: "resume" },
@@ -882,7 +881,7 @@ export function generateLocalMockResponse(
 
   if (/why cold|what does cold mean|why did you name|doctrine of cold|meaning of cold/i.test(norm)) {
     return {
-      text: `I chose the moniker **Cold Designer** because in a digital landscape filled with over-stimulating decoration, intrusive banners, and generic templates, **"Cold" represents my intentional commitment to clarity**.\n\nTo me, Cold is not emotional detachment. Cold is the temperature of clear thinking. It is my disciplined elimination of non-essential noise until an interface feels effortless, functional, and grounded in human reality. Whether designing emergency healthcare triage on WhatsApp or structuring an enterprise HR dashboard, my goal is always the same: respect the user's finite time and attention.`,
+      text: `I chose the moniker **Cold Designer** because in a digital landscape filled with over-stimulating decoration, intrusive banners, and generic templates, **"Cold" represents my intentional commitment to clarity**.\n\nTo me, Cold is not emotional detachment. Cold is the temperature of clear thinking. It is my disciplined elimination of non-essential noise until an interface feels effortless, functional, and grounded in human reality. Whether designing healthcare triage on WhatsApp or structuring a personal digital vault, my goal is always the same: respect the user's finite time and attention.`,
       actionChips: [
         { label: "Read Design Ethos", href: "/about" },
         { label: "Explore Case Studies", href: "/work" },
@@ -892,7 +891,7 @@ export function generateLocalMockResponse(
 
   if (/what is good design|good product design|design philosophy|how do you approach design|balance aesthetics/i.test(norm)) {
     return {
-      text: `My core design creed is: *"An interface should feel obvious, not because it is trivial to design, but because every layer of confusion has been stripped away."*\n\nTo me, balancing aesthetics and functionality means:\n1. **Aesthetics create trust; functionality delivers respect**: Visual polish is hollow without reliable workflows.\n2. **Clarity as a discipline**: Subtracting decorative clutter so the user's path is intuitive.\n3. **Meeting users in their reality**: Like designing healthcare triage on WhatsApp (MEDesy) where users already communicate.\n4. **Design-to-code fidelity**: Ensuring Figma files translate into production code with zero layout shift.`,
+      text: `My core design creed is: *"An interface should feel obvious, not because it is trivial to design, but because every layer of confusion has been stripped away."*\n\nTo me, balancing aesthetics and functionality means:\n1. **Aesthetics create trust; functionality delivers respect**: Visual polish is hollow without reliable workflows.\n2. **Clarity as a discipline**: Subtracting decorative clutter so the user's path is intuitive.\n3. **Meeting users in their reality**: Like designing healthcare triage on WhatsApp (MEDesy) where users already communicate.\n4. **Testing interactions early**: Using Figma flows and AI-assisted prototypes to refine UX before production launch.`,
       actionChips: [
         { label: "Explore The Lab", href: "/lab" },
         { label: "Read About My Practice", href: "/about" },
@@ -900,9 +899,9 @@ export function generateLocalMockResponse(
     };
   }
 
-  if (/what kind of designer|what type of designer|kind of design do you do/i.test(norm)) {
+  if (/what kind of designer|what type of designer|kind of design do you do|what (does|do) (he|taye|you) do\b/i.test(norm)) {
     return {
-      text: `I'm a **Product Designer and Design Technologist** who bridges systems thinking with frontend engineering reality. I specialize in turning complex, high-friction digital workflows (like emergency healthcare triage on [MEDesy](/work/medesy) or enterprise HR on [PROfile](/work/profile)) into clean, intuitive products where every layer of confusion has been stripped away.\n\nI focus on mobile ergonomics, design token architectures, and building interfaces that feel obvious from the very first touch.`,
+      text: `I'm a **Product Designer** exploring **Design Engineering and AI-assisted creative development**. I turn complex digital workflows (like telehealth triage on [MEDesy](/work/medesy), transit on [9jaTrip](/work/9jatrip), or client AI finance flows on [PAAI](/work/paai)) into clear, intuitive experiences.\n\nI work primarily across product framing, UX flows, and Figma design systems, while partnering with AI tools to bring personal prototypes and creative web concepts to life.`,
       actionChips: [
         { label: "Read Design Philosophy", href: "/about" },
         { label: "Explore Case Studies", href: "/work" },
@@ -922,10 +921,10 @@ export function generateLocalMockResponse(
     };
   }
 
-  // 21. EMPLOYMENT HISTORY
-  if (/where have you worked|employment history|work history|where has he worked|past roles|experience at medesy/i.test(norm)) {
+  // 21. EMPLOYMENT HISTORY & DESIGN EXPERIENCE
+  if (/where have you worked|employment history|work history|where has he worked|past roles|experience at medesy|experience with product design|product design experience|how much experience/i.test(norm)) {
     return {
-      text: `My verified professional experience includes:\n\n- **Medesy Technologies (2024–Present, Employment)**: Product Designer. Architected a structured WhatsApp-first healthcare triage gateway and web service portal connecting patients with licensed Nigerian doctors.\n- **Greall Technologies (2023–2024, Employment)**: Product Designer. Art-directed corporate brand evolution and responsive fintech web architecture.\n- **Cold Designer Studio (2023–Present, Studio Practice)**: Lead Product Designer & Design Technologist. Directing [Spot](/work/spot) (8-week cross-functional lead), [PROfile](/work/profile), [QuickEats](/work/quickeats), and [Raven Bank](/work/raven-bank).`,
+      text: `My design experience spans company work, client/freelance projects, and personal exploration:\n\n- **Medesy Technologies (Current Employment)**: Product Designer. User-facing WhatsApp triage flows and web gateway architecture (NDA compliant).\n- **Greall (Previous Company Work)**: Product Designer. Redesigned the public Greall company website at greall.com.\n- **Client & Freelance Work**: [9jaTrip](/work/9jatrip) (live interstate transit product) and [PAAI](/work/paai) (client mobile product personally designed, currently in development).\n- **Personal Projects & AI-Assisted Concepts**: Case studies including [Spot](/work/spot), [PROfile](/work/profile), [QuickEats](/work/quickeats), [Will](/work/will), plus AI-assisted prototypes ([BuyBuddy](/work/buybuddy), [Stillwater Hall](/work/stillwater), [Somewhere Hotel](/work/somewhere-hotel)).`,
       actionChips: [
         { label: "Download Resume (PDF)", href: "/Taye%20Abolarin-Product%20Designer-Resume.pdf", action: "resume" },
         { label: "Connect on LinkedIn", href: "https://www.linkedin.com/in/taye-abolarin-b503b0240/" },
@@ -937,7 +936,7 @@ export function generateLocalMockResponse(
   // 22. MOBILE APP DESIGN (Only if not asking about a specific project)
   if (!/paai|raven|quickeat|spot|profile|medesy|9ja|nova/i.test(norm) && /\b(mobile|mobile app|mobile apps|ios|android)\b/i.test(norm)) {
     return {
-      text: `Yes, **mobile application design is one of my core specializations** across iOS and Android. I focus on platform-native ergonomics, responsive layout hierarchies, and dual light/dark themes.\n\nFeatured mobile case studies:\n- [PAAI](/work/paai): Autonomous personal AI assistant and financial operations system with an adaptive dual-theme architecture.\n- [QuickEats](/work/quickeats): 45-board consumer mobile app with 20-minute meal planning, smart pantry matching, and dual light/dark themes.\n- [Raven Bank](/work/raven-bank): Rapid 48-hour mobile banking sprint featuring single-tap P2P beneficiary transfers.\n- [9jaTrip](/work/9jatrip): Intercity transit booking app with terminal hub selection, seat maps, and QR boarding passes.\n- [PROfile](/work/profile): Mobile companion for enterprise employees featuring one-tap clock-in and leave management.`,
+      text: `Yes, **mobile application design is one of my core focuses** across iOS and Android. I focus on platform-native ergonomics, clear hierarchy, and dual light/dark themes.\n\nSelected mobile work:\n- [PAAI](/work/paai): Client mobile AI finance product (in development) with dual-theme verification gates.\n- [QuickEats](/work/quickeats): Personal 45-board meal planning concept with dual light/dark themes.\n- [Raven Bank](/work/raven-bank): Personal 48-hour mobile banking sprint simplifying transfers and balance privacy.\n- [9jaTrip](/work/9jatrip): Freelance intercity transit booking app with seat selection and QR boarding passes.\n- [PROfile](/work/profile): Personal HRMS case study with an employee self-service mobile companion.`,
       actionChips: [
         { label: "Inspect PAAI", href: "/work/paai" },
         { label: "Inspect QuickEats", href: "/work/quickeats" },
@@ -950,7 +949,7 @@ export function generateLocalMockResponse(
   // 23. SPECIFIC PROJECT INQUIRIES
   if (/paai|personal ai|autonomous ai assistant/i.test(norm)) {
     return {
-      text: `**PAAI** is an autonomous personal AI mobile application I designed that bridges natural language conversational intelligence with verified financial execution.\n\nKey architectural pillars:\n- **Intent-to-Card Verification**: The AI parses conversational instructions (e.g. split bills, send money) but surfaces a visual, structured confirmation card requiring biometric Face ID before executing funds movement.\n- **Adaptive Dual-Theme System**: Built from the ground up with semantic design tokens ensuring WCAG AAA contrast across both OLED obsidian dark mode and clean daylight light mode.\n- **Unified Multi-Currency Wallet**: Instant access to virtual cards, spend analytics, and automated transaction ledgers.`,
+      text: `**PAAI** is a **client project I personally designed**, pairing natural-language financial prompts with clear intent-to-card confirmation gates across Dark and Light themes.\n\nThe product is **currently in development and has not launched yet**—focusing first on user trust, clear transaction confirmation cards, and accessible dual-mode hierarchy.`,
       actionChips: [
         { label: "Inspect PAAI Case Study", href: "/work/paai" },
         { label: "Explore Work Archive", href: "/work" },
@@ -1021,7 +1020,7 @@ export function generateLocalMockResponse(
 
   if (/nova|wellness|mood|journal/i.test(norm)) {
     return {
-      text: `**Nova Wellness** is a supportive mobile companion I designed and built using React Native (Expo SDK 57). It features mindful mood check-ins, AssemblyAI voice journaling with editable transcriptions, reflective conversation via Gemini, and strict on-device data persistence so personal entries remain completely confidential.`,
+      text: `**Nova Wellness** is a supportive personal mobile exploration I designed and brought into interactive Expo prototyping through an AI-assisted workflow. It explores mindful mood check-ins, voice reflection transcripts, and privacy-first on-device storage.`,
       actionChips: [
         { label: "View GitHub Repository", href: "https://github.com/Bheemty/nova-wellness" },
         { label: "Explore The Lab", href: "/lab" },
@@ -1029,10 +1028,92 @@ export function generateLocalMockResponse(
     };
   }
 
+  if (/greall/i.test(norm)) {
+    return {
+      text: `At **Greall** (previous company work), I served as **Product Designer** focused on the public website rebrand at [greall.com](https://greall.com/). I refreshed the visual identity with approachable typography and purple/neutral accents, and organized the product showcase covering *Greall Socials* (live) alongside upcoming *Greall Pay* and *Greall E-commerce* previews while keeping internal systems confidential under NDA.`,
+      actionChips: [
+        { label: "Inspect Greall Case Study", href: "/work/greall-website" },
+        { label: "Visit greall.com", href: "https://greall.com/" },
+      ],
+    };
+  }
+
+  if (/buy\s*buddy|buybuddy|storefront/i.test(norm)) {
+    return {
+      text: `**BuyBuddy** is a **personal project** I designed and built through AI-assisted prototyping. It pairs a simple seller dashboard (Products, Orders, Wallet views) with an account-free buyer storefront where shoppers browse categorized products and prepare structured sample order requests.`,
+      actionChips: [
+        { label: "Inspect BuyBuddy Case Study", href: "/work/buybuddy" },
+        { label: "Explore Interactive Concept", href: "https://buybuddy-bheemty.netlify.app/" },
+      ],
+    };
+  }
+
+  if (/stillwater|concert/i.test(norm)) {
+    return {
+      text: `**Stillwater Hall** is a **personal AI-assisted concert-booking web experience**. It walks visitors sequentially from an evening venue exterior through the lobby and illuminated auditorium stage down to front and rear seat-row perspectives before ticket booking.`,
+      actionChips: [
+        { label: "Inspect Stillwater Case Study", href: "/work/stillwater" },
+        { label: "Explore Interactive Concept", href: "https://stillwater-concert-experience.vercel.app/" },
+      ],
+    };
+  }
+
+  if (/somewhere|hotel/i.test(norm)) {
+    return {
+      text: `**Somewhere Hotel** is a **personal AI-assisted spatial web concept** exploring architectural daylight transitions and calm, suite-first hospitality discovery without countdown timers or clutter.`,
+      actionChips: [
+        { label: "Inspect Somewhere Case Study", href: "/work/somewhere-hotel" },
+        { label: "Explore Interactive Concept", href: "https://somewhere-hotel.vercel.app/" },
+      ],
+    };
+  }
+
+  if (/\bwill\b|digital legacy|digital vault/i.test(norm)) {
+    return {
+      text: `**Will (Digital Legacy)** is a **personal UX case study** I designed for web and mobile. It helps users organize passwords, documents, digital assets, and personal notes in a calm vault, assign trusted beneficiaries with scoped access, and configure inactivity rules.`,
+      actionChips: [
+        { label: "Inspect Will Case Study", href: "/work/will" },
+        { label: "Examine on Behance", href: "https://www.behance.net/gallery/246038879/Will-Digital-Legacy-UX-Case-Study" },
+      ],
+    };
+  }
+
+  if (/agri|agrivillage|farm/i.test(norm)) {
+    return {
+      text: `**AgriVillage** is a **personal concept** exploring an icon-first mobile marketplace and cooperative batch pooling workflow connecting smallholder farmers with wholesale buyers and regional price benchmarks.`,
+      actionChips: [
+        { label: "Inspect AgriVillage Case Study", href: "/work/agrivillage" },
+      ],
+    };
+  }
+
+  // 23b. AI-ASSISTED WORKFLOW
+  if (/\buse ai\b|ai in (his|your) workflow|ai workflow|ai-assisted/i.test(norm)) {
+    return {
+      text: `I use an **AI-assisted creative development workflow**: I lead the product thinking, UX flows, typography, and visual direction in Figma, direct AI tools to build interactive web and mobile prototypes, inspect the live browser experience carefully, and request iterative refinements—rather than claiming independent frontend software engineering mastery.`,
+      actionChips: [
+        { label: "Read About My Practice", href: "/about" },
+        { label: "Explore The Lab", href: "/lab" },
+      ],
+    };
+  }
+
+  // 23c. CONTACT & REACH OUT
+  if (/contact|reach (out|him|you)|email (him|you)|get in touch/i.test(norm)) {
+    return {
+      text: `You can reach me directly by email at [abolarintaye20@gmail.com](mailto:abolarintaye20@gmail.com), submit a brief through the [Contact page](/contact), or connect on [LinkedIn](https://www.linkedin.com/in/taye-abolarin-b503b0240/).`,
+      actionChips: [
+        { label: "Open Contact Page", href: "/contact" },
+        { label: "Email Me Directly", href: "mailto:abolarintaye20@gmail.com" },
+        { label: "Start Project Enquiry", action: "enquiry" },
+      ],
+    };
+  }
+
   // 24. TOOLS & TECHNICAL STACK
   if (/tools|skills|figma|canva|photoshop|tech stack|code|developer|engineering|react|nextjs|tailwind/i.test(norm)) {
     return {
-      text: `My primary toolkit centers on **Figma** (Auto-Layout 5.0, variables, component properties, token architectures), **Figjam** for discovery and user journeys, and **Adobe Photoshop** / **Canva** for visual and marketing assets.\n\nAs a Design Technologist, I also write production frontend code in **Next.js 16 (App Router)**, **React 19**, **TypeScript**, **Tailwind CSS**, and **React Native (Expo SDK 57)**, using **GSAP** and **Motion** for physics-based transitions. This technical fluency ensures everything I design translates to code with pixel precision.`,
+      text: `My core design toolkit centers on **Figma**, **Figjam**, **Adobe Photoshop**, and **Canva** for UX architecture, UI systems, and visual craft.\n\nWhen bringing personal concepts and experiments into interactive prototypes, I explore **Design Engineering** through an **AI-assisted creative development workflow**—directing AI tools with product thinking and visual standards, testing browser behavior closely, and iterating refinements alongside engineering teams rather than claiming independent frontend software engineering mastery.`,
       actionChips: [
         { label: "Visit The Lab", href: "/lab" },
         { label: "Download Resume", href: "/Taye%20Abolarin-Product%20Designer-Resume.pdf", action: "resume" },
@@ -1099,7 +1180,7 @@ export function generateLocalMockResponse(
   // 30. EXPLICIT IDENTITY REQUEST (Only when the visitor specifically asks who Taye is!)
   if (intent === "taye_identity" || /who are you|who is taye|tell me about yourself/i.test(norm)) {
     return {
-      text: `I'm **Taye Abolarin** (operating as **Cold Designer**). I'm an independent product designer and design technologist based in Lagos, focused on turning complex digital systems into clear, intuitive products.\n\nMy practice bridges deep interaction design with frontend engineering fluency. Feel free to ask me about my journey from Vephla University, my case studies (like [Spot](/work/spot), [MEDesy](/work/medesy), [QuickEats](/work/quickeats), or [PROfile](/work/profile)), or how I collaborate with product teams!`,
+      text: `I'm **Taye Abolarin** (operating as **Cold Designer**). I'm a **Product Designer** based in Lagos with around two years of self-taught experience exploring **Design Engineering and AI-assisted creative development**.\n\nFeel free to ask about my case studies (like [MEDesy](/work/medesy), [9jaTrip](/work/9jatrip), [PAAI](/work/paai), [Greall](/work/greall-website), or [Will](/work/will)), my UI/UX process, or how I use AI-assisted prototyping!`,
       actionChips: [
         { label: "Explore Projects", href: "/work" },
         { label: "Download Resume", href: "/Taye%20Abolarin-Product%20Designer-Resume.pdf", action: "resume" },

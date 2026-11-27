@@ -129,7 +129,7 @@ export default function CommandPalette() {
         id: "nav-work",
         category: "Pages",
         title: "Selected Work",
-        subtitle: "Verified directory of 12 production systems",
+        subtitle: "Case studies across client, freelance & AI concepts",
         shortcut: "02",
         action: () => {
           router.push("/work");
@@ -219,7 +219,7 @@ export default function CommandPalette() {
         id: "case-buybuddy",
         category: "Case Studies",
         title: "BuyBuddy",
-        subtitle: "Social commerce & peer-to-peer cart coordination",
+        subtitle: "Buyer-and-seller storefront & vendor catalog prototype",
         shortcut: "Case 05",
         action: () => {
           router.push("/work/buybuddy");
@@ -230,7 +230,7 @@ export default function CommandPalette() {
         id: "case-stillwater",
         category: "Case Studies",
         title: "Stillwater Hall",
-        subtitle: "Immersive spatial identity for private wellness retreats",
+        subtitle: "AI-assisted atmospheric concert-booking web experience",
         shortcut: "Case 06",
         action: () => {
           router.push("/work/stillwater");

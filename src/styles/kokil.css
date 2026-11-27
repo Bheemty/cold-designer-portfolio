@@ -595,10 +595,11 @@ html[data-theme="light"] .footer-theme-toggle:hover {
   pointer-events: none;
   -webkit-mask-image: url(#rubMask);
   mask-image: url(#rubMask);
-  z-index: 1;
+  z-index: 3;
 }
 .hero-base,
-.hero-invert {
+.hero-invert,
+.hero-eyes-layer {
   position: absolute;
   top: 0;
   bottom: 0;
@@ -614,16 +615,18 @@ html[data-theme="light"] .footer-theme-toggle:hover {
 }
 .hero-base {
   z-index: 2;
-  --ink: transparent !important;
-  --ink-dim: transparent !important;
-  --ink-line: transparent !important;
-  --btn-bg: transparent !important;
-  --btn-fg: transparent !important;
+  --ink: #11141b;
+  --ink-dim: #4d5462;
+  --ink-line: rgba(18, 22, 30, 0.14);
+  --btn-bg: #11141b;
+  --btn-fg: #FDFDFD;
 }
 .hero-base .hero-hello,
-.hero-base .hero-title,
 .hero-base .hero-desc {
-  color: transparent !important;
+  color: var(--ink-dim);
+}
+.hero-base .hero-title {
+  color: var(--ink);
 }
 .hero-base .hero-bottom {
   pointer-events: auto !important;
@@ -645,34 +648,34 @@ html[data-theme="light"] .footer-theme-toggle:hover {
   touch-action: manipulation;
 }
 .hero-base .hero-btn.primary {
-  background: #FDFDFD !important;
-  color: #090b0f !important;
-  border: 1px solid #FDFDFD !important;
+  background: var(--btn-bg, #11141b) !important;
+  color: var(--btn-fg, #FDFDFD) !important;
+  border: 1px solid var(--btn-bg, #11141b) !important;
 }
 .hero-base .hero-btn.primary:hover {
-  background: #a9ddf0 !important;
-  border-color: #a9ddf0 !important;
-  color: #090b0f !important;
+  background: #027a9e !important;
+  border-color: #027a9e !important;
+  color: #FDFDFD !important;
   transform: translateY(-2px);
 }
 .hero-base .hero-btn.ghost {
-  background: rgba(255, 255, 255, 0.05) !important;
-  color: #FDFDFD !important;
-  border: 1px solid rgba(255, 255, 255, 0.22) !important;
+  background: rgba(18, 22, 30, 0.03) !important;
+  color: var(--ink, #11141b) !important;
+  border: 1px solid rgba(18, 22, 30, 0.24) !important;
 }
 .hero-base .hero-btn.ghost:hover {
-  border-color: #a9ddf0 !important;
-  color: #a9ddf0 !important;
+  border-color: #027a9e !important;
+  color: #027a9e !important;
   transform: translateY(-2px);
 }
 .hero-base .hero-strip {
-  opacity: 0 !important;
-  visibility: hidden !important;
-  border-top-color: transparent !important;
-  color: transparent !important;
+  opacity: 1;
+  visibility: visible;
+  border-top-color: var(--ink-line, rgba(18, 22, 30, 0.14));
+  color: var(--ink-dim, #4d5462);
 }
 .hero-invert {
-  z-index: 3;
+  z-index: 4;
   -webkit-mask-image: url(#rubMask);
   mask-image: url(#rubMask);
   --ink: var(--hero-invert-ink, #FDFDFD);
@@ -680,6 +683,23 @@ html[data-theme="light"] .footer-theme-toggle:hover {
   --ink-line: var(--hero-invert-ink-line, rgba(255, 255, 255, 0.14));
   --btn-bg: var(--hero-invert-btn-bg, #FDFDFD);
   --btn-fg: var(--hero-invert-btn-fg, #090b0f);
+}
+.hero-eyes-layer {
+  z-index: 6;
+  pointer-events: none !important;
+}
+.hero-eyes-layer .hero-hello,
+.hero-eyes-layer .hero-title-word,
+.hero-eyes-layer .hero-bottom,
+.hero-eyes-layer .hero-strip {
+  visibility: hidden !important;
+  pointer-events: none !important;
+}
+.hero-eyes-layer .eyes-scene,
+.hero-eyes-layer .eyes-labels,
+.hero-eyes-layer .hero-hide-btn {
+  visibility: visible !important;
+  pointer-events: auto !important;
 }
 .hero-invert .hero-bottom {
   pointer-events: auto !important;
@@ -912,6 +932,7 @@ html[data-hero-revealed="true"] #hero .cursor-hint {
   gap: 16px;
   margin-top: clamp(28px, 6vh, 64px);
   padding-top: 20px;
+  padding-right: clamp(140px, 16vw, 210px);
   border-top: 1px solid var(--ink-line);
   font-family: 'JetBrains Mono', ui-monospace, monospace;
   font-size: 11px;
@@ -925,19 +946,20 @@ html[data-hero-revealed="true"] #hero .cursor-hint {
 }
 
 @media (max-width: 1100px) {
-  .hero-base, .hero-invert { --eye-scale: 0.75; }
+  .hero-base, .hero-invert, .hero-eyes-layer { --eye-scale: 0.75; }
   .eyes-scene, .eyes-spacer { margin: -12px -56px -12px 0; }
   .eyes-labels { top: calc(100% + 18px); gap: 8px; }
   .hero-hide-btn, .cursor-hint { padding: 8px 14px; font-size: 11px; }
 }
 @media (max-width: 760px) {
-  .hero-base, .hero-invert { padding: 100px 20px 20px; --eye-scale: 0.42; }
+  .hero-base, .hero-invert, .hero-eyes-layer { padding: 100px 20px 20px; --eye-scale: 0.42; }
   .eyes-scene, .eyes-spacer { margin: -29px -130px -29px 0; }
   .eyes-labels { top: calc(100% + 12px); gap: 6px; }
   .hero-hide-btn, .cursor-hint { padding: 6px 12px; font-size: 10px; }
   .hero-title .line { gap: 0.15em; }
   .hero-bottom { flex-direction: column; align-items: flex-start; }
   .hero-desc { font-size: 15px; }
+  .hero-strip { padding-right: 68px; }
   .hero-strip .skills { display: none; }
 }
 
@@ -2879,7 +2901,31 @@ html[data-theme="light"] .mobile-nav-email-link:focus-visible {
 /* ── HERO (LIGHT) ── */
 html[data-theme="light"] .hero-base {
   display: flex !important;
-  z-index: 4;
+  z-index: 2;
+  --ink: #FDFDFD;
+  --ink-dim: #a3a3a3;
+  --ink-line: rgba(255, 255, 255, 0.14);
+  --btn-bg: #FDFDFD;
+  --btn-fg: #090b0f;
+}
+html[data-theme="light"] .hero-base .hero-btn.primary {
+  background: #FDFDFD !important;
+  color: #090b0f !important;
+  border: 1px solid #FDFDFD !important;
+}
+html[data-theme="light"] .hero-base .hero-btn.primary:hover {
+  background: #a9ddf0 !important;
+  border-color: #a9ddf0 !important;
+  color: #090b0f !important;
+}
+html[data-theme="light"] .hero-base .hero-btn.ghost {
+  color: #FDFDFD !important;
+  border: 1px solid rgba(255, 255, 255, 0.24) !important;
+  background: rgba(255, 255, 255, 0.05) !important;
+}
+html[data-theme="light"] .hero-base .hero-btn.ghost:hover {
+  border-color: #a9ddf0 !important;
+  color: #a9ddf0 !important;
 }
 
 /* Googly eyes clearly visible across desktop, tablet, and mobile in light theme */
@@ -2928,13 +2974,11 @@ html[data-theme="light"] .hero-invert .hero-title {
 html[data-theme="light"] .hero-invert .hero-desc {
   color: #4d5462 !important;
 }
-html[data-theme="light"] .hero-base .hero-actions,
 html[data-theme="light"] .hero-invert .hero-actions {
   pointer-events: auto !important;
   position: relative;
   z-index: 10;
 }
-html[data-theme="light"] .hero-base .hero-btn,
 html[data-theme="light"] .hero-invert .hero-btn {
   pointer-events: auto !important;
   cursor: pointer !important;
@@ -2942,7 +2986,6 @@ html[data-theme="light"] .hero-invert .hero-btn {
   z-index: 10;
   touch-action: manipulation;
 }
-html[data-theme="light"] .hero-base .hero-btn.primary,
 html[data-theme="light"] .hero-invert .hero-btn.primary {
   background: #11141b !important;
   color: #FDFDFD !important;
@@ -2953,7 +2996,6 @@ html[data-theme="light"] .hero-invert .hero-btn.primary:hover {
   border-color: #016382 !important;
   color: #FDFDFD !important;
 }
-html[data-theme="light"] .hero-base .hero-btn.ghost,
 html[data-theme="light"] .hero-invert .hero-btn.ghost {
   color: #11141b !important;
   border: 1px solid rgba(18, 22, 30, 0.2) !important;

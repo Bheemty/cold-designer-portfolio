@@ -56,7 +56,16 @@ export interface Project {
   slug: string;
   title: string;
   client: string;
-  type: "Employment" | "Client / Freelance" | "Concept / Lab Exploration";
+  type:
+    | "Employment"
+    | "Client Project"
+    | "Freelance Project"
+    | "Collaborative Sprint"
+    | "Personal Project"
+    | "Personal Project · AI-Assisted"
+    | "Personal Concept · AI-Assisted"
+    | "Client / Freelance"
+    | "Concept / Lab Exploration";
   category: string;
   year: string;
   role: string;
@@ -113,25 +122,25 @@ export const PROJECTS: Project[] = [
     title: "MEDesy Solution",
     client: "Medesy Technologies",
     type: "Employment",
-    category: "01 — Healthcare · Shipped Product",
+    category: "01 — Healthcare · Live Product",
     year: "2026",
-    role: "Lead Product Designer & Prototyper",
-    timeline: "Employment Engagement",
-    status: "Shipped to Production",
-    scope: "Conversational UX, Triage Architecture, WhatsApp Prototype",
+    role: "Product Designer",
+    timeline: "Current Employment Engagement",
+    status: "Active Employment Product",
+    scope: "Conversational UX, Triage Architecture, Web Gateway",
     focus: "Clinical Triage & Patient Handoffs",
     executiveBrief: {
       friction:
-        "Patients in emerging markets routinely abandon standalone telehealth apps due to low device storage, costly downloads, and clunky sign-ups, leaving clinics overwhelmed by chaotic unstructured voice notes and walk-ins.",
+        "Patients in emerging markets routinely abandon standalone telehealth apps due to low device storage, costly downloads, and clunky sign-ups, leaving clinics overwhelmed by unstructured voice notes and walk-ins.",
       strategicBet:
-        "Build clinical intake directly into WhatsApp using structured conversational decision trees, turning an everyday messaging tool into an asynchronous, privacy-conscious triage funnel.",
+        "Bring clinical intake into WhatsApp using structured conversational decision trees, turning an everyday messaging tool into an asynchronous, privacy-conscious triage gateway.",
       outcome:
-        "Eliminated app-download drop-off entirely, cut doctor intake prep time by over 40%, and created a reproducible clinical handoff flow without requiring new software installs.",
+        "Created a reproducible conversational triage and clinical handoff flow designed to remove app-download barriers and prepare clearer patient summaries before doctor consultations.",
     },
     keyTradeOff: {
       title: "WhatsApp Text Constraints vs. Custom Native Telehealth App",
       rationale:
-        "A dedicated native mobile application would have allowed custom biometric authentication, bespoke appointment pickers, and proprietary chat components. However, patient acquisition data revealed a fatal 74% drop-off at app-store installation. We deliberately traded native UI flexibility for WhatsApp's 98% penetration rate, designing rigorous structured text prompts and numbered micro-menus that function flawlessly on constrained mobile bandwidth.",
+        "A dedicated native mobile application would have allowed custom interactive pickers and proprietary chat UI. However, requiring unwell patients to download a new standalone app creates immediate registration friction. We deliberately worked within WhatsApp's familiar interface and low-bandwidth footprint, designing structured text prompts and numbered micro-menus that remain approachable under everyday mobile network conditions.",
     },
     storytellingFormat: "in-depth-case-study",
     badgeLabel: "Employment Engagement · NDA Compliant",
@@ -176,7 +185,7 @@ export const PROJECTS: Project[] = [
       {
         title: "High Cognitive Distress Lowers Form Tolerance",
         description:
-          "Observation: Patients experiencing fever, pain, or pediatric distress abandon long registration forms. WhatsApp is already installed on over 90% of target mobile devices, eliminating download barriers.",
+          "Observation: Patients experiencing fever, pain, or pediatric distress hesitate to complete long registration forms. Meeting them inside an already-installed messaging channel removes unnecessary onboarding hurdles.",
         type: "observation",
       },
       {
@@ -298,21 +307,21 @@ export const PROJECTS: Project[] = [
     slug: "9jatrip",
     title: "9jaTrip",
     client: "9jaTrip Mobility",
-    type: "Client / Freelance",
+    type: "Freelance Project",
     category: "02 — Intercity Transit · Mobile Product",
     year: "2026",
-    role: "Lead Product Designer & Design Systems Lead",
+    role: "Product Designer",
     timeline: "Freelance Engagement",
-    status: "Shipped to Production",
+    status: "Shipped Mobile Product",
     scope: "Mobile App UX/UI, Terminal Journey Architecture, Design System",
     focus: "Intercity Logistics & Seat Allocation",
     executiveBrief: {
       friction:
         "Interstate travellers in Nigeria endure unpredictable motor-park congestion, haggling cash fares, blind terminal departure times, and zero verified seat guarantees.",
       strategicBet:
-        "Unify fragmented interstate coach operators into a verified digital schedule with real-time seat mapping, transparent pricing, and instant QR boarding passes.",
+        "Unify fragmented interstate coach operators into a verified digital schedule with visual seat mapping, transparent pricing, and digital QR boarding passes.",
       outcome:
-        "Reduced terminal wait times from hours to minutes, digitised ticket reconciliation for partner parks, and provided passengers with transparent arrival estimates.",
+        "Designed to replace ad-hoc terminal queues with clearer advance seat selection, itemized fare breakdowns, and offline-friendly QR boarding passes.",
     },
     keyTradeOff: {
       title: "Real-Time Bus Seat Inventory vs. Offline Terminal Walk-Ins",
@@ -320,7 +329,7 @@ export const PROJECTS: Project[] = [
         "Allowing passengers to select exact physical seat coordinates in real time created the risk of double-booking with physical ticket counters at chaotic motor-parks. Rather than attempting a full real-time socket lock on spotty terminal 3G networks, we partitioned coach inventory: reserving high-value window and aisle seats exclusively for mobile pre-bookers while syncing offline walk-in allotments through scheduled terminal batches.",
     },
     storytellingFormat: "in-depth-case-study",
-    badgeLabel: "Client Project · Shipped Mobile Product",
+    badgeLabel: "Freelance Project · Live Website & Mobile Product",
     deliverables: [
       "Terminal-to-Terminal Route Discovery System",
       "Interactive Bus Coach Seat Selection Map",
@@ -491,39 +500,39 @@ export const PROJECTS: Project[] = [
   {
     slug: "paai",
     title: "PAAI",
-    client: "PAAI Systems",
-    type: "Concept / Lab Exploration",
-    category: "03 — Autonomous AI · Fintech System",
+    client: "PAAI (Client Project)",
+    type: "Client Project",
+    category: "03 — Autonomous AI · Fintech (In Development)",
     year: "2025",
-    role: "Lead Product Designer & Interaction Specialist",
-    timeline: "System Architecture & Mobile Product Design",
-    status: "Production System",
-    scope: "End-to-End Mobile App, Autonomous AI Gate UX, Dual Theme System",
-    focus: "Autonomous Financial Trust & Verification Gates",
+    role: "Product Designer",
+    timeline: "Client Engagement · Ongoing Build",
+    status: "In Development (Not Yet Launched)",
+    scope: "End-to-End Mobile UI/UX, Intent Verification UX, Dual Theme System",
+    focus: "AI Financial Clarity & Confirmation Gates",
     executiveBrief: {
       friction:
-        "Users are hesitant to grant autonomous AI agents direct access to personal finances when commands execute silently or unpredictably in the background.",
+        "Users are hesitant to grant conversational AI assistants direct access to personal finances when commands execute silently or unpredictably in the background.",
       strategicBet:
-        "Introduce structured 'Intent-to-Card' verification gates that translate ambiguous natural language prompts into explicit, confirmation-required action previews before money moves.",
+        "Introduce structured 'Intent-to-Card' verification gates that translate natural-language prompts into explicit, confirmation-required action previews before any transaction executes.",
       outcome:
-        "Created an intuitive personal finance assistant pairing natural language convenience with verifiable transaction transparency across dark and light environments.",
+        "Personally designed the dual-theme mobile product architecture, conversational flows, and verification card system; the product is currently in engineering development and not yet launched.",
     },
     keyTradeOff: {
       title: "Autonomous 1-Tap Execution vs. Explicit Verification Gates",
       rationale:
-        "AI agent purists frequently advocate for zero-click autonomy, where an instruction like 'Pay electricity and move 20k to savings' executes immediately. In consumer fintech, zero friction creates severe user anxiety and catastrophic accidental payouts. We introduced mandatory visual intent preview cards that parse transaction recipient, account debit, and fee impact before execution—trading theoretical frictionlessness for unshakeable user trust.",
+        "Zero-click autonomy looks fast on paper, where an instruction like 'Pay electricity and move 20k to savings' executes immediately. In consumer finance workflows, unverified automation creates anxiety and high error risk. The design introduces visual intent preview cards parsing recipient, amount, and debit account before user confirmation—prioritizing user trust over unverified speed.",
     },
     storytellingFormat: "in-depth-case-study",
-    badgeLabel: "AI & Mobile Architecture · Dual Theme System",
+    badgeLabel: "Client Project · In Development",
     deliverables: [
-      "Conversational AI Assistant & Natural Language Execution Interface",
+      "Conversational AI Assistant & Natural Language Prompt Flows",
       "Adaptive Dual-Theme Mobile Design System (Dark & Light Mode)",
-      "Autonomous Financial Workflow & Wallet Operations Engine",
-      "Contextual Action Feeds & Real-Time Intelligence Ledger",
+      "Intent-to-Card Verification & Wallet Interface Screens",
+      "Onboarding, Authentication & Activity Ledger UI Specifications",
     ],
-    headline: "PAAI: Designing trust gates for an autonomous AI finance assistant",
+    headline: "PAAI: Designing confirmation gates for a mobile AI finance assistant",
     summary:
-      "A dual-theme mobile AI assistant pairing natural-language financial instructions with clear intent-to-card verification gates so users stay in control of automated actions.",
+      "A client mobile product personally designed across Dark and Light themes, pairing conversational financial prompts with clear verification previews ahead of launch.",
     accentColor: "#A9DDF0",
     featured: true,
     featuredOrder: 3,
@@ -668,23 +677,23 @@ export const PROJECTS: Project[] = [
       },
     ],
     specifications: [
-      { label: "Platform", value: "Mobile Application (iOS & Android Architecture)" },
+      { label: "Platform", value: "Mobile Application UI (iOS & Android)" },
       { label: "Design System", value: "Dual Theme (Light & Dark Mode) Semantic Token Hierarchy" },
-      { label: "Core Capabilities", value: "Conversational AI, Autonomous Financial Workflows, Wallet Management" },
-      { label: "Role Scope", value: "Lead Product Designer — Architecture, Systems & UI Specs" },
+      { label: "Engagement", value: "Client Project · In Development (Not Yet Launched)" },
+      { label: "Role Scope", value: "Product Designer — Personal End-to-End UI/UX Contribution" },
     ],
     validation: {
       methodology:
-        "Heuristic usability evaluations of conversational intent flows, contrast accessibility audits across OLED displays and daylight simulators, and task-completion simulations for multi-party split payments.",
+        "Heuristic usability reviews of conversational intent flows and contrast checks across OLED dark and high-brightness light screen modes.",
       feedbackSummary:
-        "Users praised the seamless transition between casual chatting and structured financial cards, noting the verification cards provided reassurance that the AI wouldn't make unwarranted transfers.",
+        "Design reviews highlighted the value of pairing natural-language prompts with explicit confirmation cards so users remain confident before authorizing actions.",
       iterationsMade: [
         "Refined composer prompt suggestions to be context-aware rather than generic.",
-        "Adjusted dark mode background from pure #000000 to layered obsidian #090B0F to prevent visual smearing on rapid scrolls.",
+        "Adjusted dark mode background from pure #000000 to layered obsidian #090B0F for softer visual contrast.",
         "Standardized card elevation shadows in light mode to preserve depth without visual clutter.",
       ],
       limitationsAcknowledged:
-        "High-resolution individual screen exports and production user telemetry will be finalized as real device testing proceeds.",
+        "This client product is still in engineering development and has not yet launched publicly; outcomes reflect design decisions rather than live production metrics.",
     },
     outcomes: {
       deliverablesSummary:
@@ -705,14 +714,14 @@ export const PROJECTS: Project[] = [
   {
     slug: "somewhere-hotel",
     title: "Somewhere Hotel",
-    client: "Somewhere Hospitality Group",
-    type: "Concept / Lab Exploration",
-    category: "04 — Hospitality · Interactive Concept",
+    client: "Personal Interactive Concept",
+    type: "Personal Concept · AI-Assisted",
+    category: "04 — Hospitality · AI-Assisted Web Concept",
     year: "2026",
-    role: "Product Designer & Creative Technologist",
-    timeline: "Concept / Lab Exploration",
+    role: "Product Designer · AI-Assisted Build Direction",
+    timeline: "Personal AI-Assisted Exploration",
     status: "Live Interactive Concept",
-    scope: "Spatial UI, Circadian Web Concept, Interactive Prototyping",
+    scope: "Spatial UI, Circadian Web Concept, AI-Assisted Prototyping",
     focus: "Architectural Daylight Transitions & Calm Discovery",
     executiveBrief: {
       friction:
@@ -868,33 +877,33 @@ export const PROJECTS: Project[] = [
     ],
     validation: {
       methodology:
-        "Creative direction critique, responsive layout benchmarking across mobile and desktop viewports, and image compression optimization for 60fps interaction.",
+        "Creative direction critique, responsive layout checks across mobile and desktop viewports, and visual asset optimization during AI-assisted browser reviews.",
       feedbackSummary:
-        "Initial prototypes placed the daylight toggle in a secondary navigation menu, leading visitors to overlook the temporal simulation entirely.",
+        "Early prototypes placed the daylight toggle in a secondary navigation menu, leading visitors to overlook the temporal simulation entirely.",
       iterationsMade: [
-        "Elevated daylight state controls to a floating tactile pill anchored at the bottom edge.",
-        "Refined typographic hierarchy to maintain AA contrast ratios against both deep twilight and bright midday backdrops.",
-        "Introduced exterior facade architectural specimens to establish the arrival sequence.",
+        "Elevated daylight state controls to a tactile pill anchored for immediate discovery.",
+        "Refined typographic hierarchy to maintain readable contrast across deep twilight and bright midday backdrops.",
+        "Introduced exterior facade architectural frames to establish the arrival sequence.",
       ],
       limitationsAcknowledged:
-        "Conceived as an editorial spatial web showcase to establish a benchmark for digital luxury hospitality, rather than a live multi-property legacy PMS integration.",
+        "Conceived as a personal AI-assisted spatial web concept rather than a production hotel booking engine.",
     },
     outcomes: {
       deliverablesSummary:
-        "Interactive daylight shift web prototype, responsive editorial design specs, architectural photographic curation, and showcase artifact in Cold Designer portfolio.",
+        "Product direction, spatial layout choreography, daylight state interaction concept, and AI-assisted web prototype.",
       keyLearnings: [
         "Digital interfaces can evoke genuine emotional calm when typography, color temperature, and pacing work in harmony.",
-        "True luxury online is the deliberate subtraction of noise, pop-ups, and artificial urgency.",
+        "Directing AI implementation tools works best when visual rhythm and content restraint are clearly specified first.",
       ],
       futureImprovements: [
-        "Adding subtle ambient spatial soundscapes (ocean breeze, acoustic dusk) harmonized with daylight state switches.",
+        "Adding subtle ambient spatial soundscapes harmonized with daylight state switches.",
       ],
     },
     specifications: [
-      { label: "Platform", value: "Responsive Web / Spatial Showcase" },
-      { label: "Interaction Model", value: "Dynamic Temporal Lighting Shift Engine" },
+      { label: "Platform", value: "Responsive Web / AI-Assisted Concept" },
+      { label: "Workflow", value: "Product & Art Direction with AI-Assisted Build" },
       { label: "Aesthetic", value: "Warm Architectural Editorial & Calm Minimal" },
-      { label: "Design Tools", value: "Figma, Next.js, Tailwind CSS, Motion" },
+      { label: "Design Tools", value: "Figma + AI-Assisted Web Implementation" },
     ],
     liveUrl: "https://somewhere-hotel.vercel.app",
     wireframeSummary:
@@ -904,241 +913,241 @@ export const PROJECTS: Project[] = [
   {
     slug: "buybuddy",
     title: "BuyBuddy",
-    client: "BuyBuddy Commerce",
-    type: "Concept / Lab Exploration",
-    category: "05 — Social Commerce · Concept System",
+    client: "Personal Project",
+    type: "Personal Project · AI-Assisted",
+    category: "05 — Social Commerce · Marketplace Prototype",
     year: "2026",
-    role: "Product Designer & Frontend Prototyper",
-    timeline: "Concept / Lab Exploration",
-    status: "Live Interactive Concept",
-    scope: "Multi-User Cart Architecture, Collaborative Interaction, Live Prototype",
-    focus: "Synchronized Basket State & Frictionless Split Billing",
+    role: "Product Designer · AI-Assisted Build Direction",
+    timeline: "Personal Product Exploration",
+    status: "Personal Interactive Prototype",
+    scope: "Buyer Storefront, Vendor Dashboard UI, AI-Assisted Prototype",
+    focus: "Buyer-Seller Storefront & Merchant Controls",
     executiveBrief: {
       friction:
-        "Ordering group supplies, shared household groceries, or group purchases across chat groups results in dropped items, redundant screenshots, and awkward post-checkout debt collection.",
+        "Independent social sellers relying solely on DM threads juggle repetitive price questions, fragmented product photos, and disorganized order tracking, while buyers lack a clear catalog before inquiring.",
       strategicBet:
-        "Build a collaborative real-time cart where participants contribute items to a single synchronized basket with built-in instant split payment coordination.",
+        "Pair a mobile-first vendor catalog and order-tracking studio with an instant buyer storefront so merchants manage stock clearly and buyers submit structured order requests without sign-up walls.",
       outcome:
-        "Eliminated the chaos of shared shopping lists with an interactive prototype demonstrating synchronized cart state, live item claims, and friction-free payment splits.",
+        "Delivered a personal buyer-and-seller marketplace prototype built through AI-assisted development, uniting storefront browsing, product management, order status views, and a sample order request handoff.",
     },
     keyTradeOff: {
-      title: "Instant Individual Ordering vs. Synchronized Group Cart Locks",
+      title: "Sample Order Request Handoff vs. Complex Automated Escrow Checkout",
       rationale:
-        "Permitting every participant to add, modify, and checkout independently leads to cart desynchronization and stock allocation collisions. We designed a collaborative staging basket with clear host checkout authority and individual split locks—trading individual autonomy for collective clarity and checkout integrity.",
+        "Building full multi-gateway escrow and courier dispatch in an early prototype introduces heavy onboarding and compliance complexity for informal sellers. Instead, BuyBuddy focuses cleanly on storefront discovery, vendor inventory organization, and formatted sample order requests—keeping the buyer-to-seller interaction simple while leaving automated payment infrastructure out of v1 scope.",
     },
     storytellingFormat: "spatial-showcase",
-    badgeLabel: "Lab Showcase · Social Commerce Systems",
+    badgeLabel: "Personal Project · AI-Assisted Commerce Prototype",
     deliverables: [
-      "Vendor Mobile Product & Inventory Management Studio",
-      "Live Merchant Order Fulfillment Ledger",
-      "Integrated Vendor Revenue & Payout Wallet",
-      "Shopper-Facing Instant Mobile Storefront & Guest Checkout",
+      "Vendor Mobile Product & Inventory Management Views",
+      "Merchant Order Tracking Dashboard UI",
+      "Vendor Wallet Overview & Activity Ledger UI",
+      "Buyer-Facing Storefront & Sample Order Request Flow",
     ],
-    headline: "BuyBuddy: Frictionless group checkout & peer-to-peer cart coordination",
+    headline: "BuyBuddy: A streamlined buyer-and-seller storefront for social commerce",
     summary:
-      "A collaborative commerce prototype solving multi-user cart fragmentation through synchronized basket state and single-tap split billing.",
+      "A personal buyer-and-seller commerce exploration helping merchants organize products and orders while giving shoppers an account-free storefront experience.",
     accentColor: "#A9DDF0",
     featured: true,
     featuredOrder: 5,
-    tags: ["Social Commerce", "Collaborative UX", "Cart Systems", "Prototyping"],
+    tags: ["Social Commerce", "Buyer & Seller UX", "Mobile Storefront", "AI-Assisted Build"],
     heroImage: "/images/projects/buybuddy/vendor-products.png",
     gallery: [
       {
         src: "/images/projects/buybuddy/vendor-products.png",
-        caption: "Vendor inventory studio: mobile product cataloging, category tags, stock quantity indicators, and instant pricing adjustment.",
+        caption: "Vendor inventory view: mobile product cataloging, category tags, stock indicators, and quick price updates.",
         alt: "BuyBuddy Vendor Inventory Studio",
       },
       {
         src: "/images/projects/buybuddy/vendor-orders.png",
-        caption: "Merchant orders ledger: real-time fulfillment tracking, payment status badges, customer delivery addresses, and dispatch rider actions.",
+        caption: "Merchant orders dashboard: clear status visibility, customer details, and itemized order records.",
         alt: "BuyBuddy Merchant Orders Ledger",
       },
       {
         src: "/images/projects/buybuddy/vendor-wallet.png",
-        caption: "Vendor financial wallet: daily gross sales, pending escrow settlements, withdrawal history, and instant bank payout controls.",
+        caption: "Vendor wallet overview UI: structured layout for reviewing store balance concepts and payout history.",
         alt: "BuyBuddy Vendor Financial Wallet",
       },
       {
         src: "/images/projects/buybuddy/store-landing-opt.webp",
-        caption: "Shopper-facing storefront view: clean category pill navigation, high-contrast product cards, and one-tap guest checkout.",
-        alt: "BuyBuddy Shopper Storefront Landing",
+        caption: "Buyer-facing storefront view: category filtering, crisp product cards, and a sample order inquiry flow.",
+        alt: "BuyBuddy Buyer Storefront Landing",
       },
     ],
     problemStatement: {
       context:
-        "In burgeoning emerging markets, informal social sellers generate billions of dollars annually selling apparel, beauty products, electronics, and food directly over Instagram DMs and WhatsApp chat threads.",
+        "Independent social sellers often showcase goods across Instagram posts and messaging threads, where product availability, pricing, and customer orders live in scattered chat histories.",
       friction:
-        "Managing commerce inside chat histories is chaotic—merchants lose track of orders, manually verify payment transfer screenshots, calculate totals with calculators, and constantly answer 'How much is this?' and 'Is it available?'.",
+        "Shoppers have to scroll through feeds and wait for DM replies just to confirm prices, while sellers track stock and order requests manually across chat threads.",
       impact:
-        "Lost sales, payment fraud from fake bank alert screenshots, inventory overselling, and merchant operational burnout.",
+        "Missed buyer inquiries, manual inventory confusion, and unnecessary back-and-forth before a simple purchase decision.",
     },
     overview:
-      "BuyBuddy bridges the gap between informal social selling and full-scale e-commerce. It allows independent merchants to build an instant, mobile-friendly storefront in under 60 seconds directly from their smartphones. Shoppers browse clear catalogs and pay seamlessly without creating accounts, while merchants manage inventory, track orders, and withdraw revenue from a unified mobile ledger.",
+      "BuyBuddy is a personal product exploration focused on buyer-and-seller clarity in social commerce. Designed in Figma and brought into an interactive web prototype through AI-assisted frontend development, it pairs a lightweight seller dashboard (Products, Orders, Wallet views) with a clean, account-free storefront where shoppers browse items by category and prepare structured sample order requests.",
     challenge:
-      "Designing an e-commerce suite simple enough to be managed entirely from an entry-level smartphone without requiring desktop computers or technical e-commerce training.",
+      "Keeping the merchant management workflow simple enough for phone-first sellers without burying buyers under complex multi-step account registration or enterprise admin clutter.",
     solution:
-      "Created a streamlined mobile suite comprising a 60-second product catalog builder, automated WhatsApp order dispatch, a real-time order ledger, and a secure vendor payout wallet.",
+      "Separated the experience into two focused surfaces: an intuitive seller workspace for organizing products and reviewing orders, and a calm buyer storefront with category pills and structured sample-order summaries.",
     discoveryInsights: [
       {
-        title: "Social Merchants Run on Mobile Only",
+        title: "Social Merchants Manage Stores From Phones",
         description:
-          "Observation: Micro-merchants do not own laptops or use complex admin panels like Shopify. Every merchant action—from adding a product to withdrawing cash—must be executable in under 3 taps on mobile.",
+          "Observation: Small social sellers run most customer communication on mobile. Adding a product or checking incoming orders needs clear, low-clutter touch targets rather than dense spreadsheets.",
         type: "observation",
       },
       {
-        title: "Shoppers Abandon Forced Sign-Ups",
+        title: "Buyers Drop Off at Forced Sign-Ups",
         description:
-          "Constraint: Mobile shoppers discovering a store via an Instagram bio link will instantly bounce if forced to create a password or verify email before buying.",
+          "Constraint: Browsers clicking a bio link to inspect one or two items leave quickly when asked to create an account just to view pricing or initiate an order request.",
         type: "constraint",
       },
       {
-        title: "Fake Bank Alerts Plague Informal Sellers",
+        title: "Structured Summaries Reduce Chat Misunderstandings",
         description:
-          "Insight: Merchants lose significant inventory to fraudulent bank transfer screenshots sent in chat threads. Automated verified payment confirmation protects merchant livelihood.",
+          "Insight: Pre-formatting item names, quantities, and buyer notes before a chat handoff helps both buyer and seller stay aligned without automated backend checkout complexity.",
         type: "insight",
       },
     ],
     designDecisions: [
       {
-        title: "60-Second Camera-Roll Product Upload",
+        title: "Fast Single-Screen Product Listing",
         rationale:
-          "Merchants select photos directly from their phone gallery, add title and price, and instantly receive a shareable link for their social bio.",
+          "Simplified product creation to essential details—photo, title, category, price, and stock—so sellers can populate a storefront without spreadsheet setup.",
         tradeOff:
-          "Omitted complex multi-variant SKU matrices in favor of fast, simple size/color tags.",
+          "Kept multi-warehouse and complex variant matrices intentionally out of scope.",
       },
       {
-        title: "Passwordless Guest Checkout with WhatsApp Order Handoff",
+        title: "Account-Free Buyer Browsing & Sample Order Prep",
         rationale:
-          "Buyers checkout in 2 steps; order receipts are automatically formatted into a structured WhatsApp message sent to both buyer and seller.",
+          "Shoppers browse a seller's storefront immediately without signing in and submit a structured sample order request summarizing selected items.",
         tradeOff:
-          "Relies on phone numbers and WhatsApp identities rather than centralized customer account profiles.",
+          "Positioned as an interactive storefront and order-prep prototype rather than a live autonomous payment processor.",
       },
       {
-        title: "Unified Vendor Wallet & Settlement Ledger",
+        title: "Focused Seller Overview (Products, Orders, Wallet UI)",
         rationale:
-          "Replaced complex accounting ledgers with a clean visual wallet displaying total revenue, money available for withdrawal, and pending escrow.",
+          "Grouped daily vendor checks into three concise views so sellers can scan catalog health and order status quickly.",
         tradeOff:
-          "Focused on daily merchant cashflow rather than complex double-entry enterprise accounting.",
+          "Prioritized clarity over deep accounting reports or automated settlement rails.",
       },
     ],
     coreWorkflows: [
       {
-        title: "Merchant Store Setup & Product Listing",
+        title: "Seller Storefront & Catalog Management",
         steps: [
-          "Merchant names store and uploads product photos from camera roll.",
-          "Enters price and inventory quantity; generates unique bio store link.",
+          "Merchant opens the vendor dashboard and reviews active catalog items.",
+          "Adds product details, prices, and stock visibility for the live storefront preview.",
         ],
-        outcome: "Storefront live and ready to receive customer orders in under a minute.",
+        outcome: "Organized, shareable catalog replacing scattered social media posts.",
       },
       {
-        title: "Shopper Discovery & Instant Checkout",
+        title: "Buyer Browsing & Sample Order Request",
         steps: [
-          "Shopper taps bio link from Instagram or TikTok.",
-          "Browses category tabs, adds items to bag, enters delivery address, and completes payment without password creation.",
+          "Buyer visits a store page directly with no login barrier.",
+          "Filters products by category, adds items to bag, and reviews a clean sample order summary.",
         ],
-        outcome: "Order completed in under 45 seconds with zero account registration friction.",
+        outcome: "Clear, unambiguous item breakdown ready for seller confirmation.",
       },
       {
-        title: "Merchant Order Fulfillment & Cash Settlement",
+        title: "Vendor Order Tracking & Wallet Overview",
         steps: [
-          "Merchant receives push notification and WhatsApp summary with delivery details.",
-          "Marks order as Dispatched; funds automatically settle to vendor wallet for instant bank transfer.",
+          "Seller inspects incoming customer orders and updates fulfillment state.",
+          "Reviews dashboard balance summaries within the unified vendor UI.",
         ],
-        outcome: "Guaranteed verified payment with no risk of fake payment screenshots.",
+        outcome: "Centralized order visibility without hunting through older chat messages.",
       },
     ],
     systemHighlights: [
       {
         title: "Mobile Vendor Inventory Studio",
         description:
-          "Frictionless product publishing with quick price editing and inventory tracking from any smartphone.",
+          "Simple product publishing UI with quick price editing and inventory clarity.",
       },
       {
         title: "Fulfillment & Orders Ledger",
         description:
-          "Real-time order statuses, dispatch assignment, and structured customer contact cards.",
+          "Clear order state tracking and structured customer request summaries.",
       },
       {
-        title: "Shopper Guest Checkout",
+        title: "Account-Free Buyer Storefront",
         description:
-          "Friction-free purchasing without passwords, accompanied by automated WhatsApp order confirmations.",
+          "Clean category discovery and structured sample order handoff without password walls.",
       },
     ],
     validation: {
       methodology:
-        "Guerrilla usability tests with independent fashion and electronics sellers in Lagos, benchmarking time-to-first-product-upload on mobile prototypes.",
+        "Personal UX walkthroughs and interactive browser review across mobile and desktop viewports to evaluate buyer discovery speed and vendor clarity.",
       feedbackSummary:
-        "Early iterations had complex multi-tier shipping zone calculators that confused merchants who typically use flat-rate dispatch bike riders.",
+        "Early seller concepts tried packing shipping zone tables alongside catalog setup, creating visual clutter on narrow mobile screens.",
       iterationsMade: [
-        "Replaced postal code shipping tables with simple flat-rate city delivery options.",
-        "Added one-tap 'Share Store to WhatsApp Status' button on the merchant dashboard.",
-        "Prominently displayed verified escrow payment badges to build buyer trust on new seller storefronts.",
+        "Simplified storefront discovery around clear category pills and high-contrast product cards.",
+        "Kept the vendor interface focused on three readable workspaces: Products, Orders, and Wallet overview.",
+        "Clarified the buyer checkout interaction as a transparent sample order request flow rather than autonomous payment processing.",
       ],
       limitationsAcknowledged:
-        "Designed specifically for micro and social sellers; enterprise multi-warehouse inventory synchronization was deliberately kept out of scope.",
+        "Built as a personal prototype and interactive concept showcase; autonomous WhatsApp bot dispatch, live payment escrow, and courier APIs are not active in production.",
     },
     outcomes: {
       deliverablesSummary:
-        "Complete 4-screen high-fidelity mobile prototype in Figma (Inventory Studio, Orders Ledger, Wallet, Shopper Storefront), design tokens, and user flow documentation.",
+        "Product design screens, dual vendor/buyer UX architecture, and an interactive AI-assisted web prototype live on Netlify.",
       keyLearnings: [
-        "In emerging markets, the best fintech and commerce tools augment existing human behaviors (like selling on WhatsApp) rather than trying to force Silicon Valley conventions.",
-        "Speed of store creation is the single greatest predictor of whether a small merchant will adopt a digital tool.",
+        "In social commerce, reducing buyer discovery friction and giving sellers one organized view beats cramming in enterprise features.",
+        "Clear design direction and component hierarchy guide AI-assisted web builds far better than generic UI prompts.",
       ],
       futureImprovements: [
-        "Integrated dispatch rider API connection allowing merchants to summon a local delivery courier with one tap.",
+        "Extending seller notification previews and lightweight store customization options.",
       ],
     },
     specifications: [
-      { label: "Platform", value: "Mobile Web & PWA Architecture" },
-      { label: "Target Segment", value: "Social Micro-Merchants & Independent Sellers" },
-      { label: "Focus", value: "Storefront Speed, Inventory Ledger, Payout Wallet" },
-      { label: "Design System", value: "Figma Tokens, Mobile Commerce Components" },
+      { label: "Platform", value: "Responsive Web Prototype" },
+      { label: "Relationship", value: "Personal Project · AI-Assisted Build" },
+      { label: "Focus", value: "Buyer Storefront & Seller Order Clarity" },
+      { label: "Live Prototype", value: "buybuddy-bheemty.netlify.app" },
     ],
-    liveUrl: "https://buybuddy-store.vercel.app",
+    liveUrl: "https://buybuddy-bheemty.netlify.app/",
     wireframeSummary:
-      "Mobile vendor inventory studio, live orders fulfillment ledger, vendor revenue wallet, and mobile shopper storefront.",
+      "Vendor product inventory view, merchant order ledger, wallet UI overview, and account-free buyer storefront.",
   },
 
   {
     slug: "stillwater",
     title: "Stillwater Hall",
-    client: "Stillwater Cultural Foundation",
-    type: "Concept / Lab Exploration",
-    category: "06 — Hospitality Architecture · Digital Space",
+    client: "Personal Interactive Concept",
+    type: "Personal Concept · AI-Assisted",
+    category: "06 — Concert Experience · Spatial Web",
     year: "2026",
-    role: "Design Technologist & Art Director",
-    timeline: "Editorial Web Exploration",
+    role: "Product & Experience Designer · AI-Assisted Build Direction",
+    timeline: "Personal AI-Assisted Concert Experience",
     status: "Live Interactive Concept",
-    scope: "Spatial Identity, Web Audio Architecture, Scrollytelling Walkthrough",
-    focus: "Tactile Estate Experiences & Ambient Motion",
+    scope: "Spatial UI, Concert Hall Progression, AI-Assisted Prototyping",
+    focus: "Evening Arrival, Stage Atmosphere & Seat Selection",
     executiveBrief: {
       friction:
-        "Traditional luxury resort and performance venue websites rely on detached marketing blurbs and static photo carousels that fail to convey spatial presence and acoustic scale.",
+        "Live music venue websites typically flatten an atmospheric evening concert into rigid seat grids and generic checkout forms, stripping away the sense of space before guests ever arrive.",
       strategicBet:
-        "Translate architectural acoustics, concrete materiality, and room thresholds into a paced digital walkthrough powered by continuous spatial audio and progressive motion.",
+        "Choreograph concert discovery as a quiet architectural journey—from evening exterior arrival through the lobby and stage into seat-row selection and rear-hall perspectives.",
       outcome:
-        "Created an art-directed digital flagship that communicates physical presence through quiet typography, ambient audio panning, and sequential discovery.",
+        "Directed the creative concept, spatial sequencing, and visual pacing of a live AI-assisted web experience that lets visitors preview concert-hall atmosphere before booking.",
     },
     keyTradeOff: {
-      title: "Aggressive Autoplay Video vs. User-Paced Ambient Scrollytelling",
+      title: "Aggressive Autoplay Video vs. User-Paced Concert Arrival Sequence",
       rationale:
-        "Modern marketing templates default to heavy 4K background video loops that consume massive bandwidth and wrest control away from the viewer. We opted for lightweight progressive image sequences and visitor-controlled audio panning, preserving complete user pacing while establishing an unmistakably calm, premium architectural tone.",
+        "Marketing templates often overwhelm visitors with noisy looping banners and cluttered ticket matrices. We kept typography quiet and paced the concert journey sequentially—evening exterior, lobby threshold, stage view, seat rows, and rear seating—letting AI-assisted scroll refinements support calm exploration.",
     },
     storytellingFormat: "spatial-showcase",
-    badgeLabel: "Lab Showcase · Cinematic Web & Motion",
+    badgeLabel: "Personal Concept · AI-Assisted Concert Experience",
     deliverables: [
-      "Cinematic 5-Stage Scrollytelling Arrival Sequence",
-      "Interactive Acoustic Section Views & Tier Sightline Schematics",
-      "Acoustic Auditorium Stage Walkthrough Video Specimen",
-      "Editorial Performance Calendar & Seat Reservation Flow",
+      "5-Stage Concert Hall Arrival & Interior Progression",
+      "Front & Rear Auditorium Seat Perspective Framing",
+      "Concert Hall Walkthrough Video Specimen",
+      "Concert Booking Concept & AI-Assisted Interactive Flow",
     ],
-    headline: "Stillwater Hall: Immersive spatial identity for private wellness retreats",
+    headline: "Stillwater Hall: An atmospheric concert-booking web experience",
     summary:
-      "A quiet, typography-driven digital flagship capturing tactile estate experiences through ambient motion, room-level discovery, and direct residency inquiries.",
+      "A personal AI-assisted concert-booking concept walking guests from an evening hall exterior through the lobby, stage, and seat-row perspectives.",
     accentColor: "#A9DDF0",
     featured: true,
     featuredOrder: 6,
-    tags: ["Spatial Identity", "Art Direction", "Editorial Experience", "Motion Systems"],
+    tags: ["Concert Experience", "Spatial UI", "Art Direction", "AI-Assisted Build"],
     heroImage: "/images/projects/stillwater/01_Exterior-opt.webp",
     videoSrc: "/videos/stillwater/Stillwater_01.mp4",
     gallery: [
@@ -1270,371 +1279,408 @@ export const PROJECTS: Project[] = [
     ],
     validation: {
       methodology:
-        "Frame-rate profiling with Chrome DevTools, motion timing refinement in GSAP ScrollTrigger, and user testing across multiple laptop and mobile screen resolutions.",
+        "Visual pacing reviews, responsive testing across desktop and mobile viewports, and iterative refinement of scroll reveals within an AI-assisted web workflow.",
       feedbackSummary:
-        "Early autoplay video loops caused high CPU usage on low-power mobile devices and caused layout shifts before assets fully loaded.",
+        "Initial builds risked overwhelming lower-power devices with heavy media loading before typography and seat-row perspectives settled cleanly.",
       iterationsMade: [
-        "Added explicit video poster frames and lazy-loaded high-resolution video streams.",
-        "Tied typography reveals to scroll progress rather than time-based auto-advancing carousels.",
-        "Enhanced mobile responsive touch-scrolling with Lenis momentum interpolation.",
+        "Added clear poster frames and structured progression across exterior, lobby, stage, front seats, and rear seating views.",
+        "Paired typography reveals directly with scroll position rather than auto-advancing timers.",
+        "Refined touch responsiveness and contrast across desktop and mobile viewports.",
       ],
       limitationsAcknowledged:
-        "Conceived as an architectural digital experience showcasing spatial storytelling and motion choreography, rather than a live global ticketing engine backend.",
+        "Created as a personal AI-assisted concert-booking concept showcase rather than a live commercial box-office integration.",
     },
     outcomes: {
       deliverablesSummary:
-        "Production-quality responsive web build, video walkthrough capture, 5 spatial photography specimens, bespoke Lenis/GSAP scroll choreography, and Cold Designer portfolio showcase.",
+        "Creative direction, spatial stage progression, curated venue visuals, and an interactive AI-assisted concert web experience.",
       keyLearnings: [
-        "Whitespace in digital design operates exactly like acoustic silence in orchestral music: it gives weight and majesty to whatever comes next.",
-        "Translating physical architecture to the web requires disciplined pacing—letting elements breathe rather than overcrowding the viewport.",
+        "Pacing in digital storytelling works like room-to-room movement in a concert hall: silence and restraint make the main stage land.",
+        "AI-assisted development shines when guided by strict art direction and step-by-step UX evaluation.",
       ],
       futureImprovements: [
-        "Interactive WebGL 3D acoustic frequency simulator allowing patrons to hear sample symphonic audio filtered by seating tier location.",
+        "Deeper acoustic preview filtering across balcony and orchestra seat rows.",
       ],
     },
     specifications: [
-      { label: "Platform", value: "Responsive Web / Cinematic Spatial Architecture" },
-      { label: "Motion Engine", value: "GSAP ScrollTrigger, Lenis Smooth Scroll, Motion" },
-      { label: "Typography", value: "Monospace Code & Brutalist Display Serifs" },
-      { label: "Media Assets", value: "Cinematic Video Specimen & 5 Spatial Stills" },
+      { label: "Platform", value: "Responsive Web · AI-Assisted Experience" },
+      { label: "Workflow", value: "Product & Visual Direction + AI-Assisted Build" },
+      { label: "Typography", value: "Monospace Details & Editorial Display Type" },
+      { label: "Media Assets", value: "Concert Hall Walkthrough Video & 5 Stage Stills" },
     ],
-    liveUrl: "https://stillwater-hall.vercel.app",
+    liveUrl: "https://stillwater-concert-experience.vercel.app/",
     wireframeSummary:
-      "Full-bleed cinematic video header, five-stage architectural scrollytelling section, acoustic sightline specs, and ticketing calendar.",
+      "Evening exterior arrival, foyer transition, concert stage view, front and rear seating perspectives, and ticketing footer.",
   },
 
   {
     slug: "greall-website",
-    title: "Greall Corporate Rebrand",
-    client: "Greall Technologies",
+    title: "Greall Website Rebrand",
+    client: "Greall",
     type: "Employment",
-    category: "Corporate Web & Brand Identity",
-    year: "2025",
+    category: "Corporate Web & Brand Rebrand",
+    year: "2024",
     role: "Product Designer",
-    timeline: "Employment Engagement",
+    timeline: "Previous Company Engagement",
+    status: "Live Company Website",
     storytellingFormat: "confidential-practice",
-    badgeLabel: "Employment Engagement · NDA Compliant",
+    badgeLabel: "Previous Company Work · Website Rebrand",
     confidentialityNote:
-      "This case study focuses on the public corporate brand evolution, responsive web architecture, and design token system for Greall Technologies. In accordance with employment non-disclosure agreements, proprietary cross-border treasury routing algorithms, backend FX settlement engines, and institutional client portfolios are confidential and omitted.",
+      "This case study showcases the public Greall website rebrand and consumer-focused product presentation on greall.com. Internal company operations and proprietary product internals are confidential under employment NDA and omitted.",
     deliverables: [
-      "Corporate Brand Identity & Visual Design System",
-      "Responsive Enterprise Web Architecture (Desktop, Tablet, Mobile)",
-      "Technical Service Capability Matrix & Product Pillars",
-      "Design Tokens & Component Styleguide in Figma",
+      "Corporate Website Redesign & Brand Visual Refresh",
+      "Responsive Marketing Layouts (Desktop, Tablet, Mobile)",
+      "Product Suite Presentation (Greall Socials, Greall Pay, Greall E-commerce)",
+      "Visual Component Guidelines & UI Assets in Figma",
     ],
-    headline: "Brand Evolution and Modern Digital Presence for Greall Technologies",
+    headline: "Website Rebrand and Product Showcase Architecture for Greall",
     summary:
-      "A complete brand refresh and responsive corporate web architecture overhaul for Greall Technologies, establishing high-trust credibility for institutional cross-border finance.",
+      "Redesigned the public Greall company website to present a clear, approachable narrative around consumer-focused digital products and collaborative web services.",
     accentColor: "#A9DDF0",
     featured: false,
-    tags: ["Brand Identity", "Corporate Web", "Fintech", "Design System"],
-    heroImage: "/images/projects/stillwater/01_Exterior-opt.webp",
-    gallery: [],
+    tags: ["Website Rebrand", "Brand Identity", "Product Showcase", "Responsive Web"],
+    heroImage: "/images/projects/greall/socials-tablet.jpg",
+    gallery: [
+      {
+        src: "/images/projects/greall/socials-tablet.jpg",
+        caption: "Greall Socials showcase graphic on greall.com: structured card discovery across digital engagement services.",
+        alt: "Greall Socials Showcase on Tablet UI",
+      },
+      {
+        src: "/images/projects/greall/pay-dashboard.png",
+        caption: "Greall Pay interface preview featured on greall.com: clean wallet summary, quick top-up, and activity tracking.",
+        alt: "Greall Pay Dashboard Interface Preview",
+      },
+      {
+        src: "/images/projects/greall/editorial-mobile.png",
+        caption: "Greall editorial & product storytelling view designed for mobile readability and clean hierarchy.",
+        alt: "Greall Editorial Mobile Interface",
+      },
+    ],
     problemStatement: {
       context:
-        "Greall Technologies operates in the African financial technology sector, providing cross-border liquidity rails, multi-currency corporate accounts, and financial infrastructure for growing enterprises.",
+        "Greall develops consumer-centered digital tools spanning social engagement (Greall Socials), everyday payments (Greall Pay), and connected digital commerce.",
       friction:
-        "The company's legacy digital presence was fragmented, dated, and visually misaligned with its sophisticated cross-border financial infrastructure, leading prospective institutional partners to question its enterprise readiness.",
+        "The company's earlier web presence lacked cohesive visual positioning and failed to organize its growing product lineup and service offerings into an approachable, trustworthy public story.",
       impact:
-        "Commercial sales cycles were prolonged as prospective banking partners and enterprise clients hesitated to trust the platform's technological robustness based on its initial web touchpoints.",
+        "Visitors struggled to understand what Greall builds or distinguish live offerings from upcoming initiatives at first glance.",
     },
     overview:
-      "Greall Technologies required a comprehensive digital transformation to align its public brand with its institutional capabilities. The project encompassed a complete visual identity overhaul, disciplined typographic standards, and a modern responsive web architecture communicating Greall's multi-currency payment rails, FX settlement capabilities, and developer API solutions.",
+      "Focused strictly on the company website rebrand, this project unified Greall's public visual identity and product storytelling at greall.com. Guided by the theme of technology built for real people, the redesigned web architecture introduces clean violet-and-neutral surfaces, approachable editorial copy, and dedicated product discovery routes.",
     challenge:
-      "Balancing complex financial and regulatory disclosures with clear, high-trust visual hierarchy that inspires confidence among institutional banking partners without burying key product offerings under dense corporate legalese.",
+      "Unifying multiple distinct digital products and partner services under one coherent website without cluttering first-time visitors or compromising NDA confidentiality.",
     solution:
-      "Designed an authoritative corporate web architecture centered around three distinct service pillars: Multi-Currency Wallets, Cross-Border Settlement, and Enterprise Financial APIs. Backed by disciplined typography, high-contrast layouts, and clear compliance disclosures.",
+      "Designed a warm, clean corporate website centered on clear product clarity—distinguishing live products like Greall Socials from upcoming releases (Greall Pay and Greall E-commerce) alongside About, Services, and Contact pathways.",
     discoveryInsights: [
       {
-        title: "Visual Discipline Equates to Technical Security",
+        title: "Human Warmth Beats Cold Technical Jargon",
         description:
-          "Observation: Institutional corporate treasurers and procurement officers make initial vendor assessments in under 10 seconds. In B2B fintech, visual discipline and typography rigor directly signal cybersecurity and compliance stability.",
+          "Observation: Everyday users visiting a consumer tech company website respond far better to plain, empathetic explanations than dense corporate buzzwords.",
         type: "observation",
       },
       {
-        title: "Confidentiality & Regulatory Boundaries",
+        title: "Confidentiality & NDA Boundaries",
         description:
-          "Constraint: Strict NDAs prevent the public display of live internal liquidity dashboards, partner bank API keys, or enterprise client volume metrics.",
+          "Constraint: This portfolio entry deliberately presents the public website rebrand and showcase visuals while keeping internal company products and metrics confidential.",
         type: "constraint",
       },
       {
-        title: "Clarity Over Marketing Buzzwords",
+        title: "Clear Product Status Builds Visitor Trust",
         description:
-          "Insight: Enterprise decision-makers want to understand transaction settlement times, supported currency corridors, and integration protocols, not vague marketing jargon.",
+          "Insight: Labeling live services distinctly from in-development products sets honest expectations for partners and early users.",
         type: "insight",
       },
     ],
     designDecisions: [
       {
-        title: "Structured Architectural Product Pillars",
+        title: "Modular 'What We Build' Product Architecture",
         rationale:
-          "Organized Greall's capabilities into three concrete technical pillars (Corporate Accounts, Cross-Border Rails, Developer APIs) rather than generic marketing claims.",
+          "Structured Greall's homepage and products route around distinct cards highlighting Greall Socials alongside upcoming Greall Pay and Greall E-commerce previews.",
         tradeOff:
-          "Required technical validation from engineering teams to ensure accurate representation of API infrastructure capabilities.",
+          "Kept internal product workflows condensed into clean high-level previews to protect confidentiality.",
       },
       {
-        title: "Neo-Grotesque Typographic Discipline",
+        title: "High-Legibility Type & Approachable Purple Accent System",
         rationale:
-          "Adopted high-contrast, structured neo-grotesque type scales to convey institutional reliability and banking precision.",
+          "Paired deep purple brand accents with bright neutral surfaces and rounded cards for approachable modern legibility across desktop and mobile.",
         tradeOff:
-          "Deliberately rejected trendy consumer-fintech pastel palettes and playful 3D illustrations.",
+          "Deliberately avoided dark aggressive palettes to match Greall's everyday consumer product ethos.",
       },
       {
-        title: "Prominent Compliance & Licensing Hierarchy",
+        title: "Direct Conversion Pathways Across Pages",
         rationale:
-          "Elevated regulatory compliance badges and partner certifications to primary navigation anchors, resolving partner due-diligence questions upfront.",
+          "Anchored consistent calls to action ('Explore Our Products' and 'Start a Project with Us') across Hero, About, and Products sections.",
         tradeOff:
-          "Allocated valuable layout space to legal parameters rather than decorative visual elements.",
+          "Focused navigation on top-level company storytelling rather than deep technical documentation.",
       },
     ],
     coreWorkflows: [
       {
-        title: "Institutional Capability Discovery",
+        title: "Product Suite Exploration",
         steps: [
-          "Enterprise treasurer visits corporate portal.",
-          "Reviews interactive currency corridor map and supported settlement rails.",
-          "Inspects compliance certifications and partner banking safeguards.",
+          "Visitor arrives at greall.com and scans the 'Built for the People Who Use It' introduction.",
+          "Navigates into the Products showcase to distinguish live services from upcoming launches.",
         ],
-        outcome: "Corporate buyer confirms Greall's institutional fit.",
+        outcome: "Immediate understanding of Greall's digital ecosystem.",
       },
       {
-        title: "Developer API & Documentation Exploration",
+        title: "Partner & Client Service Inquiry",
         steps: [
-          "Technical lead navigates to Developer Gateway.",
-          "Reviews webhook specifications, sandbox access protocols, and SDK availability.",
+          "Prospective client reviews Greall's collaboration principles and editorial culture articles.",
+          "Uses direct contact CTA paths to initiate a project inquiry.",
         ],
-        outcome: "Engineering team validates technical feasibility of integration.",
-      },
-      {
-        title: "Enterprise Sales Partnership Intake",
-        steps: [
-          "Prospective client completes structured multi-step intake form specifying transaction volume and corridors.",
-          "Automated routing directs inquiry to dedicated enterprise account lead.",
-        ],
-        outcome: "Streamlined business development pipeline with qualified leads.",
+        outcome: "Streamlined path from brand discovery to project outreach.",
       },
     ],
     systemHighlights: [
       {
-        title: "Corporate Visual Identity Refresh",
+        title: "Website Brand Refresh",
         description:
-          "Authoritative typographic scale, institutional color palette, and geometric brand assets conveying security and scale.",
+          "Clean typography, cohesive purple/neutral brand accents, and structured editorial hierarchy.",
       },
       {
-        title: "Multi-Currency Capability Architecture",
+        title: "Multi-Product Showcase",
         description:
-          "Structured layout presenting foreign exchange rails, treasury management, and commercial settlement workflows.",
+          "Visual presentation cards uniting Greall Socials, Greall Pay, and Greall E-commerce previews.",
       },
       {
-        title: "Developer Portal Gateway",
+        title: "Responsive Editorial Layout",
         description:
-          "Clean technical interface providing documentation access, API parameters, and sandbox exploration pathways.",
+          "Consistent grid pacing adapted cleanly from desktop web down to mobile viewports.",
       },
     ],
     validation: {
       methodology:
-        "Executive stakeholder reviews with Greall leadership, sales engineering walk-throughs, and cross-browser responsiveness testing across desktop, tablet, and mobile devices.",
+        "Internal team walkthroughs, responsive layout reviews across desktop and mobile screens, and visual consistency checks.",
       feedbackSummary:
-        "Early mockups used playful illustrations that sales teams reported clashed with the conservative, serious tone expected by enterprise bank partners.",
+        "Early drafts emphasized generic corporate copy; team feedback shifted the tone toward clear, people-first product language.",
       iterationsMade: [
-        "Replaced illustrative elements with crisp architectural data diagrams and high-contrast typography.",
-        "Reorganized the homepage navigation into clear Institutional, Developer, and Compliance tracks.",
-        "Optimized mobile responsive menus for rapid navigation by executives on smartphones.",
+        "Sharpened hero hierarchy around 'Built for the People Who Use It' and clear product action pills.",
+        "Added explicit 'Live Now' and 'In Dev' labels so product stages remain transparent.",
+        "Refined mobile drawer and card spacing for clean reading on smartphones.",
       ],
       limitationsAcknowledged:
-        "Proprietary backend liquidity routing consoles, internal merchant management systems, and client transaction ledgers are strictly confidential under NDA.",
+        "Portfolio coverage is scoped strictly to the public website rebrand and visual presentation; internal product engineering and non-public metrics remain covered under NDA.",
     },
     outcomes: {
       deliverablesSummary:
-        "Comprehensive corporate design system in Figma, responsive web architecture specifications across all viewports, digital component library, and brand styleguide.",
+        "Redesigned public website UI layouts, responsive page templates, and visual brand system published at greall.com.",
       keyLearnings: [
-        "In enterprise B2B fintech, clarity and visual discipline are commercial assets. High-trust design directly reduces sales friction with institutional clients.",
-        "Respecting confidentiality boundaries while telling an impactful design story requires focusing on problem-solving, information architecture, and systems thinking.",
+        "Clear, human-centered language communicates technical ambition far more effectively than abstract jargon.",
+        "Distinguishing a company's public website rebrand from internal product internals preserves both clarity and NDA integrity.",
       ],
       futureImprovements: [
-        "Interactive real-time cross-border currency rate calculator with estimated settlement speed indicators.",
+        "Expanding live case pages as upcoming products like Greall Pay and Greall E-commerce transition from development into launch.",
       ],
     },
     specifications: [
-      { label: "Platform", value: "Responsive Corporate Web & Brand System" },
-      { label: "Sector", value: "African Fintech & Institutional Payments" },
-      { label: "Engagement", value: "Employment Engagement / Brand Architecture" },
-      { label: "Confidentiality", value: "NDA Compliant — Proprietary Rails Withheld" },
+      { label: "Platform", value: "Responsive Company Website" },
+      { label: "Scope", value: "Website Rebrand & Product Presentation Only" },
+      { label: "Relationship", value: "Previous Company Work (Employment)" },
+      { label: "Confidentiality", value: "NDA Compliant — Internal Systems Omitted" },
     ],
+    liveUrl: "https://greall.com/",
     wireframeSummary:
-      "Institutional capability hero, modular product pillar cards, developer API gateway, and compliance disclosure footer.",
+      "Brand hero intro, 'Who We Are' pillars, 'What We Build' product cards, testimonials, editorial blog cards, and project inquiry CTAs.",
   },
 
   {
     slug: "will",
     title: "Will (Digital Legacy)",
-    client: "Will Legacy Platform",
-    type: "Concept / Lab Exploration",
-    category: "Digital Legacy & Asset Succession",
-    year: "2025",
+    client: "Personal Case Study",
+    type: "Personal Project",
+    category: "Digital Legacy & Vault UX",
+    year: "2026",
     role: "Product Designer",
-    timeline: "Product Architecture Exploration",
+    timeline: "Personal UX Case Study",
+    status: "Personal UX Case Study",
     storytellingFormat: "concept-exploration",
-    badgeLabel: "Lab Showcase · Digital Legacy Architecture",
+    badgeLabel: "Personal Project · Digital Vault & Legacy UX",
     deliverables: [
-      "Guided Asset Inventory Cataloging Architecture",
-      "Interactive Visual Asset Allocation Sliders (100% Split)",
-      "Empathetic Beneficiary & Guardian Assignment Workflows",
-      "Multi-Signature Inactivity Release Trigger Protocol",
+      "Unified Digital Vault Interface (Passwords, Documents, Assets, Notes)",
+      "Beneficiary & Trusted Access Role Architecture",
+      "Configurable Inactivity Trigger Rules UI (e.g. 90-Day Threshold)",
+      "Responsive Web Dashboard & Mobile Companion Suite in Figma",
     ],
-    headline: "Empathetic Asset Inheritance and Generational Digital Legacy Planning",
+    headline: "Organizing passwords, documents, and digital wishes in one calm vault",
     summary:
-      "An intuitive digital legacy platform enabling users to organize, allocate, and securely transfer digital and physical assets to trusted beneficiaries.",
+      "A personal UX case study designing a web and mobile digital vault where users organize sensitive accounts, assign trusted beneficiaries, and set clear inactivity release rules.",
     accentColor: "#A9DDF0",
     featured: false,
-    tags: ["Estate Planning", "Digital Legacy", "Fintech", "Security"],
-    heroImage: "/images/projects/stillwater/01_Exterior-opt.webp",
-    gallery: [],
+    tags: ["Digital Vault", "Legacy Planning", "Web & Mobile UX", "Security UI"],
+    heroImage: "/images/projects/will/hero.png",
+    gallery: [
+      {
+        src: "/images/projects/will/hero.png",
+        caption: "Will web dashboard showcase: overview metrics across vault items, assigned beneficiaries, legacy triggers, and recent activity.",
+        alt: "Will Digital Legacy Dashboard Hero",
+      },
+      {
+        src: "/images/projects/will/web-dashboard.png",
+        caption: "Web dashboard overview: vault categories (Passwords, Documents, Digital Assets, Notes), plan status, and security center shortcuts.",
+        alt: "Will Web Vault Dashboard Screen",
+      },
+      {
+        src: "/images/projects/will/mobile-suite.png",
+        caption: "Mobile companion suite: home summary, searchable vault tabs, and active Legacy Plan trigger rules.",
+        alt: "Will Mobile Vault and Legacy Plan Screens",
+      },
+      {
+        src: "/images/projects/will/web-and-mobile-legacy.png",
+        caption: "Legacy Plan & Beneficiaries management across mobile and web, detailing trusted contacts, relationships, and access levels.",
+        alt: "Will Legacy Plan and Beneficiary Access Screens",
+      },
+      {
+        src: "/images/projects/will/testing-iteration.png",
+        caption: "Usability iteration comparison: simplifying card layout and hierarchy between Before Testing and After Testing drafts.",
+        alt: "Will Before and After Usability Testing Comparison",
+      },
+    ],
     problemStatement: {
       context:
-        "Modern digital natives accumulate complex personal portfolios: bank accounts, crypto wallets, cloud photo vaults, domain names, intellectual property, and sentimental media.",
+        "People store critical records—banking credentials, insurance policies, birth certificates, media archives, and private notes—across disconnected devices and cloud folders.",
       friction:
-        "Traditional estate planning is expensive, legally intimidating, and emotionally avoided. Existing legal software is filled with archaic jargon, making people feel uncomfortable confronting their mortality.",
+        "Estate and succession tools often feel heavy with legal jargon and scattered checklists, leaving families without clear documentation or secure access instructions when emergencies occur.",
       impact:
-        "Billions of dollars in digital and financial assets are permanently locked or lost upon unexpected death, while grieving families endure agonizing administrative battles.",
+        "Important credentials and documents remain fragmented, inaccessible, or stressful to maintain.",
     },
     overview:
-      "Will reimagines generational estate planning and digital asset transfer for the modern era. The platform dismantles archaic legalistic intimidation by introducing an empathetic, guided step-by-step experience where individuals can catalog physical properties, digital accounts, and sentimental archives, assigning beneficiaries with intuitive visual allocation sliders.",
+      "Will is a personal UX case study for a cross-platform digital vault and legacy planning companion spanning responsive web and mobile. Rather than intimidating legal forms, Will breaks estate readiness into approachable modules: storing encrypted items across four clear categories, designating trusted beneficiaries with explicit permission levels, and configuring clear inactivity triggers.",
     challenge:
-      "Addressing the delicate, emotionally confronting topic of mortality while maintaining airtight digital security, multi-signature release triggers, and absolute mathematical precision in asset allocation.",
+      "Making sensitive estate planning, inactivity triggers, and multi-factor security feel approachable, calm, and legible across both desktop oversight dashboards and quick mobile check-ins.",
     solution:
-      "Created an empathetic product architecture featuring plain-language guidance, visual percentage allocation sliders that auto-balance to 100%, and a multi-tiered inactivity verification trigger safeguarding sensitive document release.",
+      "Designed a soft plum-and-neutral interface pairing a structured Vault (All Items, Passwords, Documents, Assets, Notes) with an actionable Legacy Plan manager displaying trigger thresholds, assigned beneficiaries, and security health in one glance.",
     discoveryInsights: [
       {
-        title: "Emotional Avoidance Trumps Financial Logic",
+        title: "Cold Terminology Creates Emotional Avoidance",
         description:
-          "Observation: People delay estate planning not out of negligence, but because legalistic documents induce existential anxiety. Language must feel warm, steady, and protective rather than grim or clinical.",
+          "Observation: Heavy legal terms and grim messaging discourage users from opening an estate planning tool regularly. Calm language and clear checklist progress lower anxiety.",
         type: "observation",
       },
       {
-        title: "Digital Assets Lack Standard Succession Paths",
+        title: "Digital Accounts Need Categorized Structure",
         description:
-          "Constraint: Traditional legal wills do not accommodate 2FA recovery codes, seed phrases, or cloud drives without compromising immediate security.",
+          "Constraint: People manage different types of sensitive records—logins, PDF documents, asset locations, and personal notes—requiring clear category filtering without deep nesting.",
         type: "constraint",
       },
       {
-        title: "Math Errors In Manual Allocations Cause Disputes",
+        title: "Trusted Contacts Require Explicit Scopes",
         description:
-          "Insight: When users allocate percentages manually across multiple heirs, sums frequently fail to equal 100%. Dynamic visual sliders eliminate calculation errors in real time.",
+          "Insight: Users want to share specific documents or access tiers with different family members rather than granting an all-or-nothing unlock.",
         type: "insight",
       },
     ],
     designDecisions: [
       {
-        title: "Plain-Language Human Nomenclature",
+        title: "Four-Category Digital Vault Taxonomy",
         rationale:
-          "Replaced cold legal terms like 'Testamentary Nominees' and 'Residuary Estate' with 'Trusted Circle', 'Asset Allocation', and 'Personal Wishes'.",
+          "Grouped stored items cleanly into Passwords, Documents, Digital Assets, and Notes so users immediately know where to place any record.",
         tradeOff:
-          "Requires localized legal disclosure disclaimers indicating the platform prepares assets for formal statutory signing.",
+          "Kept categorization structured and uniform rather than supporting arbitrary nested folders in v1.",
       },
       {
-        title: "Dynamic Visual Allocation Pie Sliders",
+        title: "Visible Legacy Plan Status & Inactivity Rules",
         rationale:
-          "Designed interactive sliders that automatically balance remaining shares across beneficiaries, ensuring allocations always sum to exactly 100%.",
+          "Displayed plan readiness (Active badge, Activation Method such as 90 days of inactivity, Beneficiary count, and Covered Categories) directly on the overview card.",
         tradeOff:
-          "Requires constraints preventing negative allocations when adding a new beneficiary to an existing distribution.",
+          "Avoided hiding trigger mechanics inside buried sub-settings.",
       },
       {
-        title: "Dual-Verification Inactivity Release Trigger",
+        title: "Security Center & Iterative Card Scannability",
         rationale:
-          "Engineered a multi-stage grace period requiring multiple trusted contact confirmations before sensitive digital keys or documents can be unlocked.",
+          "Refined overview cards after usability feedback so high-priority actions ('View Vault', 'Manage Legacy Plan', Security status) scan cleanly on both web and mobile.",
         tradeOff:
-          "Adds intentional friction to prevent accidental asset release during prolonged personal travel or temporary device loss.",
+          "Reduced decorative dashboard metrics in favor of readable action summaries.",
       },
     ],
     coreWorkflows: [
       {
-        title: "Guided Asset Inventory Intake",
+        title: "Vault Item Cataloging",
         steps: [
-          "User catalogs physical assets (real estate, vehicles) and digital vaults (crypto, photo archives).",
-          "Attaches encrypted credentials or safe-deposit locations into secure vault containers.",
+          "User opens the Vault and switches between Passwords, Documents, Digital Assets, and Notes.",
+          "Adds items with structured item names, categories, and quick search filters.",
         ],
-        outcome: "Comprehensive, structured asset registry created without legal jargon.",
+        outcome: "Organized, searchable digital repository ready for personal reference or succession.",
       },
       {
-        title: "Beneficiary Allocation & Personal Wishes",
+        title: "Beneficiary & Access Assignment",
         steps: [
-          "Assigns trusted family members or charities to specific assets using visual allocation sliders.",
-          "Drafts personal heartfelt farewell notes or video instructions attached to milestone release dates.",
+          "Opens Legacy Plan to add trusted individuals (e.g., family members) and specify their relationship.",
+          "Assigns which vault categories and access permissions each beneficiary can receive.",
         ],
-        outcome: "Clear, transparent inheritance blueprint preventing family ambiguity.",
+        outcome: "Transparent access instructions preventing family guesswork.",
       },
       {
-        title: "Emergency Inactivity Verification Trigger",
+        title: "Inactivity Trigger & Security Verification",
         steps: [
-          "System detects prolonged inactivity and initiates private check-in ping.",
-          "If unresponsive, dual trusted contacts must verify status before grace period countdown commences.",
+          "Configures clear activation thresholds (e.g., 90 days of account inactivity).",
+          "Monitors Two-Factor Authentication and Security Center safeguards.",
         ],
-        outcome: "Airtight security safeguarding user privacy while guaranteeing succession.",
+        outcome: "Clear rules protecting daily privacy while defining conditional handover.",
       },
     ],
     systemHighlights: [
       {
-        title: "Empathetic Guided Onboarding",
+        title: "Structured Digital Vault",
         description:
-          "Calm, conversational milestone steps removing fear and administrative intimidation from estate planning.",
+          "Filterable repository uniting passwords, documents, digital assets, and personal notes.",
       },
       {
-        title: "Interactive Allocation Sliders",
+        title: "Legacy Plan & Beneficiary Controls",
         description:
-          "Dynamic visual percentage controls guaranteeing mathematical distribution integrity across beneficiaries.",
+          "Clear activation timelines, trusted contact cards, and per-beneficiary asset coverage.",
       },
       {
-        title: "Encrypted Digital Succession Vault",
+        title: "Before & After Usability Refinement",
         description:
-          "Multi-signature and inactivity verification triggers ensuring confidential digital handover.",
+          "Documented hierarchy improvements clarifying overview cards across desktop and mobile.",
       },
     ],
     validation: {
       methodology:
-        "Empathy-mapping walk-throughs and usability tests evaluating the emotional comfort level and comprehension of life-planning onboarding flows.",
+        "Usability walk-throughs and visual hierarchy critique documented across 'Before Testing' and 'After Testing' iterations on Behance.",
       feedbackSummary:
-        "Early concepts opened immediately with financial asset numbers, making participants feel interrogated and uncomfortable.",
+        "Initial card layouts carried too much visual competition and unclear spacing between plan status details and action buttons.",
       iterationsMade: [
-        "Reordered onboarding to begin with 'Who are the most important people in your life?' before requesting financial estimates.",
-        "Introduced warm typography, generous whitespace, and unhurried pacing.",
-        "Added milestone badges celebrating completed planning sections as acts of love and family protection.",
+        "Streamlined the Home Overview card layout with clearer visual hierarchy and direct action buttons ('View Vault', 'Manage Legacy Plan').",
+        "Clarified beneficiary cards to foreground name, relationship, and access scope immediately.",
+        "Harmonized typography and spacing across mobile and web viewports.",
       ],
       limitationsAcknowledged:
-        "Conceived as a product architecture and UX exploration; full real-world execution requires legal jurisdiction certification and digital signature compliance.",
+        "Conceived as a personal UX/UI case study in Figma and published on Behance; legal execution and backend encryption engineering are out of scope.",
     },
     outcomes: {
       deliverablesSummary:
-        "Complete user flow architecture in Figjam, responsive UI screens in Figma, interactive allocation slider prototypes, and design token library.",
+        "User flows, wireframes, responsive web dashboard screens, mobile app suite, and full UX case study published on Behance.",
       keyLearnings: [
-        "Designing for emotionally sensitive life moments demands immense restraint. Software must feel warm, respectful, and completely unhurried.",
-        "Transforming cold administrative chores into meaningful protective rituals fundamentally changes user engagement.",
+        "Designing around sensitive topics like personal legacy requires clarity, warmth, and uncluttered hierarchy.",
+        "Side-by-side usability comparisons quickly reveal where spacing and visual weight slow user comprehension.",
       ],
       futureImprovements: [
-        "Video and audio memory capsules scheduled for release on specific beneficiary milestones (e.g., graduation, 21st birthday).",
+        "Scheduled personal video notes and guided annual vault check-up reminders.",
       ],
     },
     specifications: [
-      { label: "Platform", value: "Responsive Web & Tablet Experience" },
-      { label: "Domain", value: "Digital Legacy, Estate Planning, Security" },
-      { label: "Deliverables", value: "Figma UI/UX, Flow Architecture, Tokens" },
-      { label: "Engagement", value: "Concept / Lab Exploration" },
+      { label: "Platform", value: "Responsive Web Dashboard & Mobile UI" },
+      { label: "Domain", value: "Digital Vault, Legacy Planning, Security UX" },
+      { label: "Deliverables", value: "Figma UI/UX, Wireframes, Behance Case Study" },
+      { label: "Relationship", value: "Personal Project" },
     ],
+    prototypeUrl: "https://www.behance.net/gallery/246038879/Will-Digital-Legacy-UX-Case-Study",
     wireframeSummary:
-      "Empathetic milestone wizard, interactive visual allocation sliders, encrypted vault overview, and trusted contact verification ledger.",
+      "Home dashboard overview, filterable digital vault tabs, legacy plan trigger summary, beneficiary management, and usability testing iterations.",
   },
 
   {
     slug: "agrivillage",
     title: "AgriVillage",
-    client: "AgriVillage Agriculture",
-    type: "Concept / Lab Exploration",
+    client: "Personal Concept",
+    type: "Personal Project",
     category: "Agritech & Cooperative Commerce",
     year: "2024",
     role: "Product Designer",
-    timeline: "Concept Exploration",
+    timeline: "Personal Concept Exploration",
     storytellingFormat: "concept-exploration",
-    badgeLabel: "Lab Showcase · Agritech Supply Chain",
+    badgeLabel: "Personal Concept · Agritech Supply Chain",
     deliverables: [
       "Smallholder Farmer Produce Listing Mobile Web UI",
       "Cooperative Batch Pooling & Aggregation Architecture",
@@ -1657,35 +1703,35 @@ export const PROJECTS: Project[] = [
     ],
     problemStatement: {
       context:
-        "Smallholder farmers produce over 70% of the food consumed across developing economies, yet they remain among the most economically vulnerable populations.",
+        "Smallholder farmers form a vital part of local food supply chains across developing regions, yet they often operate without direct digital market visibility.",
       friction:
-        "Farmers depend on predatory middlemen who dictate arbitrarily low farmgate prices, while urban commercial food buyers and processors struggle with erratic supply chains and harvest delays.",
+        "Farmers frequently rely on informal intermediaries who set opaque farmgate prices, while commercial food buyers struggle with fragmented supply coordination and delayed harvests.",
       impact:
-        "Up to 40% of perishable harvests spoil before reaching markets, trapping smallholder farming families in cycles of debt and volatile earnings.",
+        "Significant post-harvest spoilage and volatile farmer income when perishable crops wait too long for bulk buyers.",
     },
     overview:
-      "AgriVillage explores how digital marketplaces can empower rural farmer cooperatives. By connecting farming clusters directly with wholesale aggregators and institutional food buyers, the platform eliminates predatory intermediaries, guarantees transparent pricing, and reduces post-harvest food waste through scheduled bulk dispatch.",
+      "AgriVillage explores how digital marketplaces can empower rural farmer cooperatives. By connecting farming clusters directly with wholesale aggregators and institutional food buyers, the platform aims to replace opaque intermediaries with clearer pricing visibility and scheduled bulk dispatch.",
     challenge:
-      "Designing for rural smallholders using entry-level Android smartphones with cracked screens, limited literacy, and intermittent 2G/3G mobile connectivity under bright outdoor sunlight.",
+      "Designing for rural smallholders using entry-level Android smartphones with cracked screens, varying literacy levels, and intermittent mobile connectivity under bright outdoor sunlight.",
     solution:
-      "Engineered an icon-first, high-contrast mobile listing experience, paired with cooperative batch aggregation logic and transparent daily commodity pricing benchmarks.",
+      "Designed an icon-first, high-contrast mobile listing experience paired with cooperative batch pooling workflows and regional price reference benchmarks.",
     discoveryInsights: [
       {
         title: "High Literacy Cannot Be Assumed",
         description:
-          "Observation: Rural farmers navigate visual iconography and voice far better than dense text menus. Listing crops must rely on recognizable photographic icons and large touch targets.",
+          "Observation: Rural farmers navigate visual iconography and voice far better than dense text menus. Listing crops should rely on recognizable photographic icons and large touch targets.",
         type: "observation",
       },
       {
-        title: "Extreme Bandwidth & Hardware Constraints",
+        title: "Bandwidth & Hardware Constraints",
         description:
-          "Constraint: Mobile data in farming villages is expensive and erratic. Pages must load in under 2 seconds on slow 2G/3G connections.",
+          "Constraint: Mobile data in farming communities is costly and uneven. Interfaces must remain lightweight and low-clutter on slower connections.",
         type: "constraint",
       },
       {
-        title: "Single Farmers Cannot Fill Bulk Orders",
+        title: "Individual Farms Need Batch Pooling for Wholesale",
         description:
-          "Insight: Commercial food buyers need 50-ton truckloads, while an individual farmer produces only 2 tons. Cooperative batch pooling is essential to bridge the supply gap.",
+          "Insight: Commercial buyers purchase at wholesale truckload scale that single smallholder farms rarely meet alone. Cooperative batch pooling bridges the supply gap.",
         type: "insight",
       },
     ],
@@ -1796,14 +1842,14 @@ export const PROJECTS: Project[] = [
   {
     slug: "spot",
     title: "Spot",
-    client: "Spot Creative Technologies",
-    type: "Client / Freelance",
+    client: "Collaborative Product Sprint",
+    type: "Collaborative Sprint",
     category: "SaaS & Creative Collaboration",
     year: "2024",
     role: "Lead Product Designer",
     timeline: "8-Week Cross-Functional Design Sprint",
     storytellingFormat: "in-depth-case-study",
-    badgeLabel: "Client Project · Lead Product Designer",
+    badgeLabel: "Collaborative Sprint · Lead Product Designer",
     deliverables: [
       "End-to-End Responsive Architecture across 30+ High-Fidelity Screens",
       "Pinned Spatial Commenting & Precision Coordinate Feedback Engine",
@@ -1866,9 +1912,9 @@ export const PROJECTS: Project[] = [
       "Architected a spatial feedback engine with precision coordinate pinning, intuitive keyboard shortcuts (C for comment, V for pointer), multiplayer cursor presence, and an expandable resolution drawer that treats design feedback like a code pull request.",
     discoveryInsights: [
       {
-        title: "Feedback Without Coordinates Causes 35% Revision Waste",
+        title: "Unpinned Feedback Creates Revision Ambiguity",
         description:
-          "Observation: Designers spend up to a third of revision time clarifying what element reviewers meant. Pinned spatial coordinates eliminate ambiguity instantly.",
+          "Observation: Designers lose substantial revision time decoding vague messages to locate the exact screen or element reviewers meant. Pinned coordinates make context immediate.",
         type: "observation",
       },
       {
@@ -1952,7 +1998,7 @@ export const PROJECTS: Project[] = [
     ],
     validation: {
       methodology:
-        "Conducted weekly cross-functional squad reviews with 1 Product Manager, 2 Frontend Engineers, and 2 Designers, running 15 simulated design review sessions.",
+        "Weekly cross-functional sprint critiques with the product manager, frontend engineers, and fellow designers reviewing comment pinning and resolution workflows.",
       feedbackSummary:
         "Early iterations had pinned comment badges overlapping each other when multiple reviewers commented on the same CTA button.",
       iterationsMade: [
@@ -1967,7 +2013,7 @@ export const PROJECTS: Project[] = [
       deliverablesSummary:
         "Over 30 responsive high-fidelity screens, complete design token taxonomy in Figma, spatial commenting engine specifications, and published Behance case study.",
       keyLearnings: [
-        "Leading a cross-functional squad reinforced that the best design system is one co-engineered with developers. Documenting component states upfront saved hundreds of hours of rework.",
+        "Leading a cross-functional squad reinforced that documenting component states early improves handoff clarity and helps prevent avoidable engineering rework.",
         "Precision in feedback tooling directly improves the quality of design work delivered by teams.",
       ],
       futureImprovements: [
@@ -1989,14 +2035,14 @@ export const PROJECTS: Project[] = [
   {
     slug: "profile",
     title: "PROfile",
-    client: "Enterprise Solutions",
-    type: "Client / Freelance",
+    client: "Personal Case Study",
+    type: "Personal Project",
     category: "Enterprise SaaS & HR Tech",
     year: "2025",
     role: "Product Designer",
-    timeline: "Enterprise SaaS UX Architecture",
+    timeline: "Enterprise SaaS UX Case Study",
     storytellingFormat: "in-depth-case-study",
-    badgeLabel: "Client Project · Enterprise SaaS Architecture",
+    badgeLabel: "Personal Case Study · Enterprise SaaS UX",
     deliverables: [
       "Modular Administrative HRMS Dashboard across 37 High-Resolution Screens",
       "Employee Self-Service (ESS) Mobile Companion Application",
@@ -2177,14 +2223,14 @@ export const PROJECTS: Project[] = [
   {
     slug: "quickeats",
     title: "QuickEats",
-    client: "QuickEats Health",
-    type: "Concept / Lab Exploration",
+    client: "Personal Case Study",
+    type: "Personal Project",
     category: "Consumer Mobile & Food Tech",
     year: "2025",
     role: "Product Designer",
     timeline: "4 Weeks (Dec 14 – Jan 9)",
     storytellingFormat: "in-depth-case-study",
-    badgeLabel: "Lab Showcase · Consumer Mobile Architecture",
+    badgeLabel: "Personal Case Study · Consumer Mobile UI",
     deliverables: [
       "Comprehensive Mobile Application Architecture across 45 Presentation Boards",
       "Interactive 7-Day Weekly Meal Matrix with Drag-and-Drop Recipe Swapping",
@@ -2335,7 +2381,7 @@ export const PROJECTS: Project[] = [
     ],
     validation: {
       methodology:
-        "Prototype usability walkthroughs with 12 university students and young professionals, accompanied by a 7-day diary study of grocery habits.",
+        "Prototype walkthroughs with university students and young professionals exploring weekly meal habits and grocery friction.",
       feedbackSummary:
         "Early calendar layouts felt too rigid; testers felt guilty when unexpected dinner invitations made them miss a scheduled recipe.",
       iterationsMade: [
@@ -2374,13 +2420,13 @@ export const PROJECTS: Project[] = [
     slug: "raven-bank",
     title: "Raven Bank App",
     client: "Raven Bank (Redesign Sprint)",
-    type: "Concept / Lab Exploration",
+    type: "Personal Project",
     category: "Fintech & Mobile Banking",
     year: "2025",
     role: "Product Designer",
     timeline: "2-Day Intensive Redesign Challenge (48 Hours)",
     storytellingFormat: "in-depth-case-study",
-    badgeLabel: "Sprint Showcase · 48-Hour Fintech Sprint",
+    badgeLabel: "Personal Sprint · 48-Hour Fintech Redesign",
     deliverables: [
       "Core Personal Banking Dashboard Redesign across 10 Modular Screens",
       "Instant Recipient Avatar Chips & 2-Tap P2P Transfer Engine",
@@ -2438,9 +2484,9 @@ export const PROJECTS: Project[] = [
       "Prioritized core jobs-to-be-done: engineered instant frequent-recipient avatar chips directly below the balance card, integrated an instant one-tap balance privacy mask, and anchored institutional trust with clear MFB regulatory badges.",
     discoveryInsights: [
       {
-        title: "80% of Sessions Involve Only Two Core Actions",
+        title: "Everyday Sessions Center on Two Core Actions",
         description:
-          "Observation: Analytics on daily neobanking show users open the app primarily to check their balance or send money to peer contacts. Everything else is secondary.",
+          "Observation: Routine daily banking centers primarily on checking available balance safely and sending money to frequent peer contacts. Everything else is secondary.",
         type: "observation",
       },
       {
@@ -2460,7 +2506,7 @@ export const PROJECTS: Project[] = [
       {
         title: "Frequent Recipient Avatar Chips Below Balance",
         rationale:
-          "Positioned instant avatar shortcuts (Kola, Sophia, Donald) directly under the balance card, reducing transfer flows from 5 screens down to 2 taps.",
+          "Positioned instant avatar shortcuts (Kola, Sophia, Donald) directly under the balance card to simplify repeat P2P transfers into a two-step flow.",
         tradeOff:
           "Limits initial visible contacts to the top 4 frequent recipients before expanding.",
       },
@@ -2539,8 +2585,8 @@ export const PROJECTS: Project[] = [
       deliverablesSummary:
         "10 high-fidelity mobile screens in Figma, biometric onboarding flow, rapid transfer micro-interactions, and complete case study published on Behance.",
       keyLearnings: [
-        "Extreme time constraints force ruthless prioritization. By focusing strictly on the two core jobs-to-be-done, the resulting banking interface felt 10x faster, calmer, and more reliable.",
-        "Visual hierarchy and contrast are critical in fintech—users must feel 100% confident before confirming financial movements.",
+        "Extreme time constraints force ruthless prioritization. Focusing on the two core jobs-to-be-done made the resulting banking concept feel noticeably calmer and faster to navigate.",
+        "Visual hierarchy and contrast are critical in fintech—users need full clarity before confirming financial movements.",
       ],
       futureImprovements: [
         "Smart bill splitting integrated directly into the peer recipient transfer flow.",
@@ -2567,10 +2613,10 @@ export const PRIVATE_UNRELEASED_PROJECTS: Project[] = [
     slug: "nova-wellness",
     title: "Nova Wellness",
     client: "Self-Initiated Concept",
-    type: "Concept / Lab Exploration",
+    type: "Personal Concept · AI-Assisted",
     category: "Mobile Health & Supportive Companion",
     year: "2024",
-    role: "Product Designer & React Native Developer",
+    role: "Product Designer · AI-Assisted Mobile Build",
     timeline: "Mobile Exploration",
     deliverables: [
       "Daily Wellness Check-In Companion",
@@ -2580,7 +2626,7 @@ export const PRIVATE_UNRELEASED_PROJECTS: Project[] = [
     ],
     headline: "Supportive Daily Wellness Companion with Voice Journaling and Gemini AI",
     summary:
-      "A React Native mobile application built with Expo SDK 57, offering mindful mood check-ins, AssemblyAI voice transcription, reflective AI conversation via Gemini, and privacy-first on-device data persistence.",
+      "A personal AI-assisted mobile wellness exploration built with Expo SDK 57, pairing mindful mood check-ins, voice reflection transcripts, and privacy-first on-device storage.",
     accentColor: "#A9DDF0",
     featured: false,
     tags: ["Mobile App", "React Native", "AI Companion", "Mental Wellness"],

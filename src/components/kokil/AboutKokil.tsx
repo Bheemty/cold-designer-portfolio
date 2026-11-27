@@ -4,16 +4,16 @@ import { useEffect, useRef } from "react";
 import Link from "next/link";
 
 const ABOUT_TEXT =
-  "Complex products don’t need more features—they need more clarity. Combining hands-on product management instincts with disciplined design systems and rapid front-end prototyping, I help founders and engineering teams validate real interactions early and ship products people actually understand.";
+  "Complex products don’t need more features—they need more clarity. Combining structured product thinking, disciplined design systems, and AI-assisted interactive prototyping, I help founders and product teams validate user flows early and shape experiences people actually understand.";
 
 const SKILLS = [
   "Product Design",
-  "0-to-1 Strategy",
+  "0-to-1 UX Strategy",
   "Design Systems",
-  "Live Prototyping",
+  "AI-Assisted Prototyping",
   "Conversational UX",
   "Information Architecture",
-  "Product Management",
+  "Design Engineering",
 ];
 
 export default function AboutKokil() {

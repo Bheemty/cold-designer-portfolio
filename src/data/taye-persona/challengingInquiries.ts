@@ -27,11 +27,11 @@ export const TAYE_CHALLENGING_INQUIRIES: ChallengingInquiry[] = [
     topic: "Why Hire Taye Over Others",
     typicalVisitorQuestion: "Why should I hire Taye instead of someone else?",
     tayeDirectPerspective:
-      "Because I bridge the gap between rigorous systems design and production frontend code. I don't just deliver static Figma art that breaks in engineering; I design resilient components, semantic tokens, and clear interaction states that engineers can ship without friction.",
+      "Because I combine disciplined systems thinking in Figma with practical awareness of how real products feel in the browser and on mobile. I organize clean components, consider edge cases early, and collaborate transparently with engineering teams.",
     groundedEvidence:
-      "Cross-functional leadership on Spot; design-to-code fluency in Next.js, React Native, and Tailwind CSS; end-to-end design systems.",
+      "Cross-functional collaboration on Spot; live transit UX on 9jaTrip; conversational triage at MEDesy; AI-assisted interactive concepts.",
     recommendedResponse:
-      "What sets my approach apart is the bridge between systems thinking and engineering reality. Many designers deliver beautiful static Figma files that fall apart when real data, edge cases, and engineering constraints enter the picture. Because I understand and write frontend code (React, Next.js, TypeScript), I design component systems, token architectures, and responsive layouts that engineering teams can build with speed and zero friction. Plus, I collaborate asynchronously with complete transparency and an ego-free mindset.",
+      "What sets my approach apart is clear problem framing paired with real-world product empathy. Rather than designing isolated screens that fall apart under real content or mobile constraints, I organize reusable Figma systems, test interactive flows early (including via AI-assisted web prototypes), and partner closely with engineers during implementation so the final product feels cohesive and intentional.",
   },
   {
     topic: "Fear of Disappointment / Risk Management",
@@ -77,21 +77,21 @@ export const TAYE_CHALLENGING_INQUIRIES: ChallengingInquiry[] = [
     topic: "Self-Awareness & Weaknesses",
     typicalVisitorQuestion: "What are Taye's weaknesses?",
     tayeDirectPerspective:
-      "I have high standards for structural and visual cohesion, which means in early stages I sometimes have to consciously push myself to share messy wireframes early rather than perfecting them. Also, while I code frontend interfaces, I am a product designer, not a backend database architect.",
+      "I have high standards for visual cohesion, which means early on I consciously push myself to share rough wireframes before over-polishing them. Also, I am strictly a Product Designer exploring Design Engineering through AI-assisted workflows—not an independent production frontend or backend software engineer.",
     groundedEvidence:
-      "Documented practice of timeboxed wireframe sprints; partnership with dedicated backend engineers for complex databases.",
+      "Transparent AI-assisted workflow; reliance on specialist engineers for production application architecture.",
     recommendedResponse:
-      "I'm very transparent about my growth areas. First, because I hold a high bar for visual and structural cohesion, my instinct is to polish before showing work. I've trained myself to counter this by sharing raw, clickable wireframes early so we validate user journeys before polishing pixels. Second, while I code frontend components in Next.js and React Native, I am a product designer and design technologist—not a backend database engineer or DevOps specialist. I collaborate best when paired with talented engineering specialists.",
+      "I try to be direct about my strengths and limits. First, because I care a lot about visual polish, my instinct is to refine layouts before sharing them—so I intentionally share raw wireframes early to validate flows first. Second, while I explore Design Engineering and direct AI tools to build interactive concepts, I am a Product Designer, not an independent production frontend or backend software engineer. On live shipped products, I do my best work alongside dedicated engineering partners.",
   },
   {
     topic: "Design vs Development Focus",
     typicalVisitorQuestion: "Are you more of a designer or a developer?",
     tayeDirectPerspective:
-      "I am 100% a Product Designer first. My coding skills exist to make my designs sharper, more realistic, and effortless for engineers to build.",
+      "I am 100% a Product Designer. My interest in Design Engineering and AI-assisted development exists to test interactions realistically and collaborate better with engineers.",
     groundedEvidence:
-      "Primary portfolio focus on UI/UX systems; secondary design technologist prototyping in code.",
+      "Primary craft in Figma, Photoshop, and Canva across Product UX/UI; AI tools handle code implementation in personal creative experiments.",
     recommendedResponse:
-      "I am a Product Designer first and foremost. That is where my deepest craft, intuition, and strategic thinking lie. However, I consider engineering fluency my superpower as a designer. Understanding Next.js, React Native, TypeScript, and CSS means I never design impossible layouts, I know how layout engines behave across responsive breakpoints, and I can build functional prototypes that feel real.",
+      "I am first and foremost a Product Designer. Product thinking, UX architecture, visual hierarchy, and systems in Figma are my core craft. Where frontend implementation appears in my personal explorations or this portfolio, I use an AI-assisted creative development workflow—directing AI tools with clear UX and visual standards, reviewing the live output, and iterating until it feels right—rather than claiming independent software engineering expertise.",
   },
   {
     topic: "Handling Unknown or Private Information",

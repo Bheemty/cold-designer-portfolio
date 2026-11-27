@@ -117,10 +117,10 @@ export default async function CaseStudyPage({
                 className="inline-flex items-center gap-2 rounded-full bg-[#f2f1ec] px-5 py-2.5 font-mono-code text-xs font-semibold text-[#090b0f] hover:bg-[#a9ddf0] transition-colors"
               >
                 <span>
-                  {project.slug === "9jatrip"
+                  {["9jatrip", "greall-website"].includes(project.slug)
                     ? "Visit Live Website ↗"
                     : ["somewhere-hotel", "buybuddy", "stillwater"].includes(project.slug)
-                    ? "Launch Live Demo ↗"
+                    ? "Explore Interactive Concept ↗"
                     : "Visit Live Experience ↗"}
                 </span>
                 <ExternalLink size={13} />
@@ -137,7 +137,7 @@ export default async function CaseStudyPage({
                 <span>
                   {project.prototypeUrl.includes("behance.net")
                     ? "Examine on Behance ↗"
-                    : "Launch Live Demo ↗"}
+                    : "Explore Prototype Specs ↗"}
                 </span>
                 <ArrowUpRight size={13} />
               </a>
@@ -631,7 +631,13 @@ export default async function CaseStudyPage({
                       rel="noopener noreferrer"
                       className="inline-flex items-center gap-2 rounded-full bg-[#f2f1ec] px-5 py-2.5 font-mono-code text-xs font-semibold text-[#090b0f] hover:bg-[#a9ddf0] transition-colors"
                     >
-                      <span>{project.slug === "9jatrip" ? "Visit Live Website" : "Visit Live Experience"}</span>
+                      <span>
+                        {["9jatrip", "greall-website"].includes(project.slug)
+                          ? "Visit Live Website"
+                          : ["somewhere-hotel", "buybuddy", "stillwater"].includes(project.slug)
+                          ? "Explore Interactive Concept"
+                          : "Visit Live Experience"}
+                      </span>
                       <ExternalLink size={13} />
                     </a>
                   )}

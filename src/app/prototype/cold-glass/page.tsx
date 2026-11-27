@@ -171,19 +171,17 @@ function PrototypeInnerContent() {
               }`}
             >
               <div className="flex items-center justify-between">
-                <span className="font-bold text-sm text-[#38bdf8]">Cold Glass Native SDF</span>
+                <span className="font-bold text-sm text-[#38bdf8]">Cold Glass Optical Study</span>
                 <span className="px-2 py-0.5 rounded bg-emerald-500/10 text-emerald-400 border border-emerald-500/20 text-[10px]">
-                  Production Optimal
+                  AI-Assisted Study
                 </span>
               </div>
               <p className={`font-sans text-xs ${isDark ? "text-[#94a3b8]" : "text-[#64748b]"}`}>
-                Zero external dependencies. Generates a mathematical SDF displacement map where center is
-                flat (100% text clarity) and rim bends light via native GPU compositing. Seamless 60/120fps
-                Lenis scrolling.
+                Lightweight SDF displacement framing where center text stays sharp while edges subtly bend background light across Dark and Light surfaces.
               </p>
               <div className="pt-2 border-t border-white/[0.08] flex items-center justify-between text-[11px]">
-                <span>Scroll FPS: 60-120 fps</span>
-                <span className="text-emerald-400 font-bold">100% Validated</span>
+                <span>Prototype Focus: Refraction &amp; Contrast</span>
+                <span className="text-emerald-400 font-bold">Isolated Study</span>
               </div>
             </div>
           </div>
@@ -194,10 +192,10 @@ function PrototypeInnerContent() {
           <div className="space-y-2">
             <div className="inline-flex items-center gap-2 font-mono-code text-xs text-[#38bdf8]">
               <ShieldCheck size={14} />
-              <span>Section 9 Acceptance Criteria Checklist</span>
+              <span>Prototype Design Checklist</span>
             </div>
             <h3 className="font-display font-bold text-2xl sm:text-3xl tracking-tight">
-              10/10 Verified Acceptance Criteria
+              10-Point Design &amp; Contrast Checklist
             </h3>
           </div>
 

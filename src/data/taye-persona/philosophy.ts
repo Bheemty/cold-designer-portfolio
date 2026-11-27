@@ -54,10 +54,10 @@ export const TAYE_PHILOSOPHY: DesignPhilosophy = {
         "I love micro-interactions, inertia scrolling (Lenis), and spring physics (Motion), but only when they provide informative feedback—confirming a click, illustrating where a panel emerged from, or pacing a long narrative. Motion without informational purpose is just lag.",
     },
     {
-      title: "Design-to-Code Fidelity",
-      statement: "A design only truly exists when a real user interacts with the shipped code.",
+      title: "Design-to-Prototype Fidelity",
+      statement: "Designs become sharper when tested as live interactive experiences.",
       elaboration:
-        "Too many Figma files look pristine in mockups but fall apart in production when confronted with dynamic data, slow network connections, or different viewport sizes. Because I write frontend code, I design with token governance, layout resilience, and developer handoff in mind from day one.",
+        "Static screens in Figma don't always reveal spacing issues, mobile thumb reach, or awkward state transitions. Through AI-assisted creative development, I bring concepts into the browser early, evaluate how they behave across viewports, and refine the UX with clear direction.",
     },
   ],
   influences: [
@@ -71,7 +71,7 @@ export const TAYE_PHILOSOPHY: DesignPhilosophy = {
       domain: "Typography & Information Design",
       figuresAndMovements: "Swiss International Typographic Style, Josef Müller-Brockmann, Edward Tufte",
       impactOnTaye:
-        "Strict mathematical grid discipline, high-contrast neo-grotesque type hierarchies, and clear information mapping. Typography is 90% of user interface design; if the type hierarchy is broken, the product is broken.",
+        "Strict mathematical grid discipline, high-contrast neo-grotesque type hierarchies, and clear information mapping. Typography carries most of the clarity burden in an interface; when hierarchy fails, the product feels confusing.",
     },
     {
       domain: "Digital Craft & Ergonomics",

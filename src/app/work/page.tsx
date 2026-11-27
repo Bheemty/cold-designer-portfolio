@@ -81,21 +81,11 @@ export default function WorkArchivePage() {
 
   const filteredProjects = useMemo(() => {
     return ORDERED_PROJECTS.filter((project) => {
-      // 1. Primary Monospace System Filter: All vs Shipped vs Concepts
-      const isConcept =
-        project.status?.toLowerCase().includes("concept") ||
-        project.category.toLowerCase().includes("concept") ||
-        project.category.toLowerCase().includes("digital space") ||
-        ["somewhere-hotel", "buybuddy", "stillwater", "will", "agrivillage"].includes(project.slug);
+      // 1. Primary Monospace System Filter: All vs Client & Company vs Personal & AI Concepts
+      const isProfessional = ["medesy", "greall-website", "9jatrip", "paai"].includes(project.slug);
+      const isConcept = !isProfessional;
 
-      const isShipped =
-        project.status?.toLowerCase().includes("shipped") ||
-        project.status?.toLowerCase().includes("production") ||
-        project.category.toLowerCase().includes("shipped") ||
-        project.category.toLowerCase().includes("product") ||
-        ["medesy", "9jatrip", "paai", "greall-website", "spot", "profile", "quickeats", "raven-bank"].includes(project.slug);
-
-      if (systemFilter === "shipped" && !isShipped) return false;
+      if (systemFilter === "shipped" && !isProfessional) return false;
       if (systemFilter === "concepts" && !isConcept) return false;
 
       // 2. Search Query Matching
@@ -197,11 +187,11 @@ export default function WorkArchivePage() {
             <div className="flex items-center gap-3">
               <span className="h-2 w-2 rounded-full bg-[#a9ddf0] animate-pulse" />
               <span className="uppercase tracking-widest text-[#a9ddf0]">
-                (01) &mdash; Work Directory // 2023 &mdash; 2026
+                (01) &mdash; Work Directory // 2024 &mdash; 2026
               </span>
             </div>
             <span className="text-[#89919d]">
-              12 Verified Production Systems &amp; Product Case Studies
+              {ORDERED_PROJECTS.length} Selected Case Studies &amp; AI-Assisted Concepts
             </span>
           </div>
 
@@ -212,7 +202,7 @@ export default function WorkArchivePage() {
                 text="Selected Works."
                 className="font-display text-4xl sm:text-6xl font-bold tracking-tight text-[#f2f1ec] mb-6"
               />
-              <p className="text-lg sm:text-xl text-[#89919d] font-light leading-relaxed">A verified index of healthcare systems, intercity transit logistics, creative collaboration platforms, enterprise HR solutions, corporate rebrands, and fintech experiences designed by Taye Abolarin (Cold Designer).</p>
+              <p className="text-lg sm:text-xl text-[#89919d] font-light leading-relaxed">An honest directory spanning employment work, client and freelance product design, personal case studies, and AI-assisted web explorations by Taye Abolarin (Cold Designer).</p>
             </div>
 
             {/* View Mode Switcher with Directional Sliding Hover Tabs */}
@@ -240,9 +230,9 @@ export default function WorkArchivePage() {
           <div className="flex items-center gap-2 overflow-x-auto pb-1 sm:pb-0 no-scrollbar font-mono-code text-xs">
             <span className="text-[#89919d] mr-1 hidden sm:inline uppercase tracking-wider text-[11px]">System Filter:</span>
             {[
-              { id: "all", label: "[ All ]" },
-              { id: "shipped", label: "[ Shipped Products ]" },
-              { id: "concepts", label: "[ Interactive Concepts ]" },
+              { id: "all", label: "[ All Projects ]" },
+              { id: "shipped", label: "[ Client & Company ]" },
+              { id: "concepts", label: "[ Personal & AI Concepts ]" },
             ].map((pill) => {
               const isActive = systemFilter === pill.id;
               return (
@@ -329,10 +319,10 @@ export default function WorkArchivePage() {
               <section aria-label="Featured Case Studies">
                 <div className="flex items-center justify-between border-b border-white/[0.08] pb-4 mb-14 font-mono-code text-xs">
                   <span className="text-[#a9ddf0] uppercase tracking-widest font-semibold">
-                    (01) &mdash; Featured Case Studies // Production Systems
+                    (01) &mdash; Featured Case Studies // Highlights
                   </span>
                   <span className="text-[#89919d]">
-                    {featuredList.length} of 06 Flagship Case Studies
+                    {featuredList.length} of 06 Highlighted Works
                   </span>
                 </div>
 
@@ -562,10 +552,10 @@ export default function WorkArchivePage() {
               <section aria-label="Extended Concept Directory" className="pt-8">
                 <div className="flex items-center justify-between border-b border-white/[0.08] pb-4 mb-12 font-mono-code text-xs">
                   <span className="text-[#a9ddf0] uppercase tracking-widest font-semibold">
-                    (02) &mdash; Systems &amp; Extended Case Studies
+                    (02) &mdash; Archive &amp; Extended Case Studies
                   </span>
                   <span className="text-[#89919d]">
-                    {conceptList.length} Verified Product Systems &amp; Rebrands
+                    {conceptList.length} Rebrand, Sprint &amp; Personal Works
                   </span>
                 </div>
 

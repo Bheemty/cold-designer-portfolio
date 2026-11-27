@@ -96,7 +96,7 @@ export default function ContactPage() {
           <ScrollReveal start="top 85%" y={20} duration={0.45} className="lg:col-span-5 space-y-8 font-mono-code text-xs">
             {/* Interactive WebGL Studio Dot-Matrix Globe */}
             <GlowCard className="p-6 flex flex-col items-center justify-center shadow-lg" glowColor="rgba(169, 221, 240, 0.12)">
-              <div className="w-full flex items-center justify-between border-b border-white/[0.08] pb-3 mb-2 font-mono-code text-[11px] text-[#89919d]">
+              <div className="w-full flex flex-wrap items-center justify-between gap-2 border-b border-white/[0.08] pb-3 mb-2 font-mono-code text-[11px] text-[#89919d]">
                 <div className="flex items-center gap-2">
                   <span className="h-1.5 w-1.5 rounded-full bg-[#a9ddf0] animate-pulse" />
                   <span className="text-[#a9ddf0] uppercase tracking-wider font-semibold">
@@ -311,8 +311,9 @@ export default function ContactPage() {
                   {/* Form Inputs */}
                   <div className="space-y-4 font-mono-code text-xs">
                     <div>
-                      <label className="text-[#89919d] uppercase block mb-1.5">Your Name *</label>
+                      <label htmlFor="contact-name" className="text-[#89919d] uppercase block mb-1.5">Your Name *</label>
                       <input
+                        id="contact-name"
                         type="text"
                         required
                         value={formData.name}
@@ -324,8 +325,9 @@ export default function ContactPage() {
 
                     <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                       <div>
-                        <label className="text-[#89919d] uppercase block mb-1.5">Email Address *</label>
+                        <label htmlFor="contact-email" className="text-[#89919d] uppercase block mb-1.5">Email Address *</label>
                         <input
+                          id="contact-email"
                           type="email"
                           required
                           value={formData.email}
@@ -335,10 +337,11 @@ export default function ContactPage() {
                         />
                       </div>
                       <div>
-                        <label className="text-[#89919d] uppercase block mb-1.5">
+                        <label htmlFor="contact-company" className="text-[#89919d] uppercase block mb-1.5">
                           {intent === "role" ? "Company / Organization *" : "Company / Venture Name"}
                         </label>
                         <input
+                          id="contact-company"
                           type="text"
                           required={intent === "role"}
                           value={formData.company}
@@ -350,10 +353,11 @@ export default function ContactPage() {
                     </div>
 
                     <div>
-                      <label className="text-[#89919d] uppercase block mb-1.5">
+                      <label htmlFor="contact-message" className="text-[#89919d] uppercase block mb-1.5">
                         {intent === "role" ? "Role Scope / Team Context *" : "Project Overview &amp; Goals *"}
                       </label>
                       <textarea
+                        id="contact-message"
                         rows={4}
                         required
                         value={formData.message}

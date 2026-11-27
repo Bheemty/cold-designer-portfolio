@@ -21,68 +21,66 @@ export const TAYE_EXPERIENCE: {
   confidentialityPolicy: string;
 } = {
   overview:
-    "My professional experience combines formal in-house roles at technology companies with independent studio leadership on multi-platform client engagements. I've designed for healthtech in Nigeria, fintech ecosystems, enterprise SaaS, and consumer mobile platforms.",
+    "My experience spans in-house company design work (MEDesy Solutions and previously Greall), client and freelance projects (9jaTrip and PAAI), and personal UI/UX studies and AI-assisted web prototypes.",
   records: [
     {
       company: "Medesy Technologies",
       role: "Product Designer",
-      period: "2024 — Present",
+      period: "Current Employment",
       type: "Employment",
       location: "Nigeria / Remote",
       summary:
-        "Designed the product architecture and conversational UX for a WhatsApp-first telehealth platform connecting patients with licensed Nigerian physicians, removing app download friction and clinic waiting room delays.",
+        "Designing the user-facing product architecture and conversational UX for a WhatsApp-first telehealth gateway connecting patients with licensed Nigerian physicians.",
       responsibilities: [
-        "Architected conversational triage decision trees on WhatsApp for rapid symptom articulation without clinical jargon.",
-        "Designed the web service gateway, doctor referral guidance, and post-consultation prescription summary flows.",
-        "Built the centralized MEDesy Figma design system and component kit across web and mobile viewports.",
-        "Collaborated with clinical advisors to ensure medical triage questions followed safety and privacy protocols.",
+        "Structured WhatsApp triage prompts to help patients describe symptoms clearly without medical jargon.",
+        "Designed the web service entry point, doctor referral guidance, and post-consultation summary flows.",
+        "Built and maintained the user-facing MEDesy component library in Figma.",
+        "Collaborated closely with clinical team members to keep triage steps clear and accessible.",
       ],
       achievements: [
-        "Created an intuitive 3-step triage pathway: chat initiation, specialist matching, and consultation handoff.",
-        "Eliminated the 80MB+ app installation barrier by keeping episodic consultations inside WhatsApp.",
+        "Organized a reproducible 3-step triage pathway: chat initiation, specialist routing, and consultation handoff.",
+        "Designed for WhatsApp access so episodic consultations avoid heavy standalone app downloads.",
       ],
       confidentialityNotice:
-        "Proprietary physician credential verification mechanisms, internal patient triage algorithms, and commercial partner agreements are kept strictly confidential.",
+        "Proprietary physician credential verification mechanisms, internal patient triage logic, and internal company operations remain strictly confidential under NDA.",
     },
     {
-      company: "Greall Technologies",
+      company: "Greall",
       role: "Product Designer",
-      period: "2023 — 2024",
+      period: "Previous Company Work",
       type: "Employment",
       location: "Nigeria / Remote",
       summary:
-        "Led the complete corporate brand identity evolution and responsive web architecture overhaul for Greall Technologies, communicating fintech credibility and cross-border capabilities.",
+        "Redesigned the public Greall company website at greall.com, clarifying its consumer-focused product presentation and brand visual consistency.",
       responsibilities: [
-        "Art-directed a modern brand visual system with clean typography and semantic color hierarchy.",
-        "Rebuilt the responsive corporate website optimized for institutional partner evaluation across desktop and mobile devices.",
-        "Collaborated on digital product architectures, multi-currency transaction flows, and cross-platform design guidelines.",
+        "Refreshed the public website visual identity with approachable typography, neutral cards, and purple brand accents.",
+        "Organized public product showcases covering Greall Socials alongside upcoming Greall Pay and Greall E-commerce previews.",
+        "Delivered responsive desktop and mobile page layouts in Figma.",
       ],
       achievements: [
-        "Delivered a unified, high-trust digital presence that elevated partner engagement and institutional credibility.",
-        "Standardized UI guidelines across multi-currency fintech touchpoints.",
+        "Unified Greall's public product narrative around clear, people-first communication.",
+        "Established clear distinction between live services and products in active development.",
       ],
       confidentialityNotice:
-        "Specific banking partner fee structures, internal currency swap algorithms, and institutional contract amounts remain confidential.",
+        "Internal company products, engineering internals, and confidential metrics are omitted under employment NDA; portfolio coverage is scoped to the public website rebrand.",
     },
     {
       company: "Cold Designer Studio",
-      role: "Lead Product Designer & Design Technologist",
-      period: "2023 — Present",
+      role: "Product Designer · AI-Assisted Builder",
+      period: "Ongoing Practice",
       type: "Independent Studio Practice",
       location: "Lagos, Nigeria (Global Remote)",
       summary:
-        "Independent studio practice leading end-to-end product architecture, mobile app design, design systems, and frontend prototypes for founders, startups, and product teams internationally.",
+        "Independent product design practice taking on freelance and client product work (9jaTrip, PAAI) while exploring Design Engineering and AI-assisted creative development on personal prototypes (BuyBuddy, Stillwater Hall, Somewhere Hotel).",
       responsibilities: [
-        "Leading cross-functional design sprints from discovery through wireframing, high-fidelity UI, and developer handoff.",
-        "Architecting complex enterprise SaaS tools (Spot, PROfile) with high-density data visualizations.",
-        "Designing native mobile applications for consumer and fintech domains (QuickEats, Raven Bank, 9jaTrip).",
-        "Writing production frontend code (Next.js, TypeScript, Tailwind, Motion) to ensure high design-to-engineering parity.",
+        "Leading product thinking, user flows, wireframing, and high-fidelity UI design across client and personal work.",
+        "Designing client mobile applications such as PAAI (currently in engineering development) and freelance transit UX for 9jaTrip.",
+        "Directing AI coding tools to translate UX/UI vision into interactive browser prototypes, evaluating results and requesting iterative refinements.",
       ],
       achievements: [
-        "Directed an 8-week cross-functional team (PM, 2 frontend engineers, 2 designers) as Lead Product Designer on Spot, producing 30+ screens with pinned spatial critique.",
-        "Designed PROfile enterprise HRMS: 37 high-resolution modules, predictive attrition analytics, and mobile self-service.",
-        "Designed QuickEats consumer mobile app: 45 presentation boards, 20-minute recipe generator, dual light/dark themes.",
-        "Delivered Raven Bank's mobile redesign in a focused 48-hour sprint featuring 1-tap beneficiary transfers.",
+        "Designed Spot across 30+ screens with an 8-week collaborative product sprint team.",
+        "Created comprehensive UI/UX case studies for PROfile (HRMS), QuickEats, Raven Bank, and Will (Digital Legacy).",
+        "Directed AI-assisted interactive web concepts for Stillwater Hall (concert booking), BuyBuddy (buyer-seller storefront), and Somewhere Hotel.",
       ],
     },
   ],

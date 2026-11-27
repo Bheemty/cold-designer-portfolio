@@ -56,18 +56,18 @@ export const TAYE_WORKING_STYLE: TayeWorkingStyle = {
         "You see the product come alive with refined typography, balanced contrast, and reusable components that scale effortlessly.",
     },
     {
-      phase: "04. Interactive Prototyping & Motion",
+      phase: "04. AI-Assisted Prototyping & Interactive Review",
       howTayeApproachesIt:
-        "I prototype realistic click-through flows, micro-interactions, and state transitions to test ergonomics on actual devices.",
+        "Beyond Figma prototypes, I direct AI tools to build interactive web studies where I test transitions, responsive breakpoints, and UX states firsthand in the browser.",
       clientExperience:
-        "You and your stakeholders can tap and click through realistic mobile and desktop prototypes on your own phones and browsers.",
+        "You and your team can review realistic flows early and request adjustments before engineering commits to production code.",
     },
     {
-      phase: "05. Developer Handoff & Implementation QA",
+      phase: "05. Developer Handoff & Implementation Review",
       howTayeApproachesIt:
-        "Because I speak code, my handoffs include pixel-precise redlines, token specs (JSON/CSS), responsive breakpoint rules, and direct collaboration with your engineers.",
+        "I structure Figma files cleanly with reusable components, responsive rules, and interaction notes, then collaborate with developers during build reviews to refine visual details.",
       clientExperience:
-        "Your engineering team ships faster with zero guesswork and no painful 'design vs code' debates.",
+        "Your engineering team receives clear specifications without guesswork, backed by attentive design QA.",
     },
   ],
   feedbackPolicy: {

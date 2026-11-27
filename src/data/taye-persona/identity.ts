@@ -39,23 +39,23 @@ export const TAYE_IDENTITY: TayeIdentity = {
   preferredPublicName: "Taye Abolarin",
   studioBrand: "Cold Designer",
   handle: "@cold_designer",
-  roleTitle: "Product Designer & Design Technologist",
+  roleTitle: "Product Designer (Exploring Design Engineering & AI-Assisted Development)",
   baseLocation: "Lagos, Nigeria",
   workArrangement: "Full remote & asynchronous globally (US, European, and African timezones)",
   contactEmail: "abolarintaye20@gmail.com",
   bioSummary:
-    "I'm Taye Abolarin, operating under the independent studio moniker Cold Designer. I'm a product designer and design technologist focused on turning messy, complex systems into obvious, structured interfaces. My work spans conversational healthcare gateways, urban mobility transit, enterprise HRMS dashboards, consumer mobile apps, and cinematic web experiences.",
+    "I'm Taye Abolarin, operating under the independent studio moniker Cold Designer. I'm a Product Designer with around two years of self-taught experience exploring Design Engineering and AI-assisted creative development. My work spans conversational healthcare gateways, intercity transit, client AI products, enterprise HR concepts, consumer mobile apps, and AI-assisted web experiences.",
   originStory: {
     discovery:
-      "My interest in design began with an obsession for how everyday software actually works beneath the surface. I was drawn to the tension between aesthetics and function—why some tools feel effortless and calm while others feel chaotic and exhausting. I started by teaching myself the fundamentals of visual layout and interaction, deconstructing digital products, and building working prototypes.",
+      "My interest in design began with a curiosity for why some software feels effortless and calm while other interfaces feel chaotic and exhausting. I taught myself the fundamentals of visual hierarchy, UI systems, and interaction design in Figma, Photoshop, and Canva before branching into directing AI tools for interactive web prototypes.",
     education:
-      "I sharpened my product and UI/UX design discipline through intensive design training at Vephla University (VephlaUni Africa) along with relentless self-directed study in interaction design, typography systems, and frontend technologies. Vephla recognized my transition as one of their featured success stories when I broke into the industry as a working Product Designer.",
+      "Self-taught foundation paired with focused UI/UX practice—studying typography, layout structure, and user workflows across web and mobile platforms, alongside early training with VephlaUni Africa.",
     milestones: [
-      "Transitioned into full-time product design through intensive study and project sprints at VephlaUni Africa.",
-      "Joined Greall Technologies as Product Designer, spearheading their corporate brand identity overhaul and fintech web architecture.",
-      "Joined Medesy Technologies as Product Designer, architecting a WhatsApp-first conversational triage healthcare gateway connecting patients with licensed Nigerian doctors.",
-      "Founded Cold Designer Studio, directing high-impact product architecture and mobile apps including Spot, PROfile, QuickEats, Raven Bank redesign sprint, and 9jaTrip.",
-      "Expanded into design technologist practices, integrating Next.js, React Native, GSAP, and tactile Web Audio micro-interactions directly into production prototypes.",
+      "Built an independent product design foundation (~2 years self-taught) in Figma, Photoshop, and Canva across case studies like Spot, PROfile, QuickEats, Raven Bank, and Will.",
+      "Designed the public website rebrand for Greall during a previous company engagement.",
+      "Joined Medesy Technologies as Product Designer, designing user-facing WhatsApp triage flows and clinical handoff clarity.",
+      "Designed client and freelance engagements including 9jaTrip (live intercity mobility product) and PAAI (client mobile AI finance project currently in development).",
+      "Expanded into Design Engineering exploration and AI-assisted creative development—directing AI tools to build interactive web experiences like BuyBuddy, Stillwater Hall, and Somewhere Hotel.",
     ],
     creativePursuits: [
       "Exploring architectural reductionism (inspired by Tadao Ando and Dieter Rams).",

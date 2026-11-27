@@ -28,20 +28,19 @@ export interface TayeSkills {
 
 export const TAYE_SKILLS: TayeSkills = {
   summary:
-    "My primary discipline is Product & UI/UX Design, backed by engineering fluency in modern frontend stacks. I specialize in complex systems: multi-persona enterprise dashboards, conversational UX gateways, mobile applications (iOS/Android), and production-grade Figma design systems.",
+    "My primary discipline is Product & UI/UX Design (~2 years of focused, self-taught craft across Figma, Photoshop, and Canva), complemented by Design Engineering exploration and an AI-assisted creative development workflow where I direct AI tools to build and refine interactive prototypes.",
   tools: {
     primary: [
-      "Figma (Auto-Layout 5.0, Variables, Component Properties, Token Architectures)",
-      "Figjam (User Journey Mapping, Information Architecture, Collaborative Brainstorming)",
-      "Adobe Photoshop (Image Manipulation, Textures, Spatial Assets)",
-      "Canva (Rapid Marketing Collateral, Social Layouts, Pitch Deck Slides)",
+      "Figma (Auto-Layout, Variables, Components, Design Systems)",
+      "Figjam (User Journey Mapping, Information Architecture, Brainstorming)",
+      "Adobe Photoshop (Image Editing, Mockups & Spatial Assets)",
+      "Canva (Rapid Visual Collateral, Presentations & Layouts)",
     ],
     secondary: [
-      "Slack / Microsoft Teams / Google Meet (Asynchronous & Synchronous Communication)",
-      "Grain (User Interview Transcription & Customer Research Tagging)",
-      "Google Docs / Google Forms (Quantitative Survey Design & Research Synthesis)",
-      "Git / GitHub (Version Control, Branching, Collaborative Workflows)",
-      "VS Code / Cursor (Frontend Development & Rapid Prototyping)",
+      "AI Coding Assistants (Directing Interactive Prototypes & Design Polish)",
+      "Slack / Microsoft Teams / Google Meet (Team & Client Communication)",
+      "Grain (User Interview Transcription & Research Notes)",
+      "Google Docs / Google Forms (Surveys, Problem Framing & Documentation)",
     ],
   },
   categories: {
@@ -79,44 +78,34 @@ export const TAYE_SKILLS: TayeSkills = {
       level: "Established Core",
       skills: [
         {
-          name: "Fluid Transition Choreography (Motion & GSAP)",
-          description: "Engineering spring-physics transitions, directional hover tabs, scroll-linked animations, and morphing dialogs.",
-          evidence: "Cold Designer portfolio custom choreography, Directional Tabs, Morphing Dialogs, and ScrollReveal systems.",
+          name: "Motion Direction & Pacing Critique",
+          description: "Defining scroll choreography, visual rhythm, spring feel, and intentional interactive feedback before directing implementation.",
+          evidence: "Stillwater Hall concert arrival pacing and Somewhere Hotel daylight transition concepts.",
         },
         {
-          name: "Smooth Inertia Scrolling & Pacing (Lenis)",
-          description: "Configuring buttery-smooth momentum scrolling, locking background bleed, and coordinating touch gestures.",
-          evidence: "Portfolio-wide Lenis integration with non-destructive mobile background scroll locks.",
+          name: "Tactile Feedback & State Clarity",
+          description: "Designing clear loading, hold-to-confirm, hover, and micro-audio interaction states across web UI concepts.",
+          evidence: "Cold Designer interactive lab studies and scratch-to-reveal hero experience.",
         },
         {
-          name: "Audio-Visual Tactile Feedback (Web Audio API)",
-          description: "Synthesizing subtle, non-intrusive mechanical sound clicks and haptic confirmations directly in the browser.",
-          evidence: "Integrated procedural audio engine in the portfolio (`src/lib/sounds.ts`) confirming launcher, menu, and modal actions.",
+          name: "Visual Polish & Art Direction",
+          description: "Balancing spacing, contrast, imagery framing, and dual-theme hierarchy across viewports.",
+          evidence: "PAAI dual-theme mobile flows and Will digital vault case study.",
         },
       ],
     },
     engineeringFluency: {
-      level: "Developing Technical",
+      level: "Exploratory / Interest",
       skills: [
         {
-          name: "Next.js App Router & React 19",
-          description: "Building production web interfaces with server components, client interactivity, and clean component modularity.",
-          evidence: "This portfolio codebase itself; Greall Technologies corporate web architecture.",
+          name: "AI-Assisted Interactive Prototyping",
+          description: "Directing AI tools with clear UX goals, reviewing browser output, and requesting targeted refinements until the experience feels right.",
+          evidence: "Interactive concepts including BuyBuddy, Stillwater Hall, Somewhere Hotel, and this portfolio.",
         },
         {
-          name: "TypeScript & Strict Type Safety",
-          description: "Writing strongly typed interfaces, data structures, and state logic to prevent runtime exceptions.",
-          evidence: "Full TypeScript integration across portfolio data, projects, and Ask Cold engines.",
-        },
-        {
-          name: "Tailwind CSS & Modern CSS Layouts",
-          description: "Responsive flexbox/grid compositions, CSS custom properties, backdrop-filter glass refraction, and media queries.",
-          evidence: "Tailwind v4 architectures, Apple-level Cold Glass shaders, and mobile responsive containers.",
-        },
-        {
-          name: "React Native & Expo SDK",
-          description: "Prototyping and building native mobile applications with cross-platform UI and device hardware integrations.",
-          evidence: "Nova Wellness mobile companion repository built with Expo SDK 57.",
+          name: "Design Engineering Collaboration",
+          description: "Communicating layout constraints, responsive breakpoints, token naming, and edge cases clearly with engineering teams.",
+          evidence: "Component specs and handoffs for 9jaTrip, MEDesy, and PAAI.",
         },
       ],
     },
@@ -124,14 +113,14 @@ export const TAYE_SKILLS: TayeSkills = {
       level: "Exploratory / Interest",
       skills: [
         {
-          name: "Spatial Web & Daylight Responsive Lighting",
-          description: "Atmospheric interfaces that dynamically shift visual moods and lighting based on the user's local daylight cycle.",
-          evidence: "Somewhere Hotel conceptual spatial reservation system.",
+          name: "Spatial Web & Atmospheric Interfaces",
+          description: "Exploring daylight-responsive lighting states and concert-hall walkthrough storytelling.",
+          evidence: "Somewhere Hotel and Stillwater Hall interactive web concepts.",
         },
         {
-          name: "Conversational & Generative AI Integration",
-          description: "Integrating LLM developer APIs (Gemini, AssemblyAI) into supportive companions with bounded, private contexts.",
-          evidence: "Nova Wellness reflective voice journal; Ask Cold 2.0 digital representative.",
+          name: "AI-Assisted Creative Development",
+          description: "Testing how AI-assisted workflows can turn design direction into functional interactive experiments faster.",
+          evidence: "Nova Wellness concept, BuyBuddy prototype, and Interactive Lab studies.",
         },
       ],
     },

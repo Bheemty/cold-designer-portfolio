@@ -197,8 +197,8 @@ export default function EndorsementsKokil() {
 
             {/* Quiet, ultra-subtle monospace caption on desktop/tablet, hidden on mobile for zero clutter */}
             <div className="hidden sm:flex items-center gap-2 font-mono-code text-[11px] text-[#89919d]/60">
-              <span>[0-to-1 Feedback]</span>
-              <span>Verified Collaborations</span>
+              <span>[Selected Feedback]</span>
+              <span>Client &amp; Project Collaborations</span>
             </div>
           </div>
 

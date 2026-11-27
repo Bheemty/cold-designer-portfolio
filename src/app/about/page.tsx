@@ -12,31 +12,31 @@ import MagneticButton from "@/components/ui/MagneticButton";
 
 const VERIFIED_ENGAGEMENTS = [
   {
-    period: "2024 — Present",
+    period: "Current Employment",
     role: "Product Designer",
     company: "Medesy Technologies",
     location: "Nigeria / Remote (Employment)",
     description:
-      "Designing product architecture for a WhatsApp-first telehealth platform connecting patients with licensed physicians. Designing frictionless conversational triage, patient onboarding, and web service architecture.",
-    tags: ["Conversational UX", "Telehealth", "Design Systems", "Web Architecture"],
+      "Designing user-facing product architecture for a WhatsApp-first telehealth platform connecting patients with licensed physicians—covering conversational triage flows, patient onboarding, and web gateway structure.",
+    tags: ["Conversational UX", "Telehealth", "Design Systems", "Web Gateway"],
   },
   {
-    period: "2023 — 2024",
+    period: "Previous Company Work",
     role: "Product Designer",
-    company: "Greall Technologies",
+    company: "Greall",
     location: "Nigeria (Employment)",
     description:
-      "Led the complete corporate website redesign and brand identity evolution. Collaborated on digital fintech product architecture, multi-currency flows, and cross-platform design guidelines.",
-    tags: ["Fintech Ecosystem", "Corporate Rebrand", "Design System", "Figma"],
+      "Redesigned the public Greall company website and visual presentation, clarifying its suite of everyday consumer-focused digital products and brand storytelling.",
+    tags: ["Website Rebrand", "Product Showcase", "Design System", "Figma"],
   },
   {
-    period: "Ongoing Practice",
-    role: "Independent Product Designer & Technologist",
+    period: "Freelance & Independent Practice",
+    role: "Product Designer · AI-Assisted Builder",
     company: "Cold Designer Studio",
     location: "Lagos, Nigeria",
     description:
-      "Designing and prototyping specialized digital products across mobility (9jaTrip), social micro-commerce (BuyBuddy), corporate identity systems (Greall), and cinematic web experiences (Stillwater Hall, Somewhere Hotel).",
-    tags: ["Product Strategy", "React Native", "Next.js", "Design-to-Code"],
+      "Leading UI/UX on client and freelance products like 9jaTrip and PAAI (in development), while exploring Design Engineering and AI-assisted creative development on personal concepts like BuyBuddy, Stillwater Hall, and Somewhere Hotel.",
+    tags: ["Product Design", "Client & Freelance UX", "AI-Assisted Prototyping", "Creative Web"],
   },
 ];
 
@@ -44,41 +44,41 @@ const TOOLKIT = [
   {
     category: "Product & Systems Design",
     items: [
-      "End-to-End Product Discovery & Flow Mapping",
-      "Conversational UX (WhatsApp Decision Trees)",
+      "0-to-1 Product Discovery & Flow Mapping",
+      "Conversational UX & Guided Decision Trees",
       "Information Architecture & User Journeys",
-      "Design Systems & Token Architecture",
-      "Responsive Web & Mobile App Ergonomics",
+      "Figma Auto-Layout, Variables & Design Systems",
+      "Responsive Web & Mobile UI Craft",
     ],
   },
   {
-    category: "Interaction & Motion Craft",
+    category: "Interaction & Art Direction",
     items: [
-      "Lenis Smooth Inertia & Scroll Pacing",
-      "Framer Motion Physics & Spring Tuning",
-      "Web Audio API Sound Integration",
-      "Sequential Scrollytelling Choreography",
-      "Tactile Micro-Interactions & Haptic States",
+      "Editorial Typography & Swiss Grid Pacing",
+      "Scroll Sequence & Spatial Storyboarding",
+      "Tactile Audio & Micro-Interaction Direction",
+      "Light & Dark Theme Semantic Parity",
+      "Photoshop & Canva Visual Asset Creation",
     ],
   },
   {
-    category: "Engineering Fluency",
+    category: "Design Engineering & AI Workflow",
     items: [
-      "React Native & Expo SDK",
-      "Next.js App Router & Server Components",
-      "TypeScript & Strict Type Safety",
-      "Tailwind CSS & Component Architecture",
-      "Git & Collaborative Production Workflows",
+      "Directing AI Tools for Interactive Builds",
+      "Evaluating Browser UX, Motion & Responsiveness",
+      "Refining Component States & Edge Cases",
+      "Clear Design-to-Developer Handoff Specs",
+      "Interactive Concept Validation",
     ],
   },
   {
-    category: "Domains & Specializations",
+    category: "Domains & Explorations",
     items: [
-      "Telehealth & Triage Gateways",
-      "Urban Mobility & Commuter Terminal UX",
-      "Social Commerce & Instant Stores",
-      "Spatial & Editorial Web Experiences",
-      "Privacy-First Local Storage Mobile Apps",
+      "Telehealth & WhatsApp Triage Gateways",
+      "Intercity Transit & Terminal UX (9jaTrip)",
+      "Personal AI Finance Verification UX (PAAI)",
+      "Social Commerce Storefronts (BuyBuddy)",
+      "Concert & Hospitality Web Concepts",
     ],
   },
 ];
@@ -110,12 +110,12 @@ export default function AboutPage() {
           />
 
           <p className="text-xl sm:text-2xl text-[#89919d] font-light leading-relaxed max-w-4xl">
-            Product Designer operating under the independent imprint <strong className="text-[#f2f1ec] font-medium">Cold Designer</strong>. Backed by 3 years of cross-industry product design experience, hands-on product management instincts, and live front-end prototyping—shipping clear, disciplined digital products across HealthTech, FinTech, Mobility, AI, and Commerce.
+            Product Designer operating under the independent imprint <strong className="text-[#f2f1ec] font-medium">Cold Designer</strong>. Backed by around two years of self-taught, hands-on product design practice across HealthTech, FinTech, Mobility, AI, and Commerce—paired with AI-assisted interactive prototyping.
           </p>
 
           <div className="mt-8 pt-6 border-t border-white/[0.08] font-mono-code text-xs text-[#89919d] flex flex-wrap items-center gap-2">
-            <span className="text-[#a9ddf0] font-semibold uppercase tracking-wider">Stack:</span>
-            <span className="text-[#f2f1ec]">Figma &middot; React &middot; Next.js &middot; Three.js &middot; GSAP &middot; Design Tokens</span>
+            <span className="text-[#a9ddf0] font-semibold uppercase tracking-wider">Toolkit:</span>
+            <span className="text-[#f2f1ec]">Figma &middot; Photoshop &middot; Canva &middot; Design Systems &middot; AI-Assisted Prototyping</span>
           </div>
         </header>
 
@@ -135,7 +135,7 @@ export default function AboutPage() {
                   01 — 0-to-1 Product Framing
                 </span>
                 <p className="text-sm font-sans font-light text-[#89919d] leading-relaxed">
-                  Unpacking messy requirements into defined user journeys, hypothesis-driven feature roadmaps, and measurable metrics before pushing pixels.
+                  Unpacking messy requirements into structured user journeys, clear trade-offs, and grounded UX architecture before pushing high-fidelity pixels.
                 </p>
               </div>
 
@@ -144,16 +144,16 @@ export default function AboutPage() {
                   02 — Systemized Craft
                 </span>
                 <p className="text-sm font-sans font-light text-[#89919d] leading-relaxed">
-                  Designing scalable token architectures, accessible components, and meticulous typography hierarchies that engineering teams can build without ambiguity.
+                  Designing scalable Figma component libraries, semantic variables, and crisp typography hierarchies that developers can implement cleanly.
                 </p>
               </div>
 
               <div className="space-y-3 font-mono-code text-xs border-t md:border-t-0 md:border-l border-white/[0.08] pt-8 md:pt-0 md:pl-10">
                 <span className="text-[#a9ddf0] font-semibold tracking-wider block text-sm">
-                  03 — Live Prototyping
+                  03 — AI-Assisted Prototyping
                 </span>
                 <p className="text-sm font-sans font-light text-[#89919d] leading-relaxed">
-                  Bringing interactions to life directly in code (React/TypeScript/Next.js) to validate real touch points, transitions, and edge cases before engineering handover.
+                  Directing AI tools to translate design decisions into live interactive prototypes, then reviewing layout behavior, responsiveness, and UX flow in the browser.
                 </p>
               </div>
             </div>
@@ -246,7 +246,7 @@ export default function AboutPage() {
                     </div>
                     <div className="flex justify-between">
                       <span>STACK:</span>
-                      <span className="text-[#a9ddf0]">Figma · React · Next.js · Design Tokens</span>
+                      <span className="text-[#a9ddf0]">Figma · Photoshop · Canva · AI Prototypes</span>
                     </div>
                   </div>
                 </div>
@@ -299,7 +299,7 @@ export default function AboutPage() {
                   &ldquo;An interface should feel obvious, not because it is trivial to design, but because every layer of confusion has been stripped away.&rdquo;
                 </blockquote>
                 <p className="text-base text-[#89919d] font-light leading-relaxed">
-                  Operating at the intersection of user research, conversational product architecture, and production frontend code. Based in Lagos, designing for real-world usability across mobile and web platforms.
+                  Operating at the intersection of user research, conversational product architecture, and AI-assisted creative development. Based in Lagos, designing for real-world clarity across mobile and web platforms.
                 </p>
               </div>
             </ScrollReveal>
@@ -337,7 +337,7 @@ export default function AboutPage() {
                 </div>
 
                 <h2 className="font-display text-3xl font-bold text-[#f2f1ec]">
-                  Verified Experience
+                  Experience &amp; Practice
                 </h2>
 
                 <div className="space-y-6">
@@ -440,7 +440,7 @@ export default function AboutPage() {
                     <div>
                       <span className="text-[#89919d] uppercase block mb-1">Digital Craft</span>
                       <p className="text-[#f2f1ec]/85 leading-relaxed font-sans text-sm">
-                        Zero layout shift, responsive performance, tactile micro-feedback, and production design-to-code fidelity.
+                        Visual restraint, responsive clarity, tactile micro-feedback, and intentional design-to-prototype direction.
                       </p>
                     </div>
                   </div>

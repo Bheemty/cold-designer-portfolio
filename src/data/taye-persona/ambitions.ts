@@ -29,21 +29,21 @@ export const TAYE_AMBITIONS: TayeAmbitions = {
   ],
   currentlyLearning: [
     {
-      technology: "Advanced Shaders & WebGL / WebGPU Interaction",
+      technology: "Design Engineering & Creative Web Direction",
       description:
-        "Deepening knowledge of canvas shaders, 3D spatial surfaces, and performant web graphics (such as Cobe Globe and SVG displacement filters) that elevate digital products without battery drain.",
+        "Deepening my understanding of how layout geometry, motion timing, and interactive browser systems work so I can direct richer, high-craft digital products.",
       stage: "Actively Practicing",
     },
     {
-      technology: "Cross-Platform React Native Architecture",
+      technology: "AI-Assisted Prototyping Workflows",
       description:
-        "Building deeper fluency in React Native Reanimated 3, native audio bridges, and local SQLite data architectures on mobile.",
+        "Refining how I direct AI tools to turn product concepts and Figma systems into testable web and mobile prototypes, evaluating output critically and iterating rapidly.",
       stage: "Actively Practicing",
     },
     {
-      technology: "AI Agentic UX & Conversational Interfaces",
+      technology: "AI Product & Conversational UX",
       description:
-        "Exploring how intelligent AI representations and autonomous agents should be designed—creating experiences that feel human and grounded without falling into the uncanny valley or being annoying.",
+        "Exploring how AI interfaces and confirmation gates (like PAAI) should be designed so people feel informed and in control rather than overwhelmed.",
       stage: "Actively Practicing",
     },
   ],

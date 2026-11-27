@@ -687,13 +687,109 @@ export default function HeroKokil() {
       {/* Revealed Canvas Paint (Obsidian dark in dark mode, pristine #FDFDFD in light mode) */}
       <div className="hero-paint" id="heroPaint" />
 
-      {/* Base Layer: completely concealed initial state in both themes */}
+      {/* Base Layer: readable initial state before scratching */}
       <div className="hero-base">
         <div className="hero-main">
           <p className="hero-hello">Hi, I&rsquo;m Taye &mdash; a</p>
           <h1 className="hero-title">
             <span className="line line-1">
               Product
+              <span className="eyes-spacer" aria-hidden="true">
+                <span />
+                <span />
+              </span>
+            </span>
+            <span className="line line-2">Designer</span>
+          </h1>
+        </div>
+        <div className="hero-bottom">
+          <p className="hero-desc">
+            Product Designer shaping complex workflows from 0-to-1 strategy into clear digital products—while exploring Design Engineering and AI-assisted creative development across HealthTech, FinTech, Mobility, AI, and Commerce.
+          </p>
+          <div className="hero-actions">
+            <a
+              href="#work"
+              className="hero-btn primary"
+              onClick={(e) => scrollToSection("work", e)}
+            >
+              Explore selected work <span aria-hidden="true">&darr;</span>
+            </a>
+            <a
+              href="#contact"
+              className="hero-btn ghost"
+              onClick={(e) => scrollToSection("contact", e)}
+            >
+              Get in touch
+            </a>
+          </div>
+        </div>
+        <div className="hero-strip">
+          <span className="inline-flex items-center gap-1.5 font-mono-code text-[11px]">
+            <span className="h-1.5 w-1.5 rounded-full bg-emerald-500 animate-pulse" aria-hidden="true" />
+            <span>Available for Product Roles &middot; {watTime || "17:45"} WAT</span>
+          </span>
+          <span className="skills">
+            Product Design<span className="dot">&middot;</span>Design Systems<span className="dot">&middot;</span>0-to-1 Strategy<span className="dot">&middot;</span>AI-Assisted Prototypes
+          </span>
+          <span>Scroll &darr;</span>
+        </div>
+      </div>
+
+      {/* Invert Layer: progressively revealed within scratched areas */}
+      <div className="hero-invert" id="heroInvert" aria-hidden="true">
+        <div className="hero-main">
+          <p className="hero-hello">Hi, I&rsquo;m Taye &mdash; a</p>
+          <h1 className="hero-title">
+            <span className="line line-1">
+              Product
+              <span className="eyes-spacer" aria-hidden="true">
+                <span />
+                <span />
+              </span>
+            </span>
+            <span className="line line-2">Designer</span>
+          </h1>
+        </div>
+        <div className="hero-bottom">
+          <p className="hero-desc">
+            Product Designer shaping complex workflows from 0-to-1 strategy into clear digital products—while exploring Design Engineering and AI-assisted creative development across HealthTech, FinTech, Mobility, AI, and Commerce.
+          </p>
+          <div className="hero-actions">
+            <a
+              href="#work"
+              className="hero-btn primary"
+              onClick={(e) => scrollToSection("work", e)}
+            >
+              Explore selected work <span aria-hidden="true">&darr;</span>
+            </a>
+            <a
+              href="#contact"
+              className="hero-btn ghost"
+              onClick={(e) => scrollToSection("contact", e)}
+            >
+              Get in touch
+            </a>
+          </div>
+        </div>
+        <div className="hero-strip">
+          <span className="inline-flex items-center gap-1.5 font-mono-code text-[11px]">
+            <span className="h-1.5 w-1.5 rounded-full bg-emerald-400 animate-pulse" aria-hidden="true" />
+            <span>Available for Product Roles &middot; {watTime || "17:45"} WAT</span>
+          </span>
+          <span className="skills">
+            Product Design<span className="dot">&middot;</span>Design Systems<span className="dot">&middot;</span>0-to-1 Strategy<span className="dot">&middot;</span>AI-Assisted Prototypes
+          </span>
+          <span>Scroll &darr;</span>
+        </div>
+      </div>
+
+      {/* Eyes Layer: always unobstructed above paint & reveal layers */}
+      <div className="hero-eyes-layer">
+        <div className="hero-main">
+          <p className="hero-hello" aria-hidden="true">Hi, I&rsquo;m Taye &mdash; a</p>
+          <div className="hero-title">
+            <span className="line line-1">
+              <span className="hero-title-word" aria-hidden="true">Product</span>
               <span className="eyes-scene">
                 <span className="eye">
                   <span className="pupil" />
@@ -721,86 +817,19 @@ export default function HeroKokil() {
                 </div>
               </span>
             </span>
-            <span className="line line-2">Designer</span>
-          </h1>
+            <span className="line line-2 hero-title-word" aria-hidden="true">Designer</span>
+          </div>
         </div>
-        <div className="hero-bottom">
+        <div className="hero-bottom" aria-hidden="true">
           <p className="hero-desc">
-            I take complex, messy workflows from 0-to-1 strategy to clear interfaces and live working prototypes—across HealthTech, FinTech, Mobility, AI, and Commerce.
+            Product Designer shaping complex workflows from 0-to-1 strategy into clear digital products—while exploring Design Engineering and AI-assisted creative development across HealthTech, FinTech, Mobility, AI, and Commerce.
           </p>
           <div className="hero-actions">
-            <a
-              href="#work"
-              className="hero-btn primary"
-              onClick={(e) => scrollToSection("work", e)}
-            >
-              Explore selected work <span aria-hidden="true">&darr;</span>
-            </a>
-            <a
-              href="#contact"
-              className="hero-btn ghost"
-              onClick={(e) => scrollToSection("contact", e)}
-            >
-              Get in touch
-            </a>
+            <span className="hero-btn primary">Explore selected work &darr;</span>
+            <span className="hero-btn ghost">Get in touch</span>
           </div>
         </div>
         <div className="hero-strip" aria-hidden="true">
-          <span className="inline-flex items-center gap-1.5 font-mono-code text-[11px]">
-            <span className="h-1.5 w-1.5 rounded-full bg-emerald-400 animate-pulse" aria-hidden="true" />
-            <span>Available for Product Roles &middot; {watTime || "17:45"} WAT</span>
-          </span>
-          <span className="skills">
-            0-to-1 Product Strategy<span className="dot">&middot;</span>Design Systems<span className="dot">&middot;</span>Live Prototypes<span className="dot">&middot;</span>Cross-Industry UX
-          </span>
-          <span>Scroll &darr;</span>
-        </div>
-      </div>
-
-      {/* Invert Layer: progressively revealed only within scratched areas */}
-      <div className="hero-invert" id="heroInvert" aria-hidden="true">
-        <div className="hero-main">
-          <p className="hero-hello">Hi, I&rsquo;m Taye &mdash; a</p>
-          <h1 className="hero-title">
-            <span className="line line-1">
-              Product
-              <span className="eyes-spacer" aria-hidden="true">
-                <span />
-                <span />
-              </span>
-            </span>
-            <span className="line line-2">Designer</span>
-          </h1>
-        </div>
-        <div className="hero-bottom">
-          <p className="hero-desc">
-            I take complex, messy workflows from 0-to-1 strategy to clear interfaces and live working prototypes—across HealthTech, FinTech, Mobility, AI, and Commerce.
-          </p>
-          <div className="hero-actions">
-            <a
-              href="#work"
-              className="hero-btn primary"
-              onClick={(e) => scrollToSection("work", e)}
-            >
-              Explore selected work <span aria-hidden="true">&darr;</span>
-            </a>
-            <a
-              href="#contact"
-              className="hero-btn ghost"
-              onClick={(e) => scrollToSection("contact", e)}
-            >
-              Get in touch
-            </a>
-          </div>
-        </div>
-        <div className="hero-strip">
-          <span className="inline-flex items-center gap-1.5 font-mono-code text-[11px]">
-            <span className="h-1.5 w-1.5 rounded-full bg-emerald-400 animate-pulse" aria-hidden="true" />
-            <span>Available for Product Roles &middot; {watTime || "17:45"} WAT</span>
-          </span>
-          <span className="skills">
-            0-to-1 Product Strategy<span className="dot">&middot;</span>Design Systems<span className="dot">&middot;</span>Live Prototypes<span className="dot">&middot;</span>Cross-Industry UX
-          </span>
           <span>Scroll &darr;</span>
         </div>
       </div>

@@ -243,7 +243,7 @@ export default function LabPage() {
           />
 
           <p className="text-xl sm:text-2xl text-[#89919d] font-light leading-relaxed max-w-4xl">
-            Interactive R&amp;D &mdash; exploring state lifecycles, density scaling, spatial interfaces, and front-end micro-interactions directly in code.
+            Interactive Lab &mdash; exploring state lifecycles, density scaling, spatial interfaces, and tactile micro-interactions through AI-assisted prototyping.
           </p>
 
           <div className="mt-8 flex flex-wrap items-center gap-3 font-mono-code text-xs text-[#89919d]">
@@ -272,7 +272,7 @@ export default function LabPage() {
               </h2>
               <div className="flex items-center gap-2 font-mono-code text-[11px] text-[#a9ddf0]">
                 <span className="rounded bg-white/[0.04] border border-white/[0.08] px-2 py-0.5">
-                  Tech: React Hooks &middot; Web Audio API &middot; Async State Machine
+                  Focus: Async States &middot; Web Audio Cues &middot; AI-Assisted Build
                 </span>
               </div>
               <p className="font-mono-code text-xs text-[#89919d] mt-2.5 max-w-xl leading-relaxed">
@@ -551,7 +551,7 @@ export default function LabPage() {
                     In clinical healthcare systems (like MEDesy) and urban transit check-ins (9jaTrip), double-submissions cause duplicate charges and clinician confusion.
                   </p>
                   <p>
-                    By engineering optimistic locking during async loads, and adding intentional physical friction (hold-to-confirm) on destructive commands, we protect users without intrusive confirmation popups.
+                    By pairing optimistic locking during async loads with intentional physical friction (hold-to-confirm) on destructive commands, the UI protects users without intrusive confirmation popups.
                   </p>
                 </div>
               </div>
