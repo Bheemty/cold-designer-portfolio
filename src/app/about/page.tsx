@@ -110,7 +110,7 @@ export default function AboutPage() {
           />
 
           <p className="text-xl sm:text-2xl text-[#89919d] font-light leading-relaxed max-w-4xl">
-            Product Designer operating under the independent imprint <strong className="text-[#f2f1ec] font-medium">Cold Designer</strong>. Backed by around two years of self-taught, hands-on product design practice across HealthTech, FinTech, Mobility, AI, and Commerce—paired with AI-assisted interactive prototyping.
+            Product Designer operating under the independent imprint <strong className="text-[#f2f1ec] font-medium">Cold Designer</strong> in Lagos, Nigeria, currently designing at <strong className="text-[#f2f1ec] font-medium">MEDesy Solutions</strong>. Backed by approximately four years of self-directed design experience, nearly three years of professional and client-facing product design, and one year of formal Product Design training beginning around 2024 (overlapping rather than combined)—while exploring Design Engineering, frontend development, and AI-assisted creative development.
           </p>
 
           <div className="mt-8 pt-6 border-t border-white/[0.08] font-mono-code text-xs text-[#89919d] flex flex-wrap items-center gap-2">

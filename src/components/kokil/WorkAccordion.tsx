@@ -11,6 +11,7 @@ interface ProjectItem {
   id: string;
   num: string;
   shortLabel: string;
+  provenance: "Professional & Client Work" | "Independent Product Concepts";
   eyebrow: string;
   title: string;
   desc: string;
@@ -24,6 +25,7 @@ const PROJECTS: ProjectItem[] = [
     id: "medesy",
     num: "01",
     shortLabel: "01 — MEDesy",
+    provenance: "Professional & Client Work",
     eyebrow: "01 — Healthcare · Active Employment",
     title: "MEDesy: Cutting clinical triage friction inside WhatsApp",
     desc: "Structured patient intake, symptom categorization, and doctor referrals built inside WhatsApp—designed to remove app-download barriers and streamline clinical handoffs.",
@@ -35,6 +37,7 @@ const PROJECTS: ProjectItem[] = [
     id: "9jatrip",
     num: "02",
     shortLabel: "02 — 9jaTrip",
+    provenance: "Professional & Client Work",
     eyebrow: "02 — Intercity Transit · Freelance Project",
     title: "9jaTrip: Replacing chaotic motor-park queues with verified mobile booking",
     desc: "An end-to-end mobile transit system bringing verified routes, seat selection, and transparent terminal schedules to informal interstate travel.",
@@ -46,6 +49,7 @@ const PROJECTS: ProjectItem[] = [
     id: "paai",
     num: "03",
     shortLabel: "03 — PAAI",
+    provenance: "Professional & Client Work",
     eyebrow: "03 — Client Project · In Development",
     title: "PAAI: Designing confirmation gates for a mobile AI finance assistant",
     desc: "Personally designed for a client product currently in development—pairing natural-language prompts with clear intent-to-card verification gates across Dark and Light themes ahead of launch.",
@@ -57,6 +61,7 @@ const PROJECTS: ProjectItem[] = [
     id: "somewhere",
     num: "04",
     shortLabel: "04 — Somewhere",
+    provenance: "Independent Product Concepts",
     eyebrow: "04 — Hospitality · AI-Assisted Concept",
     title: "Somewhere Hotel: Reimagining hotel booking around daylight & space",
     desc: "An editorial AI-assisted web concept replacing sterile date-pickers with architectural daylight transitions and calm, suite-first curation.",
@@ -68,6 +73,7 @@ const PROJECTS: ProjectItem[] = [
     id: "buybuddy",
     num: "05",
     shortLabel: "05 — BuyBuddy",
+    provenance: "Independent Product Concepts",
     eyebrow: "05 — Personal Project · Buyer & Seller Commerce",
     title: "BuyBuddy: A streamlined buyer-and-seller storefront for social commerce",
     desc: "A personal AI-assisted marketplace prototype helping sellers organize catalogs and orders while giving shoppers an account-free storefront and sample order request flow.",
@@ -79,6 +85,7 @@ const PROJECTS: ProjectItem[] = [
     id: "stillwater",
     num: "06",
     shortLabel: "06 — Stillwater",
+    provenance: "Independent Product Concepts",
     eyebrow: "06 — Concert Experience · AI-Assisted Web",
     title: "Stillwater Hall: An atmospheric concert-booking web experience",
     desc: "A personal AI-assisted concert-booking concept walking guests from an evening hall exterior through the lobby, stage, and seat-row perspectives.",
@@ -237,7 +244,12 @@ export default function WorkAccordion() {
                 </Link>
 
                 <div className="acc-info">
-                  <span className="work-eyebrow">{project.eyebrow}</span>
+                  <div className="flex flex-wrap items-center justify-between gap-2">
+                    <span className="work-eyebrow">{project.eyebrow}</span>
+                    <span className="font-mono-code text-[10px] uppercase tracking-wider px-2.5 py-0.5 rounded-full border border-[var(--border-subtle)] text-[var(--text-secondary)]">
+                      {project.provenance}
+                    </span>
+                  </div>
                   <Link
                     href={project.href}
                     className="work-title-link"

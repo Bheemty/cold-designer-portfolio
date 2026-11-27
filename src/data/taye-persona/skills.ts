@@ -28,7 +28,7 @@ export interface TayeSkills {
 
 export const TAYE_SKILLS: TayeSkills = {
   summary:
-    "My primary discipline is Product & UI/UX Design (~2 years of focused, self-taught craft across Figma, Photoshop, and Canva), complemented by Design Engineering exploration and an AI-assisted creative development workflow where I direct AI tools to build and refine interactive prototypes.",
+    "My primary discipline is Product & UI/UX Design—grounded in approximately 4 years of self-directed design practice, nearly 3 years of professional and client-facing design experience, and 1 year of formal Product Design training at a technology school beginning around 2024 (overlapping categories, never summed)—complemented by exploring Design Engineering, frontend development, and an AI-assisted creative development workflow.",
   tools: {
     primary: [
       "Figma (Auto-Layout, Variables, Components, Design Systems)",
@@ -120,7 +120,7 @@ export const TAYE_SKILLS: TayeSkills = {
         {
           name: "AI-Assisted Creative Development",
           description: "Testing how AI-assisted workflows can turn design direction into functional interactive experiments faster.",
-          evidence: "Nova Wellness concept, BuyBuddy prototype, and Interactive Lab studies.",
+          evidence: "BuyBuddy prototype, Stillwater Hall, Somewhere Hotel, and Interactive Lab studies.",
         },
       ],
     },

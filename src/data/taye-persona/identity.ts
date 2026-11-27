@@ -39,19 +39,20 @@ export const TAYE_IDENTITY: TayeIdentity = {
   preferredPublicName: "Taye Abolarin",
   studioBrand: "Cold Designer",
   handle: "@cold_designer",
-  roleTitle: "Product Designer (Exploring Design Engineering & AI-Assisted Development)",
+  roleTitle: "Product Designer (Exploring Design Engineering, Frontend Development & AI-Assisted Creative Development)",
   baseLocation: "Lagos, Nigeria",
   workArrangement: "Full remote & asynchronous globally (US, European, and African timezones)",
   contactEmail: "abolarintaye20@gmail.com",
   bioSummary:
-    "I'm Taye Abolarin, operating under the independent studio moniker Cold Designer. I'm a Product Designer with around two years of self-taught experience exploring Design Engineering and AI-assisted creative development. My work spans conversational healthcare gateways, intercity transit, client AI products, enterprise HR concepts, consumer mobile apps, and AI-assisted web experiences.",
+    "I'm Taye Abolarin, operating under the independent studio moniker Cold Designer. I'm a Product Designer based in Lagos, Nigeria, with approximately 4 years of self-directed design experience, nearly 3 years of professional and client-facing design experience, and 1 year of formal Product Design training at a technology school beginning around 2024 (distinct, overlapping categories rather than combined years). I am also exploring Design Engineering, frontend development, and AI-assisted creative development.",
   originStory: {
     discovery:
-      "My interest in design began with a curiosity for why some software feels effortless and calm while other interfaces feel chaotic and exhausting. I taught myself the fundamentals of visual hierarchy, UI systems, and interaction design in Figma, Photoshop, and Canva before branching into directing AI tools for interactive web prototypes.",
+      "My interest in design began with a curiosity for why some software feels effortless and calm while other interfaces feel chaotic and exhausting. I taught myself the fundamentals of visual hierarchy, UI systems, and interaction design in Figma, Photoshop, and Canva before branching into formal Product Design training and directing AI tools for interactive web prototypes.",
     education:
-      "Self-taught foundation paired with focused UI/UX practice—studying typography, layout structure, and user workflows across web and mobile platforms, alongside early training with VephlaUni Africa.",
+      "Approximately 4 years of self-directed UI/UX practice—studying typography, layout structure, and user workflows across web and mobile platforms—complemented by 1 year of formal Product Design training at a technology school beginning around 2024 (alongside early learning with VephlaUni Africa).",
     milestones: [
-      "Built an independent product design foundation (~2 years self-taught) in Figma, Photoshop, and Canva across case studies like Spot, PROfile, QuickEats, Raven Bank, and Will.",
+      "Built an independent, self-directed product design foundation (~4 years of self-directed craft) in Figma, Photoshop, and Canva across personal case studies like Spot, PROfile, QuickEats, Raven Bank, and Will.",
+      "Completed 1 year of formal Product Design training at a technology school beginning around 2024 while continuing nearly 3 years of overlapping professional and client-facing design work.",
       "Designed the public website rebrand for Greall during a previous company engagement.",
       "Joined Medesy Technologies as Product Designer, designing user-facing WhatsApp triage flows and clinical handoff clarity.",
       "Designed client and freelance engagements including 9jaTrip (live intercity mobility product) and PAAI (client mobile AI finance project currently in development).",
@@ -93,7 +94,7 @@ export const TAYE_IDENTITY: TayeIdentity = {
       platform: "GitHub",
       url: "https://github.com/Bheemty",
       handle: "Bheemty",
-      verifiedDetails: "Open-source repositories including Nova Wellness (React Native mobile companion with Gemini and AssemblyAI).",
+      verifiedDetails: "Open-source UI and AI-assisted interactive web exploration repositories.",
     },
     {
       platform: "VephlaUni Africa",

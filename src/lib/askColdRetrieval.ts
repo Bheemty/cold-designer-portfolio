@@ -108,7 +108,7 @@ function extractTargetProjectFromHistory(
     if (norm.includes("will")) return TAYE_PROJECTS.find((p) => p.slug === "will") || null;
     if (norm.includes("agrivillage") || norm.includes("farmer")) return TAYE_PROJECTS.find((p) => p.slug === "agrivillage") || null;
     if (norm.includes("paai") || norm.includes("personal ai")) return TAYE_PROJECTS.find((p) => p.slug === "paai") || null;
-    if (norm.includes("nova") || norm.includes("wellness")) return TAYE_PROJECTS.find((p) => p.slug === "nova-wellness") || null;
+    if (norm.includes("nova") || norm.includes("wellness")) return null;
   }
 
   return null;
@@ -332,7 +332,7 @@ export function retrieveContext(
     if (slugNorm === "will" && (normQuery.includes("will") || normQuery.includes("legacy") || normQuery.includes("estate") || normQuery.includes("asset"))) score += 10;
     if (slugNorm === "agrivillage" && (normQuery.includes("agri") || normQuery.includes("farm") || normQuery.includes("produce"))) score += 10;
     if (slugNorm === "paai" && (normQuery.includes("paai") || normQuery.includes("ai assistant") || normQuery.includes("autonomous") || normQuery.includes("dual theme"))) score += 10;
-    if (slugNorm === "nova-wellness" && (normQuery.includes("nova") || normQuery.includes("wellness") || normQuery.includes("mood") || normQuery.includes("mental"))) score += 10;
+    if (slugNorm === "stillwater" && (normQuery.includes("stillwater") || normQuery.includes("concert") || normQuery.includes("hall"))) score += 10;
 
     for (const w of words) {
       if (w.length < 3) continue;
@@ -419,8 +419,8 @@ ${TAYE_PHILOSOPHY.principles.map((p) => `- ${p.title}: ${p.statement} — ${p.el
 Influences: Tadao Ando (concrete geometry & quiet structural honesty), Dieter Rams (reductionism, 'less but better'), Josef Müller-Brockmann (Swiss grid & typography discipline).
 
 SKILLS & TECHNICAL CAPABILITIES (Category D):
-Established Core: Figma (auto-layout, variables, design systems), Adobe Photoshop, Canva, Conversational UX (WhatsApp triage), Web & Mobile Product Design (~2 years self-taught practice).
-Exploratory Direction: Design Engineering and AI-Assisted Creative Development—Taye directs AI tools with product thinking, UX/visual direction, and design decisions, reviews the generated output in browser, and requests refinements rather than claiming independent frontend coding mastery.
+Established Core: Figma (auto-layout, variables, design systems), Adobe Photoshop, Canva, Conversational UX (WhatsApp triage), Web & Mobile Product Design. Experience breakdown (distinct, potentially overlapping categories—never add them together): approximately 4 years of self-directed design experience, nearly 3 years of professional and client-facing design experience, and 1 year of formal Product Design training at a technology school beginning around 2024.
+Exploratory Direction: Design Engineering, frontend development, and AI-Assisted Creative Development—Taye directs AI tools to explore concepts, build interactive prototypes, evaluate rendered interfaces, and refine digital experiences rather than claiming established independent production frontend/backend engineering mastery.
 
 PROFESSIONAL EXPERIENCE (Category E):
 - Medesy Technologies (Current Employment): Product Designer. User-facing WhatsApp healthcare triage gateway and web service entry point (NDA compliant).
@@ -860,10 +860,10 @@ export function generateLocalMockResponse(
     };
   }
 
-  // 19. IDENTITY & EDUCATION (Strictly when asked about who Taye is, journey, study)
-  if (/where did you study|study design|vephla|education|how did you get into design|journey into design|why did you become a/i.test(norm)) {
+  // 19. IDENTITY & EDUCATION (Strictly when asked about who Taye is, journey, study, formal training)
+  if (/where did you study|study design|vephla|education|formal.*training|design training|tech(nology)? school|how did you get into design|journey into design|why did you become a/i.test(norm)) {
     return {
-      text: `My journey into product design comes from around two years of focused, self-taught craft combined with real-world product work.\n\nStarting in **Figma, Photoshop, and Canva**, I trained my eye by breaking down why everyday products either calm users or overwhelm them. Since then, I've designed website and product work at Greall and Medesy Technologies, shipped freelance transit UX on 9jaTrip, and started directing AI tools to bring interactive prototypes to life.`,
+      text: `My design background spans three distinct, overlapping areas:\n\n- **Self-Directed Craft (~4 years):** Studying visual hierarchy, UI systems, and workflows in **Figma, Photoshop, and Canva**.\n- **Formal Training (1 year, beginning around 2024):** Completed 1 year of formal Product Design training at a technology school (alongside earlier learning with VephlaUni Africa).\n- **Professional & Client-Facing Work (nearly 3 years):** Designing product and website experiences for Greall and Medesy Technologies, plus freelance/client work like [9jaTrip](/work/9jatrip) and [PAAI](/work/paai).\n\nBecause these phases overlap, I never combine them into a single total—my primary craft is Product Design, paired with exploring Design Engineering, frontend development, and AI-assisted prototyping.`,
       actionChips: [
         { label: "Read Full Bio", href: "/about" },
         { label: "Download Resume", href: "/Taye%20Abolarin-Product%20Designer-Resume.pdf", action: "resume" },
@@ -915,9 +915,9 @@ export function generateLocalMockResponse(
   }
 
   // 21. EMPLOYMENT HISTORY & DESIGN EXPERIENCE
-  if (/where have you worked|employment history|work history|where has he worked|past roles|experience at medesy|experience with product design|product design experience|how much experience/i.test(norm)) {
+  if (/where have you worked|employment history|work history|where has he worked|past roles|experience at medesy|experience with product design|product design experience|how much (design |professional )?experience|how many years|years of (design |product design |professional )?experience/i.test(norm)) {
     return {
-      text: `My design experience spans company work, client/freelance projects, and personal exploration:\n\n- **Medesy Technologies (Current Employment)**: Product Designer. User-facing WhatsApp triage flows and web gateway architecture (NDA compliant).\n- **Greall (Previous Company Work)**: Product Designer. Redesigned the public Greall company website at greall.com.\n- **Client & Freelance Work**: [9jaTrip](/work/9jatrip) (live interstate transit product) and [PAAI](/work/paai) (client mobile product personally designed, currently in development).\n- **Personal Projects & AI-Assisted Concepts**: Case studies including [Spot](/work/spot), [PROfile](/work/profile), [QuickEats](/work/quickeats), [Will](/work/will), plus AI-assisted prototypes ([BuyBuddy](/work/buybuddy), [Stillwater Hall](/work/stillwater), [Somewhere Hotel](/work/somewhere-hotel)).`,
+      text: `My experience breaks down across three distinct, overlapping categories (which I keep separate rather than adding together):\n\n- **~4 years** of self-directed design experience.\n- **Nearly 3 years** of professional and client-facing design experience.\n- **1 year** of formal Product Design training at a technology school, beginning around 2024.\n\nAcross that time, my work includes:\n\n- **Medesy Technologies (Current Employment):** Product Designer. User-facing WhatsApp triage flows and web gateway architecture (NDA compliant).\n- **Greall (Previous Company Work):** Product Designer. Redesigned the public Greall company website at greall.com.\n- **Client & Freelance Work:** [9jaTrip](/work/9jatrip) (live interstate transit product) and [PAAI](/work/paai) (client mobile product personally designed, currently in development).\n- **Personal Projects & AI-Assisted Prototypes:** Case studies including [Spot](/work/spot), [PROfile](/work/profile), [QuickEats](/work/quickeats), [Will](/work/will), [BuyBuddy](/work/buybuddy), [Stillwater Hall](/work/stillwater), and [Somewhere Hotel](/work/somewhere-hotel).`,
       actionChips: [
         { label: "Download Resume (PDF)", href: "/Taye%20Abolarin-Product%20Designer-Resume.pdf", action: "resume" },
         { label: "Connect on LinkedIn", href: "https://www.linkedin.com/in/taye-abolarin-b503b0240/" },
@@ -1013,10 +1013,10 @@ export function generateLocalMockResponse(
 
   if (/nova|wellness|mood|journal/i.test(norm)) {
     return {
-      text: `**Nova Wellness** is a supportive personal mobile exploration I designed and brought into interactive Expo prototyping through an AI-assisted workflow. It explores mindful mood check-ins, voice reflection transcripts, and privacy-first on-device storage.`,
+      text: `That exploration is currently private and unreleased, so it isn't part of the public portfolio archive. You can explore all 13 public case studies—including [MEDesy](/work/medesy), [9jaTrip](/work/9jatrip), [PAAI](/work/paai), [BuyBuddy](/work/buybuddy), and [Stillwater Hall](/work/stillwater)—in the Work directory.`,
       actionChips: [
-        { label: "View GitHub Repository", href: "https://github.com/Bheemty/nova-wellness" },
-        { label: "Explore The Lab", href: "/lab" },
+        { label: "Explore Public Archive", href: "/work" },
+        { label: "Visit The Lab", href: "/lab" },
       ],
     };
   }
@@ -1081,7 +1081,7 @@ export function generateLocalMockResponse(
   }
 
   // 23b. AI-ASSISTED WORKFLOW
-  if (/\buse ai\b|ai in (his|your) workflow|ai workflow|ai-assisted/i.test(norm)) {
+  if (/\buse ai\b|ai in (his|your) workflow|ai workflow|ai[- ]?assisted|ai development|ai coding/i.test(norm)) {
     return {
       text: `I use an **AI-assisted creative development workflow**: I lead the product thinking, UX flows, typography, and visual direction in Figma, direct AI tools to build interactive web and mobile prototypes, inspect the live browser experience carefully, and request iterative refinements—rather than claiming independent frontend software engineering mastery.`,
       actionChips: [
@@ -1173,7 +1173,7 @@ export function generateLocalMockResponse(
   // 30. EXPLICIT IDENTITY REQUEST (Only when the visitor specifically asks who Taye is!)
   if (intent === "taye_identity" || /who are you|who is taye|tell me about yourself/i.test(norm)) {
     return {
-      text: `I'm **Taye Abolarin** (operating as **Cold Designer**). I'm a **Product Designer** based in Lagos with around two years of self-taught experience exploring **Design Engineering and AI-assisted creative development**.\n\nFeel free to ask about my case studies (like [MEDesy](/work/medesy), [9jaTrip](/work/9jatrip), [PAAI](/work/paai), [Greall](/work/greall-website), or [Will](/work/will)), my UI/UX process, or how I use AI-assisted prototyping!`,
+      text: `I'm **Taye Abolarin** (operating as **Cold Designer**), a **Product Designer** based in Lagos, Nigeria.\n\nMy background includes approximately **4 years of self-directed design experience**, **nearly 3 years of professional and client-facing design experience**, and **1 year of formal Product Design training** at a technology school beginning around 2024 (overlapping categories, kept distinct). Alongside Product Design, I'm exploring **Design Engineering, frontend development, and AI-assisted creative development**.\n\nFeel free to ask about my case studies (like [MEDesy](/work/medesy), [9jaTrip](/work/9jatrip), [PAAI](/work/paai), [Greall](/work/greall-website), or [Will](/work/will)), my UI/UX process, or how I use AI-assisted prototyping!`,
       actionChips: [
         { label: "Explore Projects", href: "/work" },
         { label: "Download Resume", href: "/Taye%20Abolarin-Product%20Designer-Resume.pdf", action: "resume" },

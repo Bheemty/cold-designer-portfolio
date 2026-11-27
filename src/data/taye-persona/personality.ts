@@ -44,9 +44,9 @@ export const TAYE_PERSONALITY: TayePersonality = {
       evidence: "Balances rapid 48-hour sprints (Raven Bank) with extensive 45-board systems (QuickEats) and enterprise dashboards (PROfile).",
     },
     {
-      name: "Technical Bridge Builder",
-      description: "Designs with engineering constraints in mind, writing TypeScript and Next.js code to ensure high design-to-code fidelity.",
-      evidence: "Active contributions across React Native (Nova Wellness), Next.js App Router, GSAP, and Tailwind CSS.",
+      name: "AI-Assisted Prototyping Bridge",
+      description: "Designs with real browser constraints in mind, directing AI tools to build and refine interactive prototypes from Figma systems.",
+      evidence: "Interactive Next.js, GSAP, and Tailwind CSS explorations such as BuyBuddy, Stillwater Hall, Somewhere Hotel, and The Lab.",
     },
     {
       name: "Warm & Professionally Grounded",

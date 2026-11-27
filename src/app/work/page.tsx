@@ -69,7 +69,19 @@ const ORDERED_PROJECTS: Project[] = ORDERED_SLUGS.map((slug) => {
   return p;
 });
 
-type SystemFilter = "all" | "shipped" | "concepts";
+type SystemFilter = "all" | "professional" | "concepts" | "sprints";
+
+function getArchiveCategory(
+  slug: string
+): "Professional & Client Work" | "Independent Product Concepts" | "Collaborative Sprints" {
+  if (["medesy", "greall-website", "9jatrip", "paai"].includes(slug)) {
+    return "Professional & Client Work";
+  }
+  if (slug === "spot") {
+    return "Collaborative Sprints";
+  }
+  return "Independent Product Concepts";
+}
 
 export default function WorkArchivePage() {
   const [systemFilter, setSystemFilter] = useState<SystemFilter>("all");
@@ -80,12 +92,11 @@ export default function WorkArchivePage() {
 
   const filteredProjects = useMemo(() => {
     return ORDERED_PROJECTS.filter((project) => {
-      // 1. Primary Monospace System Filter: All vs Client & Company vs Personal & AI Concepts
-      const isProfessional = ["medesy", "greall-website", "9jatrip", "paai"].includes(project.slug);
-      const isConcept = !isProfessional;
-
-      if (systemFilter === "shipped" && !isProfessional) return false;
-      if (systemFilter === "concepts" && !isConcept) return false;
+      // 1. Primary Monospace System Filter (D-13 taxonomy)
+      const archiveGroup = getArchiveCategory(project.slug);
+      if (systemFilter === "professional" && archiveGroup !== "Professional & Client Work") return false;
+      if (systemFilter === "concepts" && archiveGroup !== "Independent Product Concepts") return false;
+      if (systemFilter === "sprints" && archiveGroup !== "Collaborative Sprints") return false;
 
       // 2. Search Query Matching
       const q = searchQuery.toLowerCase().trim();
@@ -160,13 +171,13 @@ export default function WorkArchivePage() {
 
     const featuredList = useMemo(() => {
     return filteredProjects.filter((p) =>
-      ["medesy", "9jatrip", "paai", "somewhere-hotel", "buybuddy", "stillwater"].includes(p.slug)
+      ["medesy", "greall-website", "9jatrip", "paai", "somewhere-hotel", "buybuddy", "stillwater"].includes(p.slug)
     );
   }, [filteredProjects]);
 
   const conceptList = useMemo(() => {
     return filteredProjects.filter((p) =>
-      ["greall-website", "spot", "profile", "quickeats", "raven-bank", "will", "agrivillage"].includes(p.slug)
+      ["will", "spot", "agrivillage", "profile", "quickeats", "raven-bank"].includes(p.slug)
     );
   }, [filteredProjects]);
 
@@ -230,8 +241,9 @@ export default function WorkArchivePage() {
             <span className="text-[#89919d] mr-1 hidden sm:inline uppercase tracking-wider text-[11px]">System Filter:</span>
             {[
               { id: "all", label: "[ All Projects ]" },
-              { id: "shipped", label: "[ Client & Company ]" },
-              { id: "concepts", label: "[ Personal & AI Concepts ]" },
+              { id: "professional", label: "[ Professional & Client Work ]" },
+              { id: "concepts", label: "[ Independent Product Concepts ]" },
+              { id: "sprints", label: "[ Collaborative Sprints ]" },
             ].map((pill) => {
               const isActive = systemFilter === pill.id;
               return (
@@ -252,6 +264,13 @@ export default function WorkArchivePage() {
                 </button>
               );
             })}
+            <Link
+              href="/lab"
+              onClick={() => sound.playClick()}
+              className="px-3.5 py-1.5 rounded-full border border-white/[0.12] bg-white/[0.02] text-[#89919d] hover:border-[#a9ddf0]/50 hover:text-[#a9ddf0] transition-all font-mono-code text-xs shrink-0 whitespace-nowrap"
+            >
+              [ AI-Assisted Experiments &rarr; /lab ]
+            </Link>
           </div>
 
           <div className="font-mono-code text-xs text-[#89919d]">
@@ -321,7 +340,7 @@ export default function WorkArchivePage() {
                     (01) &mdash; Featured Case Studies // Highlights
                   </span>
                   <span className="text-[#89919d]">
-                    {featuredList.length} of 06 Highlighted Works
+                    {featuredList.length} of 07 Highlighted Works
                   </span>
                 </div>
 
@@ -394,11 +413,11 @@ export default function WorkArchivePage() {
                           >
                             <div>
                               {/* Eyebrow & Year */}
-                              <div className="flex items-center justify-between border-b border-white/[0.08] pb-4 mb-5 font-mono-code text-xs">
+                              <div className="flex flex-wrap items-center justify-between gap-2 border-b border-white/[0.08] pb-4 mb-5 font-mono-code text-xs">
                                 <span className="text-[#a9ddf0] font-semibold">
                                   {p.category.startsWith("0") ? p.category : `(${orderNumber}) — ${p.category}`}
                                 </span>
-                                <span className="text-[#89919d]">{p.year}</span>
+                                <span className="text-[#89919d]">{getArchiveCategory(p.slug)} &bull; {p.year}</span>
                               </div>
 
                               {/* Title / Headline */}
@@ -569,11 +588,11 @@ export default function WorkArchivePage() {
                         >
                         <div>
                           {/* Eyebrow */}
-                          <div className="flex items-center justify-between border-b border-white/[0.08] pb-3 mb-5 font-mono-code text-xs">
+                          <div className="flex flex-wrap items-center justify-between gap-2 border-b border-white/[0.08] pb-3 mb-5 font-mono-code text-xs">
                             <span className="text-[#a9ddf0] font-semibold">
                               ({orderNumber}) &mdash; {p.category}
                             </span>
-                            <span className="text-[#89919d]">{p.year}</span>
+                            <span className="text-[#89919d]">{getArchiveCategory(p.slug)} &bull; {p.year}</span>
                           </div>
 
                           {/* Title */}

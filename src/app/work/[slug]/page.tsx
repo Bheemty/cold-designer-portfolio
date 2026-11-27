@@ -84,6 +84,13 @@ export default async function CaseStudyPage({
         <header className="border-b border-white/[0.08] pb-16 mb-16">
           <div className="flex sm:flex-wrap items-center overflow-x-auto sm:overflow-visible no-scrollbar pb-1 sm:pb-0 gap-3 mb-6 font-mono-code text-xs">
             <span className="case-study-glass-chip rounded-full bg-[#a9ddf0]/10 text-[#a9ddf0] border border-[#a9ddf0]/30 px-3.5 py-1 font-semibold shadow-[inset_0_1px_1px_0_rgba(255,255,255,0.25)] shrink-0 whitespace-nowrap">
+              {["medesy", "greall-website", "9jatrip", "paai"].includes(project.slug)
+                ? "Professional & Client Work"
+                : project.slug === "spot"
+                ? "Collaborative Sprints"
+                : "Independent Product Concepts"}
+            </span>
+            <span className="case-study-glass-chip rounded-full bg-white/[0.04] border border-white/[0.10] px-3 py-1 text-[#89919d] shadow-[inset_0_1px_1px_0_rgba(255,255,255,0.08)] shrink-0 whitespace-nowrap">
               {project.category}
             </span>
             <span className="case-study-glass-chip rounded-full bg-white/[0.04] border border-white/[0.10] px-3 py-1 text-[#89919d] shadow-[inset_0_1px_1px_0_rgba(255,255,255,0.08)] shrink-0 whitespace-nowrap">
