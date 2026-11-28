@@ -39,12 +39,12 @@ export const TAYE_IDENTITY: TayeIdentity = {
   preferredPublicName: "Taye Abolarin",
   studioBrand: "Cold Designer",
   handle: "@cold_designer",
-  roleTitle: "Product Designer (Exploring Design Engineering, Frontend Development & AI-Assisted Creative Development)",
+  roleTitle: "Product Designer & AI-Assisted Design Engineer",
   baseLocation: "Lagos, Nigeria",
   workArrangement: "Full remote & asynchronous globally (US, European, and African timezones)",
   contactEmail: "abolarintaye20@gmail.com",
   bioSummary:
-    "I'm Taye Abolarin, operating under the independent studio moniker Cold Designer. I'm a Product Designer based in Lagos, Nigeria, with approximately 4 years of self-directed design experience, nearly 3 years of professional and client-facing design experience, and 1 year of formal Product Design training at a technology school beginning around 2024 (distinct, overlapping categories rather than combined years). I am also exploring Design Engineering, frontend development, and AI-assisted creative development.",
+    "I'm Taye Abolarin, operating under the independent studio moniker Cold Designer. I'm a Product Designer & AI-Assisted Design Engineer based in Lagos, Nigeria, currently working at MEDesy Solutions. My experience spans approximately 4 years of self-directed design experience, nearly 3 years of professional and client-facing design experience, and 1 year of formal Product Design training at a technology school beginning around 2024 (overlapping categories, never combined). Alongside Product Design, UI/UX, Interaction Design, and Design Systems, I bring ideas to life as an AI-Assisted Prototyper and Creative Developer with developing frontend implementation skills.",
   originStory: {
     discovery:
       "My interest in design began with a curiosity for why some software feels effortless and calm while other interfaces feel chaotic and exhausting. I taught myself the fundamentals of visual hierarchy, UI systems, and interaction design in Figma, Photoshop, and Canva before branching into formal Product Design training and directing AI tools for interactive web prototypes.",

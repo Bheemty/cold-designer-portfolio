@@ -11,9 +11,8 @@ export default function SmoothScroll({ children }: { children: React.ReactNode }
   const pathname = usePathname();
 
   useEffect(() => {
-    // Respect user's motion preferences
-    const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    if (prefersReducedMotion) return;
+    const mediaMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+    if (mediaMotion.matches) return;
 
     // Do not hijack native touch scrolling on touch-only mobile devices (prevents sluggish iOS/Android scroll)
     const isTouchOnly = window.matchMedia("(pointer: coarse) and (hover: none)").matches;
@@ -25,12 +24,12 @@ export default function SmoothScroll({ children }: { children: React.ReactNode }
     gsap.registerPlugin(ScrollTrigger);
 
     const lenis = new Lenis({
-      duration: 0.95,
+      duration: 0.85,
       easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
       orientation: "vertical",
       gestureOrientation: "vertical",
       smoothWheel: true,
-      wheelMultiplier: 1.0,
+      wheelMultiplier: 0.95,
       syncTouch: false,
       autoResize: true,
     });
@@ -77,7 +76,10 @@ export default function SmoothScroll({ children }: { children: React.ReactNode }
         const targetElement = document.querySelector(href);
         if (targetElement && lenisRef.current) {
           e.preventDefault();
-          lenisRef.current.scrollTo(targetElement as HTMLElement, { offset: -30 });
+          lenisRef.current.scrollTo(targetElement as HTMLElement, { offset: -80 });
+          if (window.location.hash !== href) {
+            window.history.pushState(null, "", href);
+          }
         }
       } catch {
         // Fallback to browser default for invalid selector
@@ -85,7 +87,19 @@ export default function SmoothScroll({ children }: { children: React.ReactNode }
     };
     document.addEventListener("click", handleAnchorClick);
 
+    const onMotionChange = (e: MediaQueryListEvent) => {
+      if (e.matches && lenisRef.current) {
+        gsap.ticker.remove(updateTicker);
+        lenisRef.current.off("scroll", ScrollTrigger.update);
+        lenisRef.current.destroy();
+        lenisRef.current = null;
+        delete (window as unknown as { __lenis?: Lenis }).__lenis;
+      }
+    };
+    mediaMotion.addEventListener("change", onMotionChange);
+
     return () => {
+      mediaMotion.removeEventListener("change", onMotionChange);
       document.removeEventListener("click", handleAnchorClick);
       clearTimeout(resizeTimer);
       resizeObserver.disconnect();
@@ -98,9 +112,22 @@ export default function SmoothScroll({ children }: { children: React.ReactNode }
     };
   }, []);
 
-  // When pathname changes, immediately reset scroll position to top and force immediate dimension recalculation
+  // When pathname changes, reset to top (or honor URL hash target) and recalculate dimensions
   useEffect(() => {
-    if (lenisRef.current) {
+    const hash = typeof window !== "undefined" ? window.location.hash : "";
+    if (hash) {
+      try {
+        const target = document.querySelector(hash) as HTMLElement | null;
+        if (target) {
+          if (lenisRef.current) {
+            lenisRef.current.resize();
+            lenisRef.current.scrollTo(target, { offset: -80, immediate: true });
+          } else {
+            target.scrollIntoView({ behavior: "auto" });
+          }
+        }
+      } catch {}
+    } else if (lenisRef.current) {
       lenisRef.current.scrollTo(0, { immediate: true });
       lenisRef.current.resize();
     } else if (typeof window !== "undefined") {

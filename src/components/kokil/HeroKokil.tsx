@@ -140,7 +140,7 @@ export default function HeroKokil() {
 
     const lenis = (window as unknown as { __lenis?: { scrollTo: (target: HTMLElement, opts?: { offset?: number }) => void } }).__lenis;
     if (lenis && typeof lenis.scrollTo === "function") {
-      lenis.scrollTo(target, { offset: -30 });
+      lenis.scrollTo(target, { offset: -80 });
     } else {
       target.scrollIntoView({ behavior: "smooth", block: "start" });
     }
@@ -692,7 +692,7 @@ export default function HeroKokil() {
         </div>
         <div className="hero-bottom">
           <p className="hero-desc">
-            Product Designer shaping complex workflows into clear digital interfaces—exploring Design Engineering and directing AI-assisted interactive prototypes.
+            Product Designer &amp; AI-Assisted Design Engineer. I design thoughtful digital experiences and bring them to life through AI-powered development.
           </p>
           <div className="hero-actions">
             <a
@@ -717,7 +717,7 @@ export default function HeroKokil() {
             <span>Available for Product Roles &middot; {watTime || "17:45"} WAT</span>
           </span>
           <span className="skills">
-            Product Design<span className="dot">&middot;</span>UX Systems &amp; Flows<span className="dot">&middot;</span>Exploring Design Engineering<span className="dot">&middot;</span>AI-Assisted Prototypes
+            Product Designer<span className="dot">&middot;</span>AI-Assisted Design Engineer<span className="dot">&middot;</span>UI/UX &amp; Interaction<span className="dot">&middot;</span>Creative Prototyping
           </span>
           <span>Scroll &darr;</span>
         </div>
@@ -740,7 +740,7 @@ export default function HeroKokil() {
         </div>
         <div className="hero-bottom">
           <p className="hero-desc">
-            Product Designer shaping complex workflows into clear digital interfaces—exploring Design Engineering and directing AI-assisted interactive prototypes.
+            Product Designer &amp; AI-Assisted Design Engineer. I design thoughtful digital experiences and bring them to life through AI-powered development.
           </p>
           <div className="hero-actions">
             <a
@@ -765,7 +765,7 @@ export default function HeroKokil() {
             <span>Available for Product Roles &middot; {watTime || "17:45"} WAT</span>
           </span>
           <span className="skills">
-            Product Design<span className="dot">&middot;</span>UX Systems &amp; Flows<span className="dot">&middot;</span>Exploring Design Engineering<span className="dot">&middot;</span>AI-Assisted Prototypes
+            Product Designer<span className="dot">&middot;</span>AI-Assisted Design Engineer<span className="dot">&middot;</span>UI/UX &amp; Interaction<span className="dot">&middot;</span>Creative Prototyping
           </span>
           <span>Scroll &darr;</span>
         </div>
@@ -810,7 +810,7 @@ export default function HeroKokil() {
         </div>
         <div className="hero-bottom" aria-hidden="true">
           <p className="hero-desc">
-            Product Designer shaping complex workflows into clear digital interfaces—exploring Design Engineering and directing AI-assisted interactive prototypes.
+            Product Designer &amp; AI-Assisted Design Engineer. I design thoughtful digital experiences and bring them to life through AI-powered development.
           </p>
           <div className="hero-actions">
             <span className="hero-btn primary">Explore selected work &darr;</span>

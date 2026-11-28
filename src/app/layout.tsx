@@ -66,25 +66,27 @@ export const viewport: Viewport = {
 };
 
 export const metadata: Metadata = {
-  title: "Taye Abolarin (Cold Designer) — Product Designer",
+  title: "Taye Abolarin (Cold Designer) — Product Designer & AI-Assisted Design Engineer",
   description:
-    "Product Designer turning complex workflows into clear interfaces, design systems, and live working prototypes across industries.",
+    "Product Designer & AI-Assisted Design Engineer based in Lagos. I design thoughtful digital experiences and bring them to life through AI-powered development.",
   keywords: [
     "Product Designer",
-    "Conversational UX",
-    "Design Systems",
-    "Mobile Design",
-    "Live Prototyping",
-    "Product Framing",
+    "AI-Assisted Design Engineer",
+    "UI/UX Designer",
+    "Creative Developer",
+    "Interaction Designer",
+    "Product Experience Designer",
+    "Design Systems Designer",
+    "AI-Assisted Prototyping",
     "Cold Designer",
     "Taye Abolarin",
   ],
   authors: [{ name: "Taye Abolarin (Cold Designer)" }],
   creator: "Taye Abolarin",
   openGraph: {
-    title: "Taye Abolarin (Cold Designer) — Product Designer",
+    title: "Taye Abolarin (Cold Designer) — Product Designer & AI-Assisted Design Engineer",
     description:
-      "Product Designer turning complex workflows into clear interfaces, design systems, and live working prototypes across industries.",
+      "Product Designer & AI-Assisted Design Engineer based in Lagos. I design thoughtful digital experiences and bring them to life through AI-powered development.",
     url: "https://cold-designer-portfolio.vercel.app",
     siteName: "Cold Designer Portfolio",
     locale: "en_US",
@@ -92,9 +94,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Taye Abolarin (Cold Designer) — Product Designer",
+    title: "Taye Abolarin (Cold Designer) — Product Designer & AI-Assisted Design Engineer",
     description:
-      "Product Designer turning complex workflows into clear interfaces, design systems, and live working prototypes across industries.",
+      "Product Designer & AI-Assisted Design Engineer based in Lagos. I design thoughtful digital experiences and bring them to life through AI-powered development.",
     creator: "@taye_abolarin2",
   },
   icons: {
