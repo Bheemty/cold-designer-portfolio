@@ -8,12 +8,12 @@ const ABOUT_TEXT =
 
 const SKILLS = [
   "Product Design",
-  "0-to-1 UX Strategy",
+  "UX Architecture & Flows",
   "Design Systems",
   "AI-Assisted Prototyping",
   "Conversational UX",
   "Information Architecture",
-  "Design Engineering",
+  "Emerging Design Engineering",
 ];
 
 export default function AboutKokil() {

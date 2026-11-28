@@ -115,7 +115,7 @@ export default function CommandPalette() {
         id: "nav-home",
         category: "Pages",
         title: "Home",
-        subtitle: "Cover, 0-to-1 strategy & hero scratch exhibit",
+        subtitle: "Cover, product design overview & hero scratch exhibit",
         shortcut: "01",
         action: () => {
           router.push("/");
@@ -159,7 +159,7 @@ export default function CommandPalette() {
         id: "nav-contact",
         category: "Pages",
         title: "Contact",
-        subtitle: "Role inquiries & 0-to-1 project briefs",
+        subtitle: "Role inquiries & product design project briefs",
         shortcut: "05",
         action: () => {
           router.push("/contact");

@@ -692,7 +692,7 @@ export default function HeroKokil() {
         </div>
         <div className="hero-bottom">
           <p className="hero-desc">
-            I design digital experiences, then bring them to life—shaping complex workflows from 0-to-1 strategy into clear digital products while exploring Design Engineering and AI-assisted creative development.
+            Product Designer shaping complex workflows into clear digital interfaces—exploring Design Engineering and directing AI-assisted interactive prototypes.
           </p>
           <div className="hero-actions">
             <a
@@ -717,7 +717,7 @@ export default function HeroKokil() {
             <span>Available for Product Roles &middot; {watTime || "17:45"} WAT</span>
           </span>
           <span className="skills">
-            Product Design<span className="dot">&middot;</span>Design Engineering<span className="dot">&middot;</span>0-to-1 Strategy<span className="dot">&middot;</span>AI-Assisted Prototypes
+            Product Design<span className="dot">&middot;</span>UX Systems &amp; Flows<span className="dot">&middot;</span>Exploring Design Engineering<span className="dot">&middot;</span>AI-Assisted Prototypes
           </span>
           <span>Scroll &darr;</span>
         </div>
@@ -740,7 +740,7 @@ export default function HeroKokil() {
         </div>
         <div className="hero-bottom">
           <p className="hero-desc">
-            I design digital experiences, then bring them to life—shaping complex workflows from 0-to-1 strategy into clear digital products while exploring Design Engineering and AI-assisted creative development.
+            Product Designer shaping complex workflows into clear digital interfaces—exploring Design Engineering and directing AI-assisted interactive prototypes.
           </p>
           <div className="hero-actions">
             <a
@@ -765,7 +765,7 @@ export default function HeroKokil() {
             <span>Available for Product Roles &middot; {watTime || "17:45"} WAT</span>
           </span>
           <span className="skills">
-            Product Design<span className="dot">&middot;</span>Design Engineering<span className="dot">&middot;</span>0-to-1 Strategy<span className="dot">&middot;</span>AI-Assisted Prototypes
+            Product Design<span className="dot">&middot;</span>UX Systems &amp; Flows<span className="dot">&middot;</span>Exploring Design Engineering<span className="dot">&middot;</span>AI-Assisted Prototypes
           </span>
           <span>Scroll &darr;</span>
         </div>
@@ -810,7 +810,7 @@ export default function HeroKokil() {
         </div>
         <div className="hero-bottom" aria-hidden="true">
           <p className="hero-desc">
-            I design digital experiences, then bring them to life—shaping complex workflows from 0-to-1 strategy into clear digital products while exploring Design Engineering and AI-assisted creative development.
+            Product Designer shaping complex workflows into clear digital interfaces—exploring Design Engineering and directing AI-assisted interactive prototypes.
           </p>
           <div className="hero-actions">
             <span className="hero-btn primary">Explore selected work &darr;</span>

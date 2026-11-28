@@ -60,10 +60,10 @@ export default function ContactPage() {
 
     setSubmitted(true);
 
-    const intentSubject = intent === "role" ? "Role Opportunity" : "0-to-1 Project Brief";
+    const intentSubject = intent === "role" ? "Role Opportunity" : "Product Project Brief";
     const subject = encodeURIComponent(`${intentSubject}: ${selectedScope} — ${formData.name || "Inquiry"}`);
     const body = encodeURIComponent(
-      `Intent: ${intent === "role" ? "Full-Time / Contract Role" : "0-to-1 Project Brief"}\nName: ${formData.name}\nEmail: ${formData.email}\nCompany: ${formData.company}\nScope: ${selectedScope}\nTimeline: ${selectedTimeline}\n\nOverview:\n${formData.message}`
+      `Intent: ${intent === "role" ? "Full-Time / Contract Role" : "Product Project Brief"}\nName: ${formData.name}\nEmail: ${formData.email}\nCompany: ${formData.company}\nScope: ${selectedScope}\nTimeline: ${selectedTimeline}\n\nOverview:\n${formData.message}`
     );
     window.location.href = `mailto:${realEmail}?subject=${subject}&body=${body}`;
   };
@@ -87,7 +87,7 @@ export default function ContactPage() {
           />
 
           <p className="text-xl sm:text-2xl text-[#89919d] font-light leading-relaxed max-w-3xl">
-            Open to remote Product Design roles and select 0-to-1 product collaborations. Tell me what you’re building or hiring for—I respond within 24 hours.
+            Open to remote Product Design roles and select product design collaborations. Tell me what you’re building or hiring for—I respond within 24 hours.
           </p>
         </div>
 

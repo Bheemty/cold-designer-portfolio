@@ -75,7 +75,7 @@ export const metadata: Metadata = {
     "Design Systems",
     "Mobile Design",
     "Live Prototyping",
-    "0-to-1 Strategy",
+    "Product Framing",
     "Cold Designer",
     "Taye Abolarin",
   ],

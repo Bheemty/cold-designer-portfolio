@@ -132,7 +132,7 @@ export default function AboutPage() {
             <div className="grid grid-cols-1 md:grid-cols-3 gap-10">
               <div className="space-y-3 font-mono-code text-xs">
                 <span className="text-[#a9ddf0] font-semibold tracking-wider block text-sm">
-                  01 — 0-to-1 Product Framing
+                  01 — Product &amp; UX Framing
                 </span>
                 <p className="text-sm font-sans font-light text-[#89919d] leading-relaxed">
                   Unpacking messy requirements into structured user journeys, clear trade-offs, and grounded UX architecture before pushing high-fidelity pixels.

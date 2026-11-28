@@ -79,9 +79,9 @@ const INITIAL_MESSAGES: ChatMessage[] = [
   {
     id: "msg-10",
     sender: "bot",
-    text: "Taye Abolarin (Cold) is a Senior Design Engineer specializing in editorial portfolios, design systems, and high-performance interactive architectures. Notable projects include Kokil, Ray-Ban Meta editorial experience, and hyper-fluid web canvas systems.",
+    text: "Taye Abolarin (Cold Designer) is a Product Designer based in Lagos exploring Design Engineering and AI-assisted creative development. Key work includes MEDesy, 9jaTrip, PAAI, and this Cold Glass optical study.",
     timestamp: "10:47 AM",
-    chips: ["View Kokil", "Design Engineering"],
+    chips: ["View MEDesy", "Explore The Lab"],
   },
   {
     id: "msg-11",
