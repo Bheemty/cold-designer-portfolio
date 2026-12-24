@@ -12,75 +12,97 @@ import MagneticButton from "@/components/ui/MagneticButton";
 
 const VERIFIED_ENGAGEMENTS = [
   {
-    period: "Current Employment",
+    period: "Jan 2026 – Present",
     role: "Product Designer",
-    company: "Medesy Technologies",
-    location: "Nigeria / Remote (Employment)",
+    company: "MEDesy Solutions",
+    location: "Remote",
     description:
-      "Designing user-facing product architecture for a WhatsApp-first telehealth platform connecting patients with licensed physicians—covering conversational triage flows, patient onboarding, and web gateway structure.",
-    tags: ["Conversational UX", "Telehealth", "Design Systems", "Web Gateway"],
+      "Serves as the sole Product Designer responsible for the end-to-end design of MEDesy's healthcare website and web application.",
+    highlights: [
+      "Partners with product stakeholders, two software engineers, and the growth team to define product direction and deliver user-centered healthcare experiences.",
+      "Expanded the design system with more than 40 reusable components, reducing UI duplication and improving consistency across new feature development.",
+      "Conducted user interviews and usability testing with more than 15 participants to uncover friction points and validate key product decisions.",
+      "Designed responsive healthcare workflows that improved usability, accessibility, and visual consistency across the web platform.",
+    ],
+    tags: ["Product Design", "Design Systems", "UX Research", "Usability Testing", "Healthcare"],
   },
   {
-    period: "Previous Company Work",
+    period: "Oct 2024 – Mar 2026",
     role: "Product Designer",
-    company: "Greall",
-    location: "Nigeria (Employment)",
+    company: "Greall Technology",
+    location: "Remote",
     description:
-      "Redesigned the public Greall company website and visual presentation, clarifying its suite of everyday consumer-focused digital products and brand storytelling.",
-    tags: ["Website Rebrand", "Product Showcase", "Design System", "Figma"],
+      "Led end-to-end product design across 5+ digital products, strengthening online presence and brand consistency across customer touchpoints.",
+    highlights: [
+      "Redesigned and launched the Greall corporate website, strengthening the company's online presence and brand consistency across customer touchpoints.",
+      "Built scalable design systems and reusable UI components that were adopted across multiple products to keep interfaces cohesive and speed up delivery.",
+      "Collaborated with engineering teams throughout product discovery, design, implementation, and iteration to ensure high-quality product releases.",
+      "Led design reviews and worked directly with stakeholders to align product decisions with business goals, user needs, and technical feasibility.",
+    ],
+    tags: ["End-to-End Product Design", "Corporate Website", "Design Systems", "Cross-functional Collaboration"],
   },
   {
-    period: "Freelance & Independent Practice",
-    role: "Product Designer · AI-Assisted Builder",
-    company: "Cold Designer Studio",
-    location: "Lagos, Nigeria",
+    period: "Feb 2024 – Mar 2025",
+    role: "Product Designer (Internship)",
+    company: "Vephla University",
+    location: "Remote",
     description:
-      "Leading UI/UX on client and freelance products like 9jaTrip and PAAI (in development), while exploring Design Engineering and AI-assisted creative development on personal concepts like BuyBuddy, Stillwater Hall, and Somewhere Hotel.",
-    tags: ["Product Design", "Client & Freelance UX", "AI-Assisted Prototyping", "Creative Web"],
+      "Completed an intensive Product Design program focused on solving real-world business problems across fintech, healthcare, and SaaS.",
+    highlights: [
+      "Delivered more than five end-to-end product design projects covering user research, wireframing, prototyping, and usability testing.",
+      "Earned a full-time Product Designer role before completing the internship program, reflecting strong design execution and professional growth.",
+    ],
+    tags: ["Product Design", "User Research", "Wireframing & Prototyping", "Usability Testing"],
   },
 ];
 
 const TOOLKIT = [
   {
-    category: "Product & Systems Design",
+    category: "Core Skills",
     items: [
-      "0-to-1 Product Discovery & Flow Mapping",
-      "Conversational UX & Guided Decision Trees",
-      "Information Architecture & User Journeys",
-      "Figma Auto-Layout, Variables & Design Systems",
-      "Responsive Web & Mobile UI Craft",
+      "Product Design & Product Strategy",
+      "UX Research & Usability Testing",
+      "Interaction Design & Information Architecture",
+      "User Journey Mapping & Wireframing",
+      "Design Systems & Responsive Design",
+      "Accessibility (WCAG) & Cross-functional Collaboration",
     ],
   },
   {
-    category: "Interaction & Art Direction",
+    category: "Design Tools",
     items: [
-      "Editorial Typography & Swiss Grid Pacing",
-      "Scroll Sequence & Spatial Storyboarding",
-      "Tactile Audio & Micro-Interaction Direction",
-      "Light & Dark Theme Semantic Parity",
-      "Photoshop & Canva Visual Asset Creation",
+      "Figma",
+      "FigJam",
+      "Adobe Photoshop",
+      "Adobe Illustrator",
     ],
   },
   {
-    category: "Design Engineering & AI Workflow",
+    category: "Collaboration",
     items: [
-      "Directing AI Tools for Interactive Builds",
-      "Evaluating Browser UX, Motion & Responsiveness",
-      "Refining Component States & Edge Cases",
-      "Clear Design-to-Developer Handoff Specs",
-      "Interactive Concept Validation",
+      "ClickUp",
+      "Notion",
+      "Slack",
     ],
   },
   {
-    category: "Domains & Explorations",
+    category: "No-Code / AI",
     items: [
-      "Telehealth & WhatsApp Triage Gateways",
-      "Intercity Transit & Terminal UX (9jaTrip)",
-      "Personal AI Finance Verification UX (PAAI)",
-      "Social Commerce Storefronts (BuyBuddy)",
-      "Concert & Hospitality Web Concepts",
+      "ChatGPT",
+      "Claude",
+      "Gemini",
+      "Lovable",
+      "Canva",
     ],
   },
+];
+
+const CERTIFICATIONS_AND_EDUCATION = [
+  { title: "Diploma in Product Design", org: "Vephla University, 2025" },
+  { title: "Figma Essentials for UI/UX Design", org: "Udemy" },
+  { title: "Figma Design Course - Your Website from Start to Finish", org: "Udemy" },
+  { title: "Figma to WordPress - Learn to Design & Build Websites", org: "Udemy" },
+  { title: "BSc Agriculture", org: "University of Ilorin, 2023" },
 ];
 
 export default function AboutPage() {
@@ -110,12 +132,12 @@ export default function AboutPage() {
           />
 
           <p className="text-xl sm:text-2xl text-[#89919d] font-light leading-relaxed max-w-4xl">
-            <strong className="text-[#f2f1ec] font-medium">Product Designer &amp; AI-Assisted Design Engineer</strong> operating under the independent imprint <strong className="text-[#f2f1ec] font-medium">Cold Designer</strong> in Lagos, Nigeria, currently designing at <strong className="text-[#f2f1ec] font-medium">MEDesy Solutions</strong>. Backed by approximately four years of self-directed design experience, nearly three years of professional and client-facing product design, and one year of formal Product Design training beginning around 2024 (overlapping rather than combined)—spanning UI/UX, interaction design, design systems, and developing frontend &amp; creative web prototyping through AI-powered workflows.
+            Product Designer specializing in intuitive web and mobile products across healthcare, fintech, SaaS, social networking, and marketplace industries. Leads end-to-end product design from discovery and user research through high-fidelity interfaces, scalable design systems, and developer handoff. Partners closely with cross-functional teams to turn complex business challenges into deliberate, user-centered experiences grounded in real-world usability and accessibility.
           </p>
 
           <div className="mt-8 pt-6 border-t border-white/[0.08] font-mono-code text-xs text-[#89919d] flex flex-wrap items-center gap-2">
             <span className="text-[#a9ddf0] font-semibold uppercase tracking-wider">Toolkit:</span>
-            <span className="text-[#f2f1ec]">Figma &middot; Photoshop &middot; Canva &middot; Design Systems &middot; AI-Assisted Prototyping</span>
+            <span className="text-[#f2f1ec]">Figma &middot; FigJam &middot; Adobe Photoshop &middot; Adobe Illustrator &middot; ClickUp &middot; Notion &middot; Slack &middot; ChatGPT &middot; Claude &middot; Gemini &middot; Lovable &middot; Canva</span>
           </div>
         </header>
 
@@ -252,20 +274,21 @@ export default function AboutPage() {
                 </div>
               </div>
 
-              {/* Direct Resume Download Action */}
+              {/* Direct Resume Action (Opens in New Tab) */}
               <a
-                href="/Taye Abolarin-Product Designer-Resume.pdf"
-                download="Taye Abolarin-Product Designer-Resume.pdf"
+                href="/Taye-Abolarin-Resume.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
                 onClick={() => sound.playClick()}
                 className="w-full flex items-center justify-between rounded-2xl border border-white/[0.1] bg-[#11141b] p-5 font-mono-code text-xs text-[#f2f1ec] hover:border-[#a9ddf0] hover:bg-[#151922] active:scale-[0.985] transition-all cursor-pointer group shadow-xl"
-                aria-label="Download Taye Abolarin Product Designer Resume PDF"
+                aria-label="Open Taye Abolarin Product Designer Resume PDF in a new tab"
               >
                 <div className="flex flex-col text-left">
                   <span className="text-[#a9ddf0] font-semibold uppercase text-[10px] tracking-wider mb-0.5">
                     Curriculum Vitae
                   </span>
                   <span className="font-display font-medium text-sm text-[#f2f1ec] group-hover:text-[#a9ddf0] transition-colors">
-                    Download Resume (PDF)
+                    View R&eacute;sum&eacute; (PDF)
                   </span>
                 </div>
                 <span className="w-9 h-9 rounded-full bg-white/[0.06] flex items-center justify-center text-[#f2f1ec] group-hover:bg-[#a9ddf0] group-hover:text-[#090b0f] transition-all">
@@ -358,9 +381,17 @@ export default function AboutPage() {
                         {item.company}
                       </span>
 
-                      <p className="text-base text-[#89919d] font-light leading-relaxed mb-6">
+                      <p className="text-base text-[#f2f1ec]/90 font-light leading-relaxed mb-4">
                         {item.description}
                       </p>
+
+                      {item.highlights && (
+                        <ul className="space-y-2 text-sm text-[#89919d] font-light leading-relaxed mb-6 list-disc pl-5">
+                          {item.highlights.map((h) => (
+                            <li key={h}>{h}</li>
+                          ))}
+                        </ul>
+                      )}
 
                       <div className="flex sm:flex-wrap overflow-x-auto sm:overflow-visible no-scrollbar pb-1 sm:pb-0 gap-2 font-mono-code text-xs">
                         {item.tags.map((t) => (
@@ -409,6 +440,21 @@ export default function AboutPage() {
                       </ul>
                     </GlowCard>
                   ))}
+                </div>
+
+                {/* Certifications & Education */}
+                <div className="rounded-2xl border border-white/[0.08] bg-[#11141b] p-6 sm:p-8 shadow-md space-y-4">
+                  <h3 className="font-mono-code text-xs font-semibold text-[#a9ddf0] uppercase tracking-wider">
+                    Certifications &amp; Education
+                  </h3>
+                  <ul className="grid grid-cols-1 sm:grid-cols-2 gap-3 font-mono-code text-xs text-[#89919d]">
+                    {CERTIFICATIONS_AND_EDUCATION.map((item) => (
+                      <li key={item.title} className="flex flex-col border-l border-white/[0.1] pl-3 py-0.5">
+                        <span className="text-[#f2f1ec] font-medium">{item.title}</span>
+                        <span>{item.org}</span>
+                      </li>
+                    ))}
+                  </ul>
                 </div>
               </section>
             </ScrollReveal>

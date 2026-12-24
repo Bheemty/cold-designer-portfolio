@@ -212,10 +212,11 @@ export default function Navbar() {
 
         {/* Desktop Résumé Action (Visible only on Desktop >= 1024px) */}
         <a
-          href="/Taye%20Abolarin-Product%20Designer-Resume.pdf"
-          download="Taye Abolarin-Product Designer-Resume.pdf"
+          href="/Taye-Abolarin-Resume.pdf"
+          target="_blank"
+          rel="noopener noreferrer"
           className="kokil-nav-resume"
-          aria-label="Download Taye Abolarin Product Designer Resume (PDF)"
+          aria-label="Open Taye Abolarin Product Designer Resume (PDF) in a new tab"
         >
           <span>R&eacute;sum&eacute;</span>
           <svg
@@ -436,11 +437,12 @@ export default function Navbar() {
               <div className="mobile-nav-footer">
                 {/* Résumé Action */}
                 <a
-                  href="/Taye%20Abolarin-Product%20Designer-Resume.pdf"
-                  download="Taye Abolarin-Product Designer-Resume.pdf"
+                  href="/Taye-Abolarin-Resume.pdf"
+                  target="_blank"
+                  rel="noopener noreferrer"
                   onClick={() => sound.playTick()}
                   className="mobile-nav-resume-btn"
-                  aria-label="Download Taye Abolarin Product Designer Resume PDF"
+                  aria-label="Open Taye Abolarin Product Designer Resume PDF in a new tab"
                 >
                   <div className="flex flex-col text-left">
                     <span className="text-[10px] font-mono-code uppercase tracking-wider opacity-70">

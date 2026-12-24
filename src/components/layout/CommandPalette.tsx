@@ -247,14 +247,11 @@ export default function CommandPalette() {
       {
         id: "act-download-resume",
         category: "Actions",
-        title: "Download Résumé (PDF)",
+        title: "Open Résumé (PDF)",
         subtitle: "Taye Abolarin — Product Designer CV",
         shortcut: "PDF",
         action: () => {
-          const a = document.createElement("a");
-          a.href = "/Taye%20Abolarin-Product%20Designer-Resume.pdf";
-          a.download = "Taye Abolarin-Product Designer-Resume.pdf";
-          a.click();
+          window.open("/Taye-Abolarin-Resume.pdf", "_blank", "noopener,noreferrer");
           closePalette();
         },
       },

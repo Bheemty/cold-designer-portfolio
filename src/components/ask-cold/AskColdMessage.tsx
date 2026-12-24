@@ -249,9 +249,11 @@ export default function AskColdMessage({
                 <Link
                   key={`chip-${idx}`}
                   href={chip.href}
+                  target={chip.action === "resume" ? "_blank" : undefined}
+                  rel={chip.action === "resume" ? "noopener noreferrer" : undefined}
                   onClick={(e) => {
                     sound.playClick();
-                    if (isInternal) {
+                    if (isInternal && chip.action !== "resume") {
                       onInternalNavigate?.(chip.href!, e);
                     }
                     onActionClick?.(chip);

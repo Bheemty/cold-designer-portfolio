@@ -32,15 +32,15 @@ export const TAYE_SKILLS: TayeSkills = {
   tools: {
     primary: [
       "Figma (Auto-Layout, Variables, Components, Design Systems)",
-      "Figjam (User Journey Mapping, Information Architecture, Brainstorming)",
-      "Adobe Photoshop (Image Editing, Mockups & Spatial Assets)",
+      "FigJam (User Journey Mapping, Information Architecture, Brainstorming)",
+      "Adobe Illustrator & Photoshop (Vector Graphics, Image Editing, Mockups)",
       "Canva (Rapid Visual Collateral, Presentations & Layouts)",
     ],
     secondary: [
-      "AI Coding Assistants (Directing Interactive Prototypes & Design Polish)",
+      "ClickUp & Notion (Project Tracking, Documentation & Handoff)",
+      "ChatGPT, Claude, Gemini & Lovable (AI-Assisted Prototyping & Creative Development)",
       "Slack / Microsoft Teams / Google Meet (Team & Client Communication)",
-      "Grain (User Interview Transcription & Research Notes)",
-      "Google Docs / Google Forms (Surveys, Problem Framing & Documentation)",
+      "Grain / Google Docs / Google Forms (Research Notes, Surveys & Documentation)",
     ],
   },
   categories: {

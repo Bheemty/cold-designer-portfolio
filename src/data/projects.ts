@@ -1503,7 +1503,7 @@ export const PROJECTS: Project[] = [
     ],
     headline: "Organizing passwords, documents, and digital wishes in one calm vault",
     summary:
-      "A personal UX case study designing a web and mobile digital vault where users organize sensitive accounts, assign trusted beneficiaries, and set clear inactivity release rules.",
+      "Designed an end-to-end digital legacy platform that enables users to securely organize and transfer digital assets and personal information to trusted beneficiaries through an intuitive planning experience.",
     accentColor: "#A9DDF0",
     featured: false,
     tags: ["Digital Vault", "Legacy Planning", "Web & Mobile UX", "Security UI"],
@@ -1858,7 +1858,7 @@ export const PROJECTS: Project[] = [
     ],
     headline: "Structured Creative Feedback Platform Empowering Designers Through Community Critique",
     summary:
-      "A creative review workspace allowing distributed teams to leave pinned, contextual comments directly on interactive web and mobile prototypes.",
+      "Designed a collaborative feedback platform that helps designers collect structured reviews, manage iterations, and streamline the design critique process.",
     accentColor: "#A9DDF0",
     featured: true,
     featuredOrder: 7,
@@ -2239,7 +2239,7 @@ export const PROJECTS: Project[] = [
     ],
     headline: "Smart Meal Planning and Automated Grocery Companion for Busy Lifestyles",
     summary:
-      "A consumer mobile app empowering young adults and students to eat healthy on a budget with personalized 20-minute recipes, smart pantry matching, and automated grocery lists.",
+      "Designed a mobile meal planning application that helps busy professionals and students organize weekly meals, manage grocery shopping, and build healthier eating habits through an intuitive user experience.",
     accentColor: "#A9DDF0",
     featured: true,
     featuredOrder: 9,
@@ -2435,7 +2435,7 @@ export const PROJECTS: Project[] = [
     ],
     headline: "High-Clarity Personal Banking and Instant P2P Transfer Experience",
     summary:
-      "A 48-hour mobile banking redesign for Raven, modernizing the personal banking dashboard, clarifying balance management, and eliminating friction during P2P transfers.",
+      "Reimagined a mobile banking experience by simplifying money transfers, account management, and financial dashboards to improve usability and reduce friction.",
     accentColor: "#A9DDF0",
     featured: true,
     featuredOrder: 10,

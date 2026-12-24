@@ -21,48 +21,64 @@ export const TAYE_EXPERIENCE: {
   confidentialityPolicy: string;
 } = {
   overview:
-    "My experience spans in-house company design work (MEDesy Solutions and previously Greall), client and freelance projects (9jaTrip and PAAI), and personal UI/UX studies and AI-assisted web prototypes.",
+    "My experience spans in-house company design work (MEDesy Solutions, Jan 2026 – Present, and Greall Technology, Oct 2024 – Mar 2026), Product Design Internship at Vephla University (Feb 2024 – Mar 2025), client and freelance projects (9jaTrip and PAAI), and personal UI/UX studies and AI-assisted web prototypes.",
   records: [
     {
-      company: "Medesy Technologies",
+      company: "MEDesy Solutions",
       role: "Product Designer",
-      period: "Current Employment",
+      period: "Jan 2026 – Present",
       type: "Employment",
-      location: "Nigeria / Remote",
+      location: "Remote",
       summary:
-        "Designing the user-facing product architecture and conversational UX for a WhatsApp-first telehealth gateway connecting patients with licensed Nigerian physicians.",
+        "Serves as the sole Product Designer responsible for the end-to-end design of MEDesy's healthcare website and web application.",
       responsibilities: [
-        "Structured WhatsApp triage prompts to help patients describe symptoms clearly without medical jargon.",
-        "Designed the web service entry point, doctor referral guidance, and post-consultation summary flows.",
-        "Built and maintained the user-facing MEDesy component library in Figma.",
-        "Collaborated closely with clinical team members to keep triage steps clear and accessible.",
+        "Partners with product stakeholders, two software engineers, and the growth team to define product direction and deliver user-centered healthcare experiences.",
+        "Expanded the design system with more than 40 reusable components, reducing UI duplication and improving consistency across new feature development.",
+        "Conducted user interviews and usability testing with more than 15 participants to uncover friction points and validate key product decisions.",
+        "Designed responsive healthcare workflows that improved usability, accessibility, and visual consistency across the web platform.",
       ],
       achievements: [
-        "Organized a reproducible 3-step triage pathway: chat initiation, specialist routing, and consultation handoff.",
-        "Designed for WhatsApp access so episodic consultations avoid heavy standalone app downloads.",
+        "Expanded the design system with 40+ reusable components and validated key decisions through 15+ user interviews and usability tests.",
+        "Designed responsive healthcare workflows improving usability, accessibility, and visual consistency.",
       ],
       confidentialityNotice:
         "Proprietary physician credential verification mechanisms, internal patient triage logic, and internal company operations remain strictly confidential under NDA.",
     },
     {
-      company: "Greall",
+      company: "Greall Technology",
       role: "Product Designer",
-      period: "Previous Company Work",
+      period: "Oct 2024 – Mar 2026",
       type: "Employment",
-      location: "Nigeria / Remote",
+      location: "Remote",
       summary:
-        "Redesigned the public Greall company website at greall.com, clarifying its consumer-focused product presentation and brand visual consistency.",
+        "Led end-to-end product design across 5+ digital products, including redesigning and launching the Greall corporate website.",
       responsibilities: [
-        "Refreshed the public website visual identity with approachable typography, neutral cards, and purple brand accents.",
-        "Organized public product showcases covering Greall Socials alongside upcoming Greall Pay and Greall E-commerce previews.",
-        "Delivered responsive desktop and mobile page layouts in Figma.",
+        "Led end-to-end product design across 5+ digital products.",
+        "Redesigned and launched the Greall corporate website, strengthening the company's online presence and brand consistency across customer touchpoints.",
+        "Built scalable design systems and reusable UI components adopted across multiple products to keep interfaces cohesive and speed up delivery.",
+        "Collaborated with engineering teams throughout product discovery, design, implementation, and iteration, and led design reviews with stakeholders.",
       ],
       achievements: [
-        "Unified Greall's public product narrative around clear, people-first communication.",
-        "Established clear distinction between live services and products in active development.",
+        "Redesigned and launched the Greall corporate website and delivered scalable design systems across 5+ digital products.",
       ],
       confidentialityNotice:
         "Internal company products, engineering internals, and confidential metrics are omitted under employment NDA; portfolio coverage is scoped to the public website rebrand.",
+    },
+    {
+      company: "Vephla University",
+      role: "Product Designer (Internship)",
+      period: "Feb 2024 – Mar 2025",
+      type: "Employment",
+      location: "Remote",
+      summary:
+        "Completed an intensive Product Design program focused on solving real-world business problems across fintech, healthcare, and SaaS.",
+      responsibilities: [
+        "Delivered more than five end-to-end product design projects covering user research, wireframing, prototyping, and usability testing.",
+        "Earned a full-time Product Designer role before completing the internship program, reflecting strong design execution and professional growth.",
+      ],
+      achievements: [
+        "Diploma in Product Design (Vephla University, 2025); earned a full-time Product Designer role prior to program completion.",
+      ],
     },
     {
       company: "Cold Designer Studio",

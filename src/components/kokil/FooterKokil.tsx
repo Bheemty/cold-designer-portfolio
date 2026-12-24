@@ -413,6 +413,13 @@ export default function FooterKokil() {
           <Link href="/about">About</Link>
           <Link href="/lab">Lab</Link>
           <a
+            href="/Taye-Abolarin-Resume.pdf"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            R&eacute;sum&eacute;
+          </a>
+          <a
             href="https://www.linkedin.com/in/taye-abolarin-b503b0240/"
             target="_blank"
             rel="noopener noreferrer"

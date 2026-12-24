@@ -423,8 +423,9 @@ Established Core: Figma (auto-layout, variables, design systems), Adobe Photosho
 Exploratory Direction: Design Engineering, frontend development, and AI-Assisted Creative Development—Taye directs AI tools to explore concepts, build interactive prototypes, evaluate rendered interfaces, and refine digital experiences rather than claiming established independent production frontend/backend engineering mastery.
 
 PROFESSIONAL EXPERIENCE (Category E):
-- Medesy Technologies (Current Employment): Product Designer. User-facing WhatsApp healthcare triage gateway and web service entry point (NDA compliant).
-- Greall (Previous Company Work): Product Designer. Public website rebrand (greall.com) and visual product presentation (NDA compliant).
+- MEDesy Solutions (Jan 2026 – Present, Remote): Sole Product Designer responsible for end-to-end design of MEDesy's healthcare website and web application; expanded the design system with 40+ reusable components; conducted user interviews & usability testing with 15+ participants (NDA compliant).
+- Greall Technology (Oct 2024 – Mar 2026, Remote): Product Designer. Led end-to-end product design across 5+ digital products, redesigned and launched the Greall corporate website, and built scalable design systems (NDA compliant).
+- Vephla University (Feb 2024 – Mar 2025, Remote): Product Designer (Internship). Delivered 5+ end-to-end product design projects and earned a full-time Product Designer role before completing the program. Diploma in Product Design (2025); BSc Agriculture, University of Ilorin (2023).
 - Cold Designer Studio (Ongoing Practice): Product Designer. Client & freelance work including 9jaTrip (live transit) and PAAI (client product personally designed, still in development), plus personal UI/UX case studies and AI-assisted prototypes (BuyBuddy, Stillwater Hall, Somewhere Hotel).
 
 WORKING STYLE & FEEDBACK (Category G):
@@ -863,10 +864,10 @@ export function generateLocalMockResponse(
   // 19. IDENTITY & EDUCATION (Strictly when asked about who Taye is, journey, study, formal training)
   if (/where did you study|study design|vephla|education|formal.*training|design training|tech(nology)? school|how did you get into design|journey into design|why did you become a/i.test(norm)) {
     return {
-      text: `My design background spans three distinct, overlapping areas:\n\n- **Self-Directed Craft (~4 years):** Studying visual hierarchy, UI systems, and workflows in **Figma, Photoshop, and Canva**.\n- **Formal Training (1 year, beginning around 2024):** Completed 1 year of formal Product Design training at a technology school (alongside earlier learning with VephlaUni Africa).\n- **Professional & Client-Facing Work (nearly 3 years):** Designing product and website experiences for Greall and Medesy Technologies, plus freelance/client work like [9jaTrip](/work/9jatrip) and [PAAI](/work/paai).\n\nBecause these phases overlap, I never combine them into a single total—my primary craft is Product Design, paired with exploring Design Engineering, frontend development, and AI-assisted prototyping.`,
+      text: `My design background spans three distinct, overlapping areas:\n\n- **Self-Directed Craft (~4 years):** Studying visual hierarchy, UI systems, and workflows in **Figma, FigJam, Adobe Illustrator, Photoshop, and Canva**.\n- **Formal Training & Education:** Completed a **Diploma in Product Design (2025)** alongside a **Product Design Internship at Vephla University (Feb 2024 – Mar 2025)**, following a **BSc in Agriculture, University of Ilorin (2023)**.\n- **Professional & Client-Facing Work (nearly 3 years):** Product Designer at **MEDesy Solutions (Jan 2026 – Present)** and **Greall Technology (Oct 2024 – Mar 2026)**, plus freelance/client work like [9jaTrip](/work/9jatrip) and [PAAI](/work/paai).\n\nBecause these phases overlap, I never combine them into a single total—my primary craft is Product Design, paired with exploring Design Engineering, frontend development, and AI-assisted prototyping.`,
       actionChips: [
         { label: "Read Full Bio", href: "/about" },
-        { label: "Download Resume", href: "/Taye%20Abolarin-Product%20Designer-Resume.pdf", action: "resume" },
+        { label: "View Resume (PDF)", href: "/Taye-Abolarin-Resume.pdf", action: "resume" },
         { label: "Explore Projects", href: "/work" },
       ],
     };
@@ -917,9 +918,9 @@ export function generateLocalMockResponse(
   // 21. EMPLOYMENT HISTORY & DESIGN EXPERIENCE
   if (/where have you worked|employment history|work history|where has he worked|past roles|experience at medesy|experience with product design|product design experience|how much (design |professional )?experience|how many years|years of (design |product design |professional )?experience/i.test(norm)) {
     return {
-      text: `My experience breaks down across three distinct, overlapping categories (which I keep separate rather than adding together):\n\n- **~4 years** of self-directed design experience.\n- **Nearly 3 years** of professional and client-facing design experience.\n- **1 year** of formal Product Design training at a technology school, beginning around 2024.\n\nAcross that time, my work includes:\n\n- **Medesy Technologies (Current Employment):** Product Designer. User-facing WhatsApp triage flows and web gateway architecture (NDA compliant).\n- **Greall (Previous Company Work):** Product Designer. Redesigned the public Greall company website at greall.com.\n- **Client & Freelance Work:** [9jaTrip](/work/9jatrip) (live interstate transit product) and [PAAI](/work/paai) (client mobile product personally designed, currently in development).\n- **Personal Projects & AI-Assisted Prototypes:** Case studies including [Spot](/work/spot), [PROfile](/work/profile), [QuickEats](/work/quickeats), [Will](/work/will), [BuyBuddy](/work/buybuddy), [Stillwater Hall](/work/stillwater), and [Somewhere Hotel](/work/somewhere-hotel).`,
+      text: `My experience breaks down across three distinct, overlapping categories (which I keep separate rather than adding together):\n\n- **~4 years** of self-directed design experience.\n- **Nearly 3 years** of professional and client-facing design experience.\n- **1 year** of formal Product Design training (Diploma in Product Design, 2025).\n\nAcross that time, my verified roles and education include:\n\n- **MEDesy Solutions (Jan 2026 – Present):** Product Designer. User-facing WhatsApp triage flows and web gateway architecture (NDA compliant).\n- **Greall Technology (Oct 2024 – Mar 2026):** Product Designer. Redesigned the public Greall company website and product experiences.\n- **Vephla University (Feb 2024 – Mar 2025):** Product Designer Intern. Collaborated on user research, wireframes, and interactive prototypes.\n- **Client & Freelance Work:** [9jaTrip](/work/9jatrip) (live interstate transit product) and [PAAI](/work/paai) (client mobile product personally designed, currently in development).\n- **Selected Projects:** [Will](/work/will), [Spot](/work/spot), [QuickEats](/work/quickeats), [Raven Bank](/work/raven-bank), [PROfile](/work/profile), [BuyBuddy](/work/buybuddy), [Stillwater Hall](/work/stillwater), and [Somewhere Hotel](/work/somewhere-hotel).\n- **Education:** Diploma in Product Design (2025); BSc Agriculture, University of Ilorin (2023).`,
       actionChips: [
-        { label: "Download Resume (PDF)", href: "/Taye%20Abolarin-Product%20Designer-Resume.pdf", action: "resume" },
+        { label: "View Resume (PDF)", href: "/Taye-Abolarin-Resume.pdf", action: "resume" },
         { label: "Connect on LinkedIn", href: "https://www.linkedin.com/in/taye-abolarin-b503b0240/" },
         { label: "Explore Projects", href: "/work" },
       ],
@@ -1109,7 +1110,7 @@ export function generateLocalMockResponse(
       text: `My core design toolkit centers on **Figma**, **Figjam**, **Adobe Photoshop**, and **Canva** for UX architecture, UI systems, and visual craft.\n\nWhen bringing personal concepts and experiments into interactive prototypes, I explore **Design Engineering** through an **AI-assisted creative development workflow**—directing AI tools with product thinking and visual standards, testing browser behavior closely, and iterating refinements alongside engineering teams rather than claiming independent frontend software engineering mastery.`,
       actionChips: [
         { label: "Visit The Lab", href: "/lab" },
-        { label: "Download Resume", href: "/Taye%20Abolarin-Product%20Designer-Resume.pdf", action: "resume" },
+        { label: "Download Resume", href: "/Taye-Abolarin-Resume.pdf", action: "resume" },
       ],
     };
   }
@@ -1153,7 +1154,7 @@ export function generateLocalMockResponse(
     return {
       text: `You can download my verified PDF résumé directly. It summarizes my product design engagements across conversational healthcare triage (MEDesy), enterprise HRMS (PROfile), intercity transit (9jaTrip), and technical toolkits.`,
       actionChips: [
-        { label: "Download Resume (PDF)", href: "/Taye%20Abolarin-Product%20Designer-Resume.pdf", action: "resume" },
+        { label: "Download Resume (PDF)", href: "/Taye-Abolarin-Resume.pdf", action: "resume" },
         { label: "Connect on LinkedIn", href: "https://www.linkedin.com/in/taye-abolarin-b503b0240/" },
       ],
     };
@@ -1176,7 +1177,7 @@ export function generateLocalMockResponse(
       text: `I'm **Taye Abolarin** (operating as **Cold Designer**), a **Product Designer & AI-Assisted Design Engineer** based in Lagos, Nigeria, currently working at **MEDesy Solutions**.\n\nMy background includes approximately **4 years of self-directed design experience**, **nearly 3 years of professional and client-facing design experience**, and **1 year of formal Product Design training** beginning around 2024 (overlapping categories, kept distinct). My core craft covers Product Design, UI/UX, Interaction Design, Product Experience Design, and Design Systems, paired with Creative Development and AI-assisted prototyping to bring interfaces to life through AI-powered development workflows.\n\nFeel free to ask about my case studies (like [MEDesy](/work/medesy), [9jaTrip](/work/9jatrip), [PAAI](/work/paai), [Greall](/work/greall-website), or [Will](/work/will)), my UI/UX process, or how I use AI-assisted prototyping!`,
       actionChips: [
         { label: "Explore Projects", href: "/work" },
-        { label: "Download Resume", href: "/Taye%20Abolarin-Product%20Designer-Resume.pdf", action: "resume" },
+        { label: "Download Resume", href: "/Taye-Abolarin-Resume.pdf", action: "resume" },
         { label: "Start Project Enquiry", action: "enquiry" },
       ],
     };

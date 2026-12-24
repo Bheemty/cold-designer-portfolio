@@ -155,7 +155,7 @@ export const ASK_COLD_KNOWLEDGE: KnowledgeBase = {
       "Component & State Specification",
       "Responsive Layout Direction & QA",
     ],
-    resumeUrl: "/Taye Abolarin-Product Designer-Resume.pdf",
+    resumeUrl: "/Taye-Abolarin-Resume.pdf",
     contactEmail: "abolarintaye20@gmail.com",
     socialLinks: {
       linkedin: "https://www.linkedin.com/in/taye-abolarin-b503b0240/",
@@ -265,9 +265,9 @@ export const ASK_COLD_KNOWLEDGE: KnowledgeBase = {
 
   employmentHistory: [
     {
-      company: "Medesy Technologies",
+      company: "MEDesy Solutions",
       role: "Product Designer",
-      period: "Current Employment",
+      period: "Jan 2026 – Present",
       type: "Employment Engagement",
       summary:
         "Designing the user-facing WhatsApp triage gateway connecting patients with licensed physicians, focusing on conversational clarity and clinical handoff structure.",
@@ -278,9 +278,9 @@ export const ASK_COLD_KNOWLEDGE: KnowledgeBase = {
       ],
     },
     {
-      company: "Greall",
+      company: "Greall Technology",
       role: "Product Designer",
-      period: "Previous Company Work",
+      period: "Oct 2024 – Mar 2026",
       type: "Employment Engagement",
       summary:
         "Redesigned the public Greall company website at greall.com, clarifying its consumer-focused product showcase and brand identity.",
@@ -1039,7 +1039,7 @@ export const ASK_COLD_KNOWLEDGE: KnowledgeBase = {
         "What was his role at Greall?",
       ],
       answerSummary:
-        "Taye was Product Designer at Medesy Technologies (designing the WhatsApp healthcare triage gateway and web portal), Product Designer at Greall Technologies (leading their corporate rebrand and web redesign), and Lead Product Designer & Design Technologist at Cold Designer Studio directing projects like Spot, PROfile, QuickEats, and 9jaTrip.",
+        "Taye is Product Designer at MEDesy Solutions (Jan 2026 – Present, designing the WhatsApp healthcare triage gateway and web portal), was Product Designer at Greall Technology (Oct 2024 – Mar 2026, leading their corporate rebrand and web redesign), and Product Designer Intern at Vephla University (Feb 2024 – Mar 2025), alongside projects like Will, Spot, QuickEats, Raven Bank, PROfile, and 9jaTrip.",
     },
     {
       category: "Design Process",
@@ -1051,7 +1051,7 @@ export const ASK_COLD_KNOWLEDGE: KnowledgeBase = {
       category: "Resume",
       questions: ["Where is his resume?", "Can I download his CV?", "Show me his resume"],
       answerSummary:
-        "You can view and download Taye's verified PDF resume directly at [/Taye Abolarin-Product Designer-Resume.pdf](/Taye%20Abolarin-Product%20Designer-Resume.pdf).",
+        "You can view and open Taye's verified PDF resume directly at [/Taye-Abolarin-Resume.pdf](/Taye-Abolarin-Resume.pdf).",
     },
     {
       category: "Socials",

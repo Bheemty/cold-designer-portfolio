@@ -4,16 +4,21 @@ import { useEffect, useRef } from "react";
 import Link from "next/link";
 
 const ABOUT_TEXT =
-  "Complex products don’t need more features—they need more clarity. As a Product Designer and AI-Assisted Design Engineer, I design thoughtful digital experiences across UI/UX, interaction design, and design systems, then bring them to life through AI-powered development.";
+  "Product Designer specializing in intuitive web and mobile products across healthcare, fintech, SaaS, social networking, and marketplace industries. Leads end-to-end product design from discovery and user research through high-fidelity interfaces, scalable design systems, and developer handoff.";
 
 const SKILLS = [
   "Product Design",
-  "AI-Assisted Design Engineering",
-  "UI/UX & Interaction Design",
+  "UX Research",
+  "Interaction Design",
+  "Information Architecture",
+  "User Journey Mapping",
   "Design Systems",
-  "Product Experience Design",
-  "Creative Development",
-  "AI-Assisted Prototyping",
+  "Accessibility (WCAG)",
+  "Responsive Design",
+  "Wireframing & Prototyping",
+  "Usability Testing",
+  "Product Strategy",
+  "Cross-functional Collaboration",
 ];
 
 export default function AboutKokil() {
