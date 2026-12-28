@@ -217,7 +217,7 @@ export default function WorkArchivePage() {
 
             {/* View Mode Switcher with Directional Sliding Hover Tabs */}
             <div
-              className="work-view-switcher-glass flex items-center rounded-full border border-white/[0.12] bg-white/[0.04] p-1 font-mono-code text-xs shrink-0 self-start lg:self-end shadow-[inset_0_1.5px_1.5px_0_rgba(255,255,255,0.22),0_8px_24px_-4px_rgba(0,0,0,0.4)]"
+              className="work-view-switcher-glass flex items-center rounded-full border border-white/[0.12] bg-white/[0.04] p-1 font-mono-code text-xs max-w-full overflow-x-auto no-scrollbar shrink-0 self-start lg:self-end shadow-[inset_0_1.5px_1.5px_0_rgba(255,255,255,0.22),0_8px_24px_-4px_rgba(0,0,0,0.4)]"
               style={{
                 backdropFilter: "url(#cold-glass-filter-pill) blur(20px) saturate(185%) contrast(105%)",
                 WebkitBackdropFilter: "blur(20px) saturate(185%) contrast(105%)",
@@ -230,6 +230,7 @@ export default function WorkArchivePage() {
                 idPrefix="work-view"
                 variant="glass"
                 ariaLabel="Work view mode switcher"
+                className="gap-1 sm:gap-1.5 [&>button]:px-2.5 [&>button]:sm:px-4 [&>button]:text-[11px] [&>button]:sm:text-xs"
               />
             </div>
           </div>

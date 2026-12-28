@@ -280,7 +280,7 @@ export default function AboutPage() {
                 target="_blank"
                 rel="noopener noreferrer"
                 onClick={() => sound.playClick()}
-                className="w-full flex items-center justify-between rounded-2xl border border-white/[0.1] bg-[#11141b] p-5 font-mono-code text-xs text-[#f2f1ec] hover:border-[#a9ddf0] hover:bg-[#151922] active:scale-[0.985] transition-all cursor-pointer group shadow-xl"
+                className="w-full flex items-center justify-between rounded-2xl border border-white/[0.1] bg-[#11141b] p-5 font-mono-code text-xs text-[#f2f1ec] hover:border-[#a9ddf0] hover:bg-[#151922] active:scale-[0.985] transition-[border-color,background-color,transform] duration-150 ease-[cubic-bezier(0.23,1,0.32,1)] cursor-pointer group shadow-xl"
                 aria-label="Open Taye Abolarin Product Designer Resume PDF in a new tab"
               >
                 <div className="flex flex-col text-left">
@@ -291,7 +291,7 @@ export default function AboutPage() {
                     View R&eacute;sum&eacute; (PDF)
                   </span>
                 </div>
-                <span className="w-9 h-9 rounded-full bg-white/[0.06] flex items-center justify-center text-[#f2f1ec] group-hover:bg-[#a9ddf0] group-hover:text-[#090b0f] transition-all">
+                <span className="w-9 h-9 shrink-0 rounded-full bg-white/[0.06] flex items-center justify-center text-[#f2f1ec] group-hover:bg-[#a9ddf0] group-hover:text-[#090b0f] transition-[background-color,color] duration-150 ease-[cubic-bezier(0.23,1,0.32,1)]">
                   <svg
                     viewBox="0 0 24 24"
                     width="15"

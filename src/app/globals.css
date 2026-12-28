@@ -28,6 +28,9 @@
     --border-accent: rgba(169, 221, 240, 0.3);
     --shadow-card: 0 8px 32px rgba(0, 0, 0, 0.35);
     --shadow-elevated: 0 20px 48px rgba(0, 0, 0, 0.5);
+    --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+    --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
+    --ease-drawer: cubic-bezier(0.32, 0.72, 0, 1);
     --btn-primary-bg: #FDFDFD;
     --btn-primary-fg: #090b0f;
     --btn-secondary-bg: rgba(255, 255, 255, 0.03);
@@ -106,15 +109,37 @@
     background-color: var(--bg-primary);
     color: var(--text-primary);
     scroll-behavior: auto; /* Managed by Lenis */
+    overscroll-behavior-y: none;
   }
 
   body {
     background-color: var(--bg-primary);
     color: var(--text-primary);
     overflow-x: clip;
+    overscroll-behavior-y: none;
     font-feature-settings: "cv02", "cv03", "cv04", "cv11";
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
+  }
+
+  /* Mobile-native platform layer: instant taps, zero gray flash, crisp controls */
+  :is(a, button, [role="button"], [role="tab"], summary) {
+    touch-action: manipulation;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  :is(button, [role="button"], [role="tab"]) {
+    user-select: none;
+    -webkit-user-select: none;
+  }
+
+  /* Prevent iOS Safari auto-zoom on form focus without disabling pinch zoom */
+  @media (pointer: coarse) {
+    input,
+    textarea,
+    select {
+      font-size: 16px;
+    }
   }
 
   ::selection {
@@ -194,6 +219,7 @@ html.theme-transitioning .hero-invert {
 .custom-modal-scrollbar {
   scrollbar-width: thin;
   scrollbar-color: rgba(169, 221, 240, 0.28) transparent;
+  overscroll-behavior: contain;
 }
 .custom-modal-scrollbar::-webkit-scrollbar {
   width: 6px;

@@ -714,7 +714,7 @@ export default function HeroKokil() {
         <div className="hero-strip">
           <span className="inline-flex items-center gap-1.5 font-mono-code text-[11px]">
             <span className="h-1.5 w-1.5 rounded-full bg-emerald-500 animate-pulse" aria-hidden="true" />
-            <span>Available for Product Roles &middot; {watTime || "17:45"} WAT</span>
+            <span>Available for Product Roles &middot; <span className="tabular-nums inline-block min-w-[4.6ch] text-center">{watTime || "--:--"}</span> WAT</span>
           </span>
           <span className="skills">
             Product Designer<span className="dot">&middot;</span>AI-Assisted Design Engineer<span className="dot">&middot;</span>UI/UX &amp; Interaction<span className="dot">&middot;</span>Creative Prototyping
@@ -762,7 +762,7 @@ export default function HeroKokil() {
         <div className="hero-strip">
           <span className="inline-flex items-center gap-1.5 font-mono-code text-[11px]">
             <span className="h-1.5 w-1.5 rounded-full bg-emerald-400 animate-pulse" aria-hidden="true" />
-            <span>Available for Product Roles &middot; {watTime || "17:45"} WAT</span>
+            <span>Available for Product Roles &middot; <span className="tabular-nums inline-block min-w-[4.6ch] text-center">{watTime || "--:--"}</span> WAT</span>
           </span>
           <span className="skills">
             Product Designer<span className="dot">&middot;</span>AI-Assisted Design Engineer<span className="dot">&middot;</span>UI/UX &amp; Interaction<span className="dot">&middot;</span>Creative Prototyping

@@ -116,7 +116,7 @@ export default function ContactPage() {
               </div>
               <button
                 onClick={handleCopyEmail}
-                className="w-full flex items-center justify-center gap-2 rounded-lg border border-white/[0.12] bg-white/[0.03] py-2.5 text-[#f2f1ec] hover:border-[#a9ddf0] hover:text-[#a9ddf0] active:scale-[0.98] transition-all"
+                className="w-full flex items-center justify-center gap-2 rounded-lg border border-white/[0.12] bg-white/[0.03] py-2.5 text-[#f2f1ec] hover:border-[#a9ddf0] hover:text-[#a9ddf0] active:scale-[0.98] transition-[border-color,color,transform] duration-150 ease-[cubic-bezier(0.23,1,0.32,1)]"
               >
                 {copiedEmail ? (
                   <>
@@ -224,14 +224,14 @@ export default function ContactPage() {
                     <label className="font-mono-code text-xs text-[#89919d] uppercase block mb-3">
                       Select Conversation Intent:
                     </label>
-                    <div className="inline-flex rounded-full border border-white/[0.12] bg-white/[0.03] p-1 font-mono-code text-xs">
+                    <div className="inline-flex flex-wrap rounded-2xl sm:rounded-full border border-white/[0.12] bg-white/[0.03] p-1 font-mono-code text-xs gap-1 max-w-full">
                       <button
                         type="button"
                         onClick={() => {
                           sound.playPop();
                           setIntent("role");
                         }}
-                        className={`rounded-full px-4 py-2 transition-all cursor-pointer ${
+                        className={`rounded-full px-3 sm:px-4 py-2 transition-[background-color,color] duration-150 ease-[cubic-bezier(0.23,1,0.32,1)] cursor-pointer ${
                           intent === "role"
                             ? "bg-[#a9ddf0] text-[#090b0f] font-semibold shadow-sm"
                             : "text-[#89919d] hover:text-[#f2f1ec]"
@@ -245,7 +245,7 @@ export default function ContactPage() {
                           sound.playPop();
                           setIntent("project");
                         }}
-                        className={`rounded-full px-4 py-2 transition-all cursor-pointer ${
+                        className={`rounded-full px-3 sm:px-4 py-2 transition-[background-color,color] duration-150 ease-[cubic-bezier(0.23,1,0.32,1)] cursor-pointer ${
                           intent === "project"
                             ? "bg-[#a9ddf0] text-[#090b0f] font-semibold shadow-sm"
                             : "text-[#89919d] hover:text-[#f2f1ec]"

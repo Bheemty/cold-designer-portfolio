@@ -11,6 +11,7 @@ import BlurTextReveal from "@/components/motion/BlurTextReveal";
 import DitherVeil from "@/components/ui/DitherVeil";
 import MagneticButton from "@/components/ui/MagneticButton";
 import MorphingDialog from "@/components/ui/MorphingDialog";
+import MotionChoreographyLab from "@/components/lab/MotionChoreographyLab";
 
 export default function LabPage() {
   // ─────────────────────────────────────────────────────────────
@@ -240,7 +241,7 @@ export default function LabPage() {
               Cold Designer Lab
             </span>
             <span>&bull;</span>
-            <span>4 Interactive Experiments &amp; Interface Studies</span>
+            <span>5 Interactive Experiments &amp; Interface Studies</span>
             <span>&bull;</span>
             <span className="text-[#a9ddf0]">Touch &amp; Keyboard Accessible</span>
           </div>
@@ -1418,6 +1419,13 @@ export default function LabPage() {
             )}
           </div>
         </section>
+      </ScrollReveal>
+
+      {/* ─────────────────────────────────────────────────────────────
+          EXPERIMENT 05: GLIDE & EDGE-CASE QUEUE (d3motion + emil + break-ui)
+         ───────────────────────────────────────────────────────────── */}
+      <ScrollReveal start="top 85%" y={24} duration={0.5}>
+        <MotionChoreographyLab soundEnabled={soundEnabled} />
       </ScrollReveal>
 
       {/* ─────────────────────────────────────────────────────────────

@@ -69,7 +69,7 @@ export default async function CaseStudyPage({
         <div className="mb-12">
           <Link
             href="/work"
-            className="case-study-glass-chip inline-flex items-center gap-2 rounded-full border border-white/[0.12] bg-white/[0.04] px-4 py-2 font-mono-code text-xs text-[#89919d] hover:text-[#a9ddf0] hover:border-[#a9ddf0]/30 shadow-[inset_0_1px_1px_0_rgba(255,255,255,0.12),0_4px_16px_rgba(0,0,0,0.3)] transition-all"
+            className="case-study-glass-chip inline-flex items-center gap-2 rounded-full border border-white/[0.12] bg-white/[0.04] px-4 py-2 font-mono-code text-xs text-[#89919d] hover:text-[#a9ddf0] hover:border-[#a9ddf0]/30 shadow-[inset_0_1px_1px_0_rgba(255,255,255,0.12),0_4px_16px_rgba(0,0,0,0.3)] transition-[color,border-color,background-color] duration-150 ease-[cubic-bezier(0.23,1,0.32,1)]"
             style={{
               backdropFilter: "url(#cold-glass-filter-pill) blur(20px) saturate(185%) contrast(105%)",
               WebkitBackdropFilter: "blur(20px) saturate(185%) contrast(105%)",
@@ -139,7 +139,7 @@ export default async function CaseStudyPage({
                 href={project.prototypeUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="case-study-glass-chip inline-flex items-center gap-2 rounded-full border border-white/[0.14] bg-white/[0.04] px-5 py-2.5 font-mono-code text-xs font-semibold text-[#f2f1ec] hover:border-[#a9ddf0] hover:text-[#a9ddf0] shadow-[inset_0_1px_1px_0_rgba(255,255,255,0.18),0_4px_16px_rgba(0,0,0,0.3)] transition-all"
+                className="case-study-glass-chip inline-flex items-center gap-2 rounded-full border border-white/[0.14] bg-white/[0.04] px-5 py-2.5 font-mono-code text-xs font-semibold text-[#f2f1ec] hover:border-[#a9ddf0] hover:text-[#a9ddf0] shadow-[inset_0_1px_1px_0_rgba(255,255,255,0.18),0_4px_16px_rgba(0,0,0,0.3)] transition-[color,border-color,background-color] duration-150 ease-[cubic-bezier(0.23,1,0.32,1)]"
               >
                 <span>
                   {project.prototypeUrl.includes("behance.net")
@@ -155,7 +155,7 @@ export default async function CaseStudyPage({
                 href={project.githubUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="case-study-glass-chip inline-flex items-center gap-2 rounded-full border border-white/[0.14] bg-white/[0.04] px-5 py-2.5 font-mono-code text-xs font-semibold text-[#89919d] hover:text-[#f2f1ec] hover:border-white/30 shadow-[inset_0_1px_1px_0_rgba(255,255,255,0.12),0_4px_16px_rgba(0,0,0,0.3)] transition-all"
+                className="case-study-glass-chip inline-flex items-center gap-2 rounded-full border border-white/[0.14] bg-white/[0.04] px-5 py-2.5 font-mono-code text-xs font-semibold text-[#89919d] hover:text-[#f2f1ec] hover:border-white/30 shadow-[inset_0_1px_1px_0_rgba(255,255,255,0.12),0_4px_16px_rgba(0,0,0,0.3)] transition-[color,border-color,background-color] duration-150 ease-[cubic-bezier(0.23,1,0.32,1)]"
               >
                 <Code2 size={13} />
                 <span>Source Repository</span>
