@@ -615,18 +615,16 @@ html[data-theme="light"] .footer-theme-toggle:hover {
 }
 .hero-base {
   z-index: 2;
-  --ink: #11141b;
-  --ink-dim: #4d5462;
-  --ink-line: rgba(18, 22, 30, 0.14);
+  --ink: transparent;
+  --ink-dim: transparent;
+  --ink-line: transparent;
   --btn-bg: #11141b;
   --btn-fg: #FDFDFD;
 }
 .hero-base .hero-hello,
+.hero-base .hero-title,
 .hero-base .hero-desc {
-  color: var(--ink-dim);
-}
-.hero-base .hero-title {
-  color: var(--ink);
+  color: transparent !important;
 }
 .hero-base .hero-bottom {
   pointer-events: auto !important;
@@ -659,20 +657,20 @@ html[data-theme="light"] .footer-theme-toggle:hover {
   transform: translateY(-2px);
 }
 .hero-base .hero-btn.ghost {
-  background: rgba(18, 22, 30, 0.03) !important;
-  color: var(--ink, #11141b) !important;
-  border: 1px solid rgba(18, 22, 30, 0.24) !important;
+  background: rgba(18, 22, 30, 0.03);
+  color: var(--btn-bg, #11141b);
+  border: 1px solid rgba(18, 22, 30, 0.24);
 }
 .hero-base .hero-btn.ghost:hover {
-  border-color: #027a9e !important;
-  color: #027a9e !important;
+  border-color: #027a9e;
+  color: #027a9e;
   transform: translateY(-2px);
 }
 .hero-base .hero-strip {
-  opacity: 1;
-  visibility: visible;
-  border-top-color: var(--ink-line, rgba(18, 22, 30, 0.14));
-  color: var(--ink-dim, #4d5462);
+  opacity: 0 !important;
+  visibility: hidden !important;
+  border-top-color: transparent !important;
+  color: transparent !important;
 }
 .hero-invert {
   z-index: 4;
@@ -2911,16 +2909,16 @@ html[data-theme="light"] .mobile-nav-email-link:focus-visible {
 html[data-theme="light"] .hero-base {
   display: flex;
   z-index: 2;
-  --ink: #FDFDFD;
-  --ink-dim: #a3a3a3;
-  --ink-line: rgba(255, 255, 255, 0.14);
+  --ink: transparent;
+  --ink-dim: transparent;
+  --ink-line: transparent;
   --btn-bg: #FDFDFD;
   --btn-fg: #090b0f;
 }
 html[data-theme="light"] .hero-base .hero-btn.primary {
-  background: #FDFDFD;
-  color: #090b0f;
-  border: 1px solid #FDFDFD;
+  background: #FDFDFD !important;
+  color: #090b0f !important;
+  border: 1px solid #FDFDFD !important;
 }
 html[data-theme="light"] .hero-base .hero-btn.primary:hover {
   background: #a9ddf0;
